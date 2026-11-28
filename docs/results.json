@@ -1,7 +1,69 @@
 {
-  "updated": "2026-11-28 13:51 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-11-28 21:34 UTC",
+  "total_results": 3,
+  "total_depts": 1,
+  "active": [
+    {
+      "dept": "Chancen",
+      "agent": "direkt-alsfeld",
+      "title": "Direktvermarktung — Alsfeld  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** \nDie „Alsfelder Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit erntefrischem Gemüse, Eiern und handwerklichen Spezialitäten aus dem Vogelsberg, ergänzt durch einfache Rezeptkarten für die schnelle Landküche unter der Woche.\n\n**FÜR WEN:** \nFür berufstätige Pendler und Familien aus Alsfeld und den umliegenden Dörfern, die ehrlich erzeugte Lebensmittel schätzen, aber unter der Woche keine Zeit für eine Tour über verschiedene Höfe haben.\n\n**ERSTER SCHRITT:** \nDrei bis vier Höfe aus dem Umland (z. B. für Gemüsekiste, Eier und Wurst) für eine vierwöchige Testphase gewinnen und das Konzept über lokale Handwerker und Alsfelder Betriebe bekannt machen.",
+      "ts": "2026-11-28 21:33",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-alsfeld",
+      "title": "Chancen-Scout — Alsfeld  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** \nEin spezialisierter Drohnen-Inspektionsdienst für die schnelle, gerüstlose Sichtprüfung von schwer zugänglichen Dächern und Fassaden.\n\n**WARUM HIER:** \nAlsfelds dicht bebaute, historische Fachwerk-Altstadt bietet eine enorme Konzentration an denkmalgeschützten Altbauten, bei denen Eigentümer und Handwerker durch Drohnenaufnahmen teure Gerüstkosten für reine Vorab-Inspektionen sparen.\n\n**ERSTER SCHRITT:** \nDen EU-Drohnenführerschein online absolvieren und drei Alsfelder Altstadt-Eigentümern oder lokalen Dachdeckern eine kostenlose Test-Inspektion zur Referenzgewinnung anbieten.",
+      "ts": "2026-11-28 21:31",
+      "age_min": 2
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-lauterbach",
+      "title": "Vulkanregion-Tourismus — Lauterbach  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Das Erlebnispaket „Lauterbacher Strolch-Picknick“ kombiniert eine selbstgeführte Rätsel-Rallye über die berühmten Schrittsteine der Lauter mit einem prall gefüllten Rucksack voller regionaler Vulkan-Spezialitäten.\n\n**fuer WEN:** Dieses Angebot richtet sich an Paare, Familien und kleine Gruppen, die Geschichte, Natur und kulinarischen Genuss bei einem unkomplizierten Halbtagesausflug verbinden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Buchungsplattform einfach Ihren Wunschtermin aus und reservieren Sie Ihren Picknick-Rucksack direkt online.",
+      "ts": "2026-11-28 21:29",
+      "age_min": 4
+    }
+  ],
+  "departments": [
+    {
+      "id": "Chancen",
+      "count": 3,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "direkt-alsfeld",
+          "title": "Direktvermarktung — Alsfeld  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** \nDie „Alsfelder Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit erntefrischem Gemüse, Eiern und handwerklichen Spezialitäten aus dem Vogelsberg, ergänzt durch einfache Rezeptkarten für die schnelle Landküche unter der Woche.\n\n**FÜR WEN:** \nFür berufstätige Pendler und Familien aus Alsfeld und den umliegenden Dörfern, die ehrlich erzeugte Lebensmittel schätzen, aber unter der Woche keine Zeit für eine Tour über verschiedene Höfe haben.\n\n**ERSTER SCHRITT:** \nDrei bis vier Höfe aus dem Umland (z. B. für Gemüsekiste, Eier und Wurst) für eine vierwöchige Testphase gewinnen und das Konzept über lokale Handwerker und Alsfelder Betriebe bekannt machen.",
+          "ts": "2026-11-28 21:33",
+          "age_min": 1
+        },
+        {
+          "dept": "Chancen",
+          "agent": "chancen-alsfeld",
+          "title": "Chancen-Scout — Alsfeld  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** \nEin spezialisierter Drohnen-Inspektionsdienst für die schnelle, gerüstlose Sichtprüfung von schwer zugänglichen Dächern und Fassaden.\n\n**WARUM HIER:** \nAlsfelds dicht bebaute, historische Fachwerk-Altstadt bietet eine enorme Konzentration an denkmalgeschützten Altbauten, bei denen Eigentümer und Handwerker durch Drohnenaufnahmen teure Gerüstkosten für reine Vorab-Inspektionen sparen.\n\n**ERSTER SCHRITT:** \nDen EU-Drohnenführerschein online absolvieren und drei Alsfelder Altstadt-Eigentümern oder lokalen Dachdeckern eine kostenlose Test-Inspektion zur Referenzgewinnung anbieten.",
+          "ts": "2026-11-28 21:31",
+          "age_min": 2
+        },
+        {
+          "dept": "Chancen",
+          "agent": "tourismus-lauterbach",
+          "title": "Vulkanregion-Tourismus — Lauterbach  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Das Erlebnispaket „Lauterbacher Strolch-Picknick“ kombiniert eine selbstgeführte Rätsel-Rallye über die berühmten Schrittsteine der Lauter mit einem prall gefüllten Rucksack voller regionaler Vulkan-Spezialitäten.\n\n**fuer WEN:** Dieses Angebot richtet sich an Paare, Familien und kleine Gruppen, die Geschichte, Natur und kulinarischen Genuss bei einem unkomplizierten Halbtagesausflug verbinden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Buchungsplattform einfach Ihren Wunschtermin aus und reservieren Sie Ihren Picknick-Rucksack direkt online.",
+          "ts": "2026-11-28 21:29",
+          "age_min": 4
+        }
+      ]
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-28T13:51Z",
+  "updated": "2026-11-28T21:34Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 3,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Die „Alsfelder Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit erntefrischem Gemüse, Eiern und handwerklichen Spezialitäten aus dem Vogelsberg, ergänzt durch einfache Rezeptkarten für die schnelle Landküche unter der Woche. **FÜR WEN:** Für berufstätige Pendler und Familien aus Alsfeld und den umliegenden Dörfern, die ehrlich erzeugte Lebensmi",
+        "age_min": 1
+      }
     },
     {
       "id": "Recherche",
@@ -184,9 +188,9 @@
       "name": "Vulkanregion-Tourismus — Lauterbach",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Das Erlebnispaket „Lauterbacher Strolch-Picknick“ kombiniert eine selbstgeführte Rätsel-Rallye über die berühmten Schrittsteine der Lauter mit einem prall gefüllten Rucksack voller regionaler Vulkan-Spezialitäte",
+      "via": "gemini",
+      "age_min": 4
     },
     {
       "id": "senioren-lauterbach",
@@ -202,9 +206,9 @@
       "name": "Chancen-Scout — Alsfeld",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein spezialisierter Drohnen-Inspektionsdienst für die schnelle, gerüstlose Sichtprüfung von schwer zugänglichen Dächern und Fassaden. **WARUM HIER:** Alsfelds dicht bebaute, historische Fachwerk-Altstadt bietet ",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "handwerk-alsfeld",
@@ -220,9 +224,9 @@
       "name": "Direktvermarktung — Alsfeld",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Alsfelder Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit erntefrischem Gemüse, Eiern und handwerklichen Spezialitäten aus dem Vogelsberg, ergänzt durch einfache Rezeptkarten für die schnelle Landküch",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "tourismus-alsfeld",
@@ -1495,8 +1499,33 @@
     }
   ],
   "budget": {
-    "used": 6,
+    "used": 9,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Chancen",
+      "agent": "direkt-alsfeld",
+      "via": "gemini",
+      "text": "**WAS:** Die „Alsfelder Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit erntefrischem Gemüse, Eiern und handwerklichen Spezialitäten aus dem Vogelsberg, ergänzt durch einfache Rezeptkarten für die schnelle Landküche unter der Woche. **FÜR WEN:** Für berufstätige Pendler und Familien aus Alsfeld und den umliegenden Dörfern, die ehrlich erzeugte Lebensmi",
+      "ts": "2026-11-28 21:33",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-alsfeld",
+      "via": "gemini",
+      "text": "**WAS:** Ein spezialisierter Drohnen-Inspektionsdienst für die schnelle, gerüstlose Sichtprüfung von schwer zugänglichen Dächern und Fassaden. **WARUM HIER:** Alsfelds dicht bebaute, historische Fachwerk-Altstadt bietet eine enorme Konzentration an denkmalgeschützten Altbauten, bei denen Eigentümer und Handwerker durch Drohnenaufnahmen teure Gerüstkosten für",
+      "ts": "2026-11-28 21:31",
+      "age_min": 2
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-lauterbach",
+      "via": "gemini",
+      "text": "**WAS:** Das Erlebnispaket „Lauterbacher Strolch-Picknick“ kombiniert eine selbstgeführte Rätsel-Rallye über die berühmten Schrittsteine der Lauter mit einem prall gefüllten Rucksack voller regionaler Vulkan-Spezialitäten. **fuer WEN:** Dieses Angebot richtet sich an Paare, Familien und kleine Gruppen, die Geschichte, Natur und kulinarischen Genuss bei einem",
+      "ts": "2026-11-28 21:29",
+      "age_min": 4
+    }
+  ]
 }
