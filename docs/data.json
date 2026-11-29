@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:32Z",
+  "updated": "2026-11-29T10:59Z",
   "agents_total": 162,
   "worked": 6,
   "departments": [
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** „Alsfelder Märchen- & Genuss-Walk“ – Eine interaktive Smartphone-Rätseltour durch die historische Fachwerksaltstadt mit drei integrierten Genuss-Stopps für regionale Spezialitäten wie den Alsfelder Salzekuchen. **fuer WEN:** Perfekt für Paare, kleine Gruppen und Genuss-Urlauber, die Geschichte flexibel und auf eigene Faust entdecken und dabei lokale",
+        "text": "**SCHRITT:** **Viraler Loop:** Dezenten Footer „Kostenlos erstellt mit Offerta.de“ inklusive Link auf alle generierten PDFs der Free-Version setzen – gekoppelt mit einem Pro-Button „Branding entfernen“. **WARUM JETZT:** Jedes Angebot, das unsere Nutzer verschicken, landet direkt bei anderen Gewerbetreibenden und Freiberuflern (B2B). Wir machen damit jedes ge",
         "age_min": 0
       }
     },
@@ -32,8 +32,8 @@
       "count": 32,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Ein mobiler Fahr- und Begleitdienst, der ältere Menschen aus den umliegenden Ortsteilen verlässlich zum Wochenmarkt, zum Arzt oder zu Erledigungen in die Lauterbacher Innenstadt bringt und sie dort auf Wunsch persönlich unterstützt. **WARUM HIER:** In den weitläufig verteilten Lauterbacher Dörfern fehlt es oft an Nahversorgung vor Ort, während der ö",
-        "age_min": 1
+        "text": "**WAS:** Ein mobiler Nachbarschafts- und Besorgungsdienst („Schottener Dorf-Mobil“), der ältere Menschen aus den verstreuten Ortsteilen verlässlich zu Terminen im Zentrum begleitet und alltägliche Besorgungen direkt an die Haustür bringt. **WARUM HIER:** In der weitläufigen Vogelsberg-Gemeinde Schotten mit ihren 15 teils abgelegenen Ortsteilen schließt diese",
+        "age_min": 0
       }
     },
     {
@@ -120,9 +120,9 @@
       "name": "Business — Offerta",
       "dept": "Chancen",
       "iv": 360,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**SCHRITT:** **Viraler Loop:** Dezenten Footer „Kostenlos erstellt mit Offerta.de“ inklusive Link auf alle generierten PDFs der Free-Version setzen – gekoppelt mit einem Pro-Button „Branding entfernen“. **WARUM JETZT:** ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "biz-handwerk",
@@ -201,9 +201,9 @@
       "name": "Senioren-Alltagsdienste — Lauterbach",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein mobiler Fahr- und Begleitdienst, der ältere Menschen aus den umliegenden Ortsteilen verlässlich zum Wochenmarkt, zum Arzt oder zu Erledigungen in die Lauterbacher Innenstadt bringt und sie dort auf Wunsch pe",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-alsfeld",
@@ -219,9 +219,9 @@
       "name": "Handwerk-Sichtbarkeit — Alsfeld",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb** (SHK) in Alsfeld. **Ansprache-Idee:** „Hallo [Name], wenn im Vogelsbergkreis die Heizung ausfällt oder ein Bad saniert werden soll, suchen die Leute zuerst auf dem Smartp",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-alsfeld",
@@ -237,81 +237,81 @@
       "name": "Vulkanregion-Tourismus — Alsfeld",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** „Alsfelder Märchen- & Genuss-Walk“ – Eine interaktive Smartphone-Rätseltour durch die historische Fachwerksaltstadt mit drei integrierten Genuss-Stopps für regionale Spezialitäten wie den Alsfelder Salzekuchen. ",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-alsfeld",
       "name": "Senioren-Alltagsdienste — Alsfeld",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Service: „Alsfelder Dorf-Paten“ – Mobiler Einkaufs- und Begleitdienst** * **WAS:** Ein verlässlicher Fahrdienst holt Seniorinnen und Senioren direkt aus den verstreuten Alsfelder Ortsteilen ab, begleitet sie auf Wunsch",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-schotten",
       "name": "Chancen-Scout — Schotten",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler Pannenhilfe- und Shuttle-Service für E-Bike-Touristen entlang des Vulkanradwegs und rund um den Hoherodskopf. **WARUM HIER:** Schotten zieht am Wochenende Tausende Outdoor-Touristen an, bietet aber b",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-schotten",
       "name": "Handwerk-Sichtbarkeit — Schotten",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp in Schotten:** Ein **Sanitär- und Heizungsbaubetrieb** (Fokus auf Heizungswechsel/Wärmepumpen und Badsanierung). **1-Satz-Ansprache-Idee:** „Wenn Hausbesitzer im Vogelsberg nach einer neuen Wärmepumpe oder ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-schotten",
       "name": "Direktvermarktung — Schotten",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Eine wöchentliche „Vogelsberger Vesper-Box“ im Abo mit frischem Holzofenbrot, regionalem Käse, Hausmacher Wurst und Saison-Gemüse von Höfen rund um Schotten, komfortabel abholbar an einer zentralen 24/7-Regio-St",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-schotten",
       "name": "Vulkanregion-Tourismus — Schotten",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Erleben Sie eine geführte E-Bike-Tour von Schotten hinauf zum Hoherodskopf inklusive einem exklusiven Picknick aus regionalen Vogelsberger Spezialitäten direkt am Vulkangestein. **fuer WEN:** Perfekt für aktive ",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-schotten",
       "name": "Senioren-Alltagsdienste — Schotten",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Nachbarschafts- und Besorgungsdienst („Schottener Dorf-Mobil“), der ältere Menschen aus den verstreuten Ortsteilen verlässlich zu Terminen im Zentrum begleitet und alltägliche Besorgungen direkt an d",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-herbstein",
       "name": "Chancen-Scout — Herbstein",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler E-Bike-Pannen- und Ladeservice mit Verleih von Ersatz-Akkus und Notfall-Reparaturen direkt für Radtouristen. **WARUM HIER:** Herbstein liegt direkt am hochfrequentierten Vulkanradweg und zieht mit de",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-herbstein",
       "name": "Handwerk-Sichtbarkeit — Herbstein",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein regionaler **Heizungs- und Sanitärbetrieb** in Herbstein. **Ansprache-Idee (1 Satz):** „Hallo Herr [Name], wenn in Herbstein die Heizung ausfällt oder ein neues Bad geplant wird, suchen die Leute heu",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-herbstein",
@@ -1503,57 +1503,57 @@
     }
   ],
   "budget": {
-    "used": 6,
+    "used": 12,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "tourismus-alsfeld",
+      "agent": "biz-offerta",
       "via": "gemini",
-      "text": "**WAS:** „Alsfelder Märchen- & Genuss-Walk“ – Eine interaktive Smartphone-Rätseltour durch die historische Fachwerksaltstadt mit drei integrierten Genuss-Stopps für regionale Spezialitäten wie den Alsfelder Salzekuchen. **fuer WEN:** Perfekt für Paare, kleine Gruppen und Genuss-Urlauber, die Geschichte flexibel und auf eigene Faust entdecken und dabei lokale",
-      "ts": "2026-11-29 02:32",
+      "text": "**SCHRITT:** **Viraler Loop:** Dezenten Footer „Kostenlos erstellt mit Offerta.de“ inklusive Link auf alle generierten PDFs der Free-Version setzen – gekoppelt mit einem Pro-Button „Branding entfernen“. **WARUM JETZT:** Jedes Angebot, das unsere Nutzer verschicken, landet direkt bei anderen Gewerbetreibenden und Freiberuflern (B2B). Wir machen damit jedes ge",
+      "ts": "2026-11-29 10:59",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-schotten",
+      "agent": "handwerk-herbstein",
       "via": "gemini",
-      "text": "**WAS:** Erleben Sie eine geführte E-Bike-Tour von Schotten hinauf zum Hoherodskopf inklusive einem exklusiven Picknick aus regionalen Vogelsberger Spezialitäten direkt am Vulkangestein. **fuer WEN:** Perfekt für aktive Genussurlauber, Paare und kleine Gruppen, die Naturerlebnis und kulinarische Entdeckungen ohne steile Anstrengung verbinden wollen. **ERSTER",
-      "ts": "2026-11-29 02:32",
+      "text": "**Betriebstyp:** Ein regionaler **Heizungs- und Sanitärbetrieb** in Herbstein. **Ansprache-Idee (1 Satz):** „Hallo Herr [Name], wenn in Herbstein die Heizung ausfällt oder ein neues Bad geplant wird, suchen die Leute heute direkt auf dem Smartphone – sorgen wir dafür, dass Ihr Betrieb bei Google ganz oben steht, bevor die Aufträge an die Konkurrenz aus Laute",
+      "ts": "2026-11-29 10:59",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-schotten",
+      "agent": "chancen-herbstein",
       "via": "gemini",
-      "text": "**WAS:** Eine wöchentliche „Vogelsberger Vesper-Box“ im Abo mit frischem Holzofenbrot, regionalem Käse, Hausmacher Wurst und Saison-Gemüse von Höfen rund um Schotten, komfortabel abholbar an einer zentralen 24/7-Regio-Station. **für WEN:** Für beschäftigte Pendler und Familien aus dem Raum Schotten sowie Wochenend-Ausflügler zum Hoherodskopf, die ehrliche, h",
-      "ts": "2026-11-29 02:31",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-schotten",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler Pannenhilfe- und Shuttle-Service für E-Bike-Touristen entlang des Vulkanradwegs und rund um den Hoherodskopf. **WARUM HIER:** Schotten zieht am Wochenende Tausende Outdoor-Touristen an, bietet aber bisher keine schnelle, flexible Hilfe bei Akku-Ladeengpässen oder Reifenschäden direkt auf der Strecke. **ERSTER SCHRITT:** Einen eigenen Kom",
-      "ts": "2026-11-29 02:31",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-alsfeld",
-      "via": "gemini",
-      "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb** (SHK) in Alsfeld. **Ansprache-Idee:** „Hallo [Name], wenn im Vogelsbergkreis die Heizung ausfällt oder ein Bad saniert werden soll, suchen die Leute zuerst auf dem Smartphone – lassen Sie uns dafür sorgen, dass Ihre Telefonnummer ganz oben steht, bevor die Kundschaft beim Mitbewerber anruft.“",
-      "ts": "2026-11-29 02:31",
+      "text": "**WAS:** Ein mobiler E-Bike-Pannen- und Ladeservice mit Verleih von Ersatz-Akkus und Notfall-Reparaturen direkt für Radtouristen. **WARUM HIER:** Herbstein liegt direkt am hochfrequentierten Vulkanradweg und zieht mit der VulkanTherme genau die e-bike-affine Zielgruppe an, die bei technischen Problemen oder leerem Akku auf schnelle, lokale Hilfe angewiesen i",
+      "ts": "2026-11-29 10:59",
       "age_min": 0
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-lauterbach",
+      "agent": "senioren-schotten",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler Fahr- und Begleitdienst, der ältere Menschen aus den umliegenden Ortsteilen verlässlich zum Wochenmarkt, zum Arzt oder zu Erledigungen in die Lauterbacher Innenstadt bringt und sie dort auf Wunsch persönlich unterstützt. **WARUM HIER:** In den weitläufig verteilten Lauterbacher Dörfern fehlt es oft an Nahversorgung vor Ort, während der ö",
-      "ts": "2026-11-29 02:31",
-      "age_min": 1
+      "text": "**WAS:** Ein mobiler Nachbarschafts- und Besorgungsdienst („Schottener Dorf-Mobil“), der ältere Menschen aus den verstreuten Ortsteilen verlässlich zu Terminen im Zentrum begleitet und alltägliche Besorgungen direkt an die Haustür bringt. **WARUM HIER:** In der weitläufigen Vogelsberg-Gemeinde Schotten mit ihren 15 teils abgelegenen Ortsteilen schließt diese",
+      "ts": "2026-11-29 10:59",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-schotten",
+      "via": "gemini",
+      "text": "**Betriebstyp in Schotten:** Ein **Sanitär- und Heizungsbaubetrieb** (Fokus auf Heizungswechsel/Wärmepumpen und Badsanierung). **1-Satz-Ansprache-Idee:** „Wenn Hausbesitzer im Vogelsberg nach einer neuen Wärmepumpe oder Badsanierung googeln, landen sie aktuell oft bei Betrieben aus Gießen oder Lauterbach – wollen wir dafür sorgen, dass Ihr Handwerksbetrieb d",
+      "ts": "2026-11-29 10:59",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-alsfeld",
+      "via": "gemini",
+      "text": "**Service: „Alsfelder Dorf-Paten“ – Mobiler Einkaufs- und Begleitdienst** * **WAS:** Ein verlässlicher Fahrdienst holt Seniorinnen und Senioren direkt aus den verstreuten Alsfelder Ortsteilen ab, begleitet sie auf Wunsch individuell beim Einkauf oder Arztbesuch in der Stadt und bringt sie sicher zurück nach Hause. * **WARUM HIER:** In den kleinen Vogelsberg-",
+      "ts": "2026-11-29 10:59",
+      "age_min": 0
     }
   ]
 }
