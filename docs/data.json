@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-28T21:34Z",
+  "updated": "2026-11-29T02:32Z",
   "agents_total": 162,
-  "worked": 3,
+  "worked": 6,
   "departments": [
     {
       "id": "Kommando",
@@ -13,8 +13,8 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Die „Alsfelder Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit erntefrischem Gemüse, Eiern und handwerklichen Spezialitäten aus dem Vogelsberg, ergänzt durch einfache Rezeptkarten für die schnelle Landküche unter der Woche. **FÜR WEN:** Für berufstätige Pendler und Familien aus Alsfeld und den umliegenden Dörfern, die ehrlich erzeugte Lebensmi",
-        "age_min": 1
+        "text": "**WAS:** „Alsfelder Märchen- & Genuss-Walk“ – Eine interaktive Smartphone-Rätseltour durch die historische Fachwerksaltstadt mit drei integrierten Genuss-Stopps für regionale Spezialitäten wie den Alsfelder Salzekuchen. **fuer WEN:** Perfekt für Paare, kleine Gruppen und Genuss-Urlauber, die Geschichte flexibel und auf eigene Faust entdecken und dabei lokale",
+        "age_min": 0
       }
     },
     {
@@ -30,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Ein mobiler Fahr- und Begleitdienst, der ältere Menschen aus den umliegenden Ortsteilen verlässlich zum Wochenmarkt, zum Arzt oder zu Erledigungen in die Lauterbacher Innenstadt bringt und sie dort auf Wunsch persönlich unterstützt. **WARUM HIER:** In den weitläufig verteilten Lauterbacher Dörfern fehlt es oft an Nahversorgung vor Ort, während der ö",
+        "age_min": 1
+      }
     },
     {
       "id": "Finanzen",
@@ -188,54 +192,54 @@
       "name": "Vulkanregion-Tourismus — Lauterbach",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Das Erlebnispaket „Lauterbacher Strolch-Picknick“ kombiniert eine selbstgeführte Rätsel-Rallye über die berühmten Schrittsteine der Lauter mit einem prall gefüllten Rucksack voller regionaler Vulkan-Spezialitäte",
-      "via": "gemini",
-      "age_min": 4
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-lauterbach",
       "name": "Senioren-Alltagsdienste — Lauterbach",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Fahr- und Begleitdienst, der ältere Menschen aus den umliegenden Ortsteilen verlässlich zum Wochenmarkt, zum Arzt oder zu Erledigungen in die Lauterbacher Innenstadt bringt und sie dort auf Wunsch pe",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "chancen-alsfeld",
       "name": "Chancen-Scout — Alsfeld",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein spezialisierter Drohnen-Inspektionsdienst für die schnelle, gerüstlose Sichtprüfung von schwer zugänglichen Dächern und Fassaden. **WARUM HIER:** Alsfelds dicht bebaute, historische Fachwerk-Altstadt bietet ",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-alsfeld",
       "name": "Handwerk-Sichtbarkeit — Alsfeld",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb** (SHK) in Alsfeld. **Ansprache-Idee:** „Hallo [Name], wenn im Vogelsbergkreis die Heizung ausfällt oder ein Bad saniert werden soll, suchen die Leute zuerst auf dem Smartp",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-alsfeld",
       "name": "Direktvermarktung — Alsfeld",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Alsfelder Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit erntefrischem Gemüse, Eiern und handwerklichen Spezialitäten aus dem Vogelsberg, ergänzt durch einfache Rezeptkarten für die schnelle Landküch",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-alsfeld",
       "name": "Vulkanregion-Tourismus — Alsfeld",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** „Alsfelder Märchen- & Genuss-Walk“ – Eine interaktive Smartphone-Rätseltour durch die historische Fachwerksaltstadt mit drei integrierten Genuss-Stopps für regionale Spezialitäten wie den Alsfelder Salzekuchen. ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-alsfeld",
@@ -251,9 +255,9 @@
       "name": "Chancen-Scout — Schotten",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Pannenhilfe- und Shuttle-Service für E-Bike-Touristen entlang des Vulkanradwegs und rund um den Hoherodskopf. **WARUM HIER:** Schotten zieht am Wochenende Tausende Outdoor-Touristen an, bietet aber b",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-schotten",
@@ -269,18 +273,18 @@
       "name": "Direktvermarktung — Schotten",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Eine wöchentliche „Vogelsberger Vesper-Box“ im Abo mit frischem Holzofenbrot, regionalem Käse, Hausmacher Wurst und Saison-Gemüse von Höfen rund um Schotten, komfortabel abholbar an einer zentralen 24/7-Regio-St",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-schotten",
       "name": "Vulkanregion-Tourismus — Schotten",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Erleben Sie eine geführte E-Bike-Tour von Schotten hinauf zum Hoherodskopf inklusive einem exklusiven Picknick aus regionalen Vogelsberger Spezialitäten direkt am Vulkangestein. **fuer WEN:** Perfekt für aktive ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-schotten",
@@ -1499,33 +1503,57 @@
     }
   ],
   "budget": {
-    "used": 9,
+    "used": 6,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "direkt-alsfeld",
+      "agent": "tourismus-alsfeld",
       "via": "gemini",
-      "text": "**WAS:** Die „Alsfelder Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit erntefrischem Gemüse, Eiern und handwerklichen Spezialitäten aus dem Vogelsberg, ergänzt durch einfache Rezeptkarten für die schnelle Landküche unter der Woche. **FÜR WEN:** Für berufstätige Pendler und Familien aus Alsfeld und den umliegenden Dörfern, die ehrlich erzeugte Lebensmi",
-      "ts": "2026-11-28 21:33",
+      "text": "**WAS:** „Alsfelder Märchen- & Genuss-Walk“ – Eine interaktive Smartphone-Rätseltour durch die historische Fachwerksaltstadt mit drei integrierten Genuss-Stopps für regionale Spezialitäten wie den Alsfelder Salzekuchen. **fuer WEN:** Perfekt für Paare, kleine Gruppen und Genuss-Urlauber, die Geschichte flexibel und auf eigene Faust entdecken und dabei lokale",
+      "ts": "2026-11-29 02:32",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-schotten",
+      "via": "gemini",
+      "text": "**WAS:** Erleben Sie eine geführte E-Bike-Tour von Schotten hinauf zum Hoherodskopf inklusive einem exklusiven Picknick aus regionalen Vogelsberger Spezialitäten direkt am Vulkangestein. **fuer WEN:** Perfekt für aktive Genussurlauber, Paare und kleine Gruppen, die Naturerlebnis und kulinarische Entdeckungen ohne steile Anstrengung verbinden wollen. **ERSTER",
+      "ts": "2026-11-29 02:32",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-schotten",
+      "via": "gemini",
+      "text": "**WAS:** Eine wöchentliche „Vogelsberger Vesper-Box“ im Abo mit frischem Holzofenbrot, regionalem Käse, Hausmacher Wurst und Saison-Gemüse von Höfen rund um Schotten, komfortabel abholbar an einer zentralen 24/7-Regio-Station. **für WEN:** Für beschäftigte Pendler und Familien aus dem Raum Schotten sowie Wochenend-Ausflügler zum Hoherodskopf, die ehrliche, h",
+      "ts": "2026-11-29 02:31",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-schotten",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler Pannenhilfe- und Shuttle-Service für E-Bike-Touristen entlang des Vulkanradwegs und rund um den Hoherodskopf. **WARUM HIER:** Schotten zieht am Wochenende Tausende Outdoor-Touristen an, bietet aber bisher keine schnelle, flexible Hilfe bei Akku-Ladeengpässen oder Reifenschäden direkt auf der Strecke. **ERSTER SCHRITT:** Einen eigenen Kom",
+      "ts": "2026-11-29 02:31",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-alsfeld",
+      "via": "gemini",
+      "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb** (SHK) in Alsfeld. **Ansprache-Idee:** „Hallo [Name], wenn im Vogelsbergkreis die Heizung ausfällt oder ein Bad saniert werden soll, suchen die Leute zuerst auf dem Smartphone – lassen Sie uns dafür sorgen, dass Ihre Telefonnummer ganz oben steht, bevor die Kundschaft beim Mitbewerber anruft.“",
+      "ts": "2026-11-29 02:31",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-lauterbach",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler Fahr- und Begleitdienst, der ältere Menschen aus den umliegenden Ortsteilen verlässlich zum Wochenmarkt, zum Arzt oder zu Erledigungen in die Lauterbacher Innenstadt bringt und sie dort auf Wunsch persönlich unterstützt. **WARUM HIER:** In den weitläufig verteilten Lauterbacher Dörfern fehlt es oft an Nahversorgung vor Ort, während der ö",
+      "ts": "2026-11-29 02:31",
       "age_min": 1
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-alsfeld",
-      "via": "gemini",
-      "text": "**WAS:** Ein spezialisierter Drohnen-Inspektionsdienst für die schnelle, gerüstlose Sichtprüfung von schwer zugänglichen Dächern und Fassaden. **WARUM HIER:** Alsfelds dicht bebaute, historische Fachwerk-Altstadt bietet eine enorme Konzentration an denkmalgeschützten Altbauten, bei denen Eigentümer und Handwerker durch Drohnenaufnahmen teure Gerüstkosten für",
-      "ts": "2026-11-28 21:31",
-      "age_min": 2
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-lauterbach",
-      "via": "gemini",
-      "text": "**WAS:** Das Erlebnispaket „Lauterbacher Strolch-Picknick“ kombiniert eine selbstgeführte Rätsel-Rallye über die berühmten Schrittsteine der Lauter mit einem prall gefüllten Rucksack voller regionaler Vulkan-Spezialitäten. **fuer WEN:** Dieses Angebot richtet sich an Paare, Familien und kleine Gruppen, die Geschichte, Natur und kulinarischen Genuss bei einem",
-      "ts": "2026-11-28 21:29",
-      "age_min": 4
     }
   ]
 }
