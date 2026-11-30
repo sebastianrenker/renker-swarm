@@ -1,25 +1,17 @@
 {
-  "updated": "2026-11-30T01:19Z",
+  "updated": "2026-11-30T10:10Z",
   "agents_total": 162,
-  "worked": 6,
+  "worked": 0,
   "departments": [
     {
       "id": "Kommando",
       "count": 2,
-      "latest": {
-        "via": "gemini",
-        "text": "Hier ist der Lagebericht: * **Offerta:** Solider Leadflow | *Nächster Hebel:* Marge steigern durch harte Nachverhandlungen bei B2B-Partnern. * **Handwerk-Sichtbar:** Operativ stabil | *Nächster Hebel:* Fallstudien-Outbound starten, um Neukunden-Closing-Rate zu erhöhen. * **Vogelsberg-Box:** Stabil, aber zeitintensiv | *Nächster Hebel:* B2B-Firmenkunden-Vorve",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Chancen",
       "count": 125,
-      "latest": {
-        "via": "gemini",
-        "text": "**Erlebnis-Paket: „Feuer & Wasser – Herbsteiner Vulkan- & Thermen-Auszeit“** * **WAS:** Das Paket umfasst eine geführte Entdeckertour zu den imposanten Basaltformationen Herbsteins sowie ein anschließendes Tagesticket für die VulkanTherme inklusive einer entspannenden Vulkanstein-Massage. * **für WEN:** Dieses Angebot richtet sich an Paare und Genusswanderer",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Recherche",
@@ -34,11 +26,7 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": {
-        "via": "gemini",
-        "text": "Hier ist das konkrete Demo-Szenario, das wir dem Betrieb vorspielen (oder ihn live anrufen lassen), **bevor** wir über Preise oder Verträge sprechen. --- ### SZENARIO: \"Der Montag-Morgen-Ansturm\" (Beispiel: Handwerk / Sanitär & Heizung) **Hintergrund:** Ein Kunde ruft um 08:15 Uhr an. Der Chef steht auf der Baustelle, das Büro ist unbesetzt. * **Anrufer (hek",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Finanzen",
@@ -133,36 +121,36 @@
       "name": "Business — Handwerk-Sichtbar",
       "dept": "Chancen",
       "iv": 360,
-      "out": "Hallo Herr [Name], ich bin [Dein Name] von „Handwerk-Sichtbar“ hier aus dem Vogelsberg. Wenn man in Lauterbach nach einem Dachdecker sucht, landet man online aktuell schnell bei der Konkurrenz – obwohl Sie hier vor Ort d",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "biz-vogelsbergbox",
       "name": "Business — Vogelsberg-Box",
       "dept": "Chancen",
       "iv": 720,
-      "out": "**SCHRITT:** Launch einer kostenlosen **„Smoke-Test“-Landingpage** (z. B. via Carrd.co oder Canva Websites) für die *„Vogelsberg-Starter-Box“* mit einem Vorbestell-/Wartelisten-Button. **WARUM:** Es beweist echte Endkund",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "biz-terminki",
       "name": "Business — Termin-/Anruf-KI",
       "dept": "Kunden",
       "iv": 720,
-      "out": "Hier ist das konkrete Demo-Szenario, das wir dem Betrieb vorspielen (oder ihn live anrufen lassen), **bevor** wir über Preise oder Verträge sprechen. --- ### SZENARIO: \"Der Montag-Morgen-Ansturm\" (Beispiel: Handwerk / Sa",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "biz-board",
       "name": "Business — Lagebericht",
       "dept": "Kommando",
       "iv": 480,
-      "out": "Hier ist der Lagebericht: * **Offerta:** Solider Leadflow | *Nächster Hebel:* Marge steigern durch harte Nachverhandlungen bei B2B-Partnern. * **Handwerk-Sichtbar:** Operativ stabil | *Nächster Hebel:* Fallstudien-Outbou",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-lauterbach",
@@ -322,18 +310,18 @@
       "name": "Direktvermarktung — Herbstein",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Vulkan-Brotzeitkiste“ ist ein flexibles Abo-Paket mit knackigem Saison-Gemüse, ehrlicher Vogelsberger Ahler Wurst, Hofkäse und frischem Bauernbrot, das wöchentlich rund um die Uhr aus einer gekühlten Abhols",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-herbstein",
       "name": "Vulkanregion-Tourismus — Herbstein",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**Erlebnis-Paket: „Feuer & Wasser – Herbsteiner Vulkan- & Thermen-Auszeit“** * **WAS:** Das Paket umfasst eine geführte Entdeckertour zu den imposanten Basaltformationen Herbsteins sowie ein anschließendes Tagesticket fü",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-herbstein",
@@ -1510,54 +1498,5 @@
     "used": 6,
     "cap": 600
   },
-  "recent": [
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-herbstein",
-      "via": "gemini",
-      "text": "**Erlebnis-Paket: „Feuer & Wasser – Herbsteiner Vulkan- & Thermen-Auszeit“** * **WAS:** Das Paket umfasst eine geführte Entdeckertour zu den imposanten Basaltformationen Herbsteins sowie ein anschließendes Tagesticket für die VulkanTherme inklusive einer entspannenden Vulkanstein-Massage. * **für WEN:** Dieses Angebot richtet sich an Paare und Genusswanderer",
-      "ts": "2026-11-30 01:19",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-herbstein",
-      "via": "gemini",
-      "text": "**WAS:** Die „Vulkan-Brotzeitkiste“ ist ein flexibles Abo-Paket mit knackigem Saison-Gemüse, ehrlicher Vogelsberger Ahler Wurst, Hofkäse und frischem Bauernbrot, das wöchentlich rund um die Uhr aus einer gekühlten Abholstation in Herbstein entnommen werden kann. **FÜR WEN:** Für Pendler und Familien aus der Region Herbstein, die nach Feierabend ohne Supermar",
-      "ts": "2026-11-30 01:19",
-      "age_min": 0
-    },
-    {
-      "dept": "Kommando",
-      "agent": "biz-board",
-      "via": "gemini",
-      "text": "Hier ist der Lagebericht: * **Offerta:** Solider Leadflow | *Nächster Hebel:* Marge steigern durch harte Nachverhandlungen bei B2B-Partnern. * **Handwerk-Sichtbar:** Operativ stabil | *Nächster Hebel:* Fallstudien-Outbound starten, um Neukunden-Closing-Rate zu erhöhen. * **Vogelsberg-Box:** Stabil, aber zeitintensiv | *Nächster Hebel:* B2B-Firmenkunden-Vorve",
-      "ts": "2026-11-30 01:19",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "biz-terminki",
-      "via": "gemini",
-      "text": "Hier ist das konkrete Demo-Szenario, das wir dem Betrieb vorspielen (oder ihn live anrufen lassen), **bevor** wir über Preise oder Verträge sprechen. --- ### SZENARIO: \"Der Montag-Morgen-Ansturm\" (Beispiel: Handwerk / Sanitär & Heizung) **Hintergrund:** Ein Kunde ruft um 08:15 Uhr an. Der Chef steht auf der Baustelle, das Büro ist unbesetzt. * **Anrufer (hek",
-      "ts": "2026-11-30 01:19",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "biz-vogelsbergbox",
-      "via": "gemini",
-      "text": "**SCHRITT:** Launch einer kostenlosen **„Smoke-Test“-Landingpage** (z. B. via Carrd.co oder Canva Websites) für die *„Vogelsberg-Starter-Box“* mit einem Vorbestell-/Wartelisten-Button. **WARUM:** Es beweist echte Endkunden-Nachfrage (Messung von Klicks und E-Mail-Eintragungen), **bevor** ich Geld für Warenbestand, Kühlkette oder Verträge ausgebe. Zudem habe ",
-      "ts": "2026-11-30 01:19",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "biz-handwerk",
-      "via": "gemini",
-      "text": "Hallo Herr [Name], ich bin [Dein Name] von „Handwerk-Sichtbar“ hier aus dem Vogelsberg. Wenn man in Lauterbach nach einem Dachdecker sucht, landet man online aktuell schnell bei der Konkurrenz – obwohl Sie hier vor Ort die ehrliche Arbeit machen. Ich helfe regionalen Handwerkern mit einem klaren Komplettpaket aus moderner Website, sauberm Google-Profil und f",
-      "ts": "2026-11-30 01:19",
-      "age_min": 0
-    }
-  ]
+  "recent": []
 }
