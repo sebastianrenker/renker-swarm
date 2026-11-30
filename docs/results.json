@@ -1,7 +1,135 @@
 {
-  "updated": "2026-11-29 19:04 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-11-30 01:19 UTC",
+  "total_results": 6,
+  "total_depts": 3,
+  "active": [
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-herbstein",
+      "title": "Vulkanregion-Tourismus — Herbstein  ·  Chancen",
+      "via": "gemini",
+      "text": "**Erlebnis-Paket: „Feuer & Wasser – Herbsteiner Vulkan- & Thermen-Auszeit“**\n\n* **WAS:** Das Paket umfasst eine geführte Entdeckertour zu den imposanten Basaltformationen Herbsteins sowie ein anschließendes Tagesticket für die VulkanTherme inklusive einer entspannenden Vulkanstein-Massage.\n* **für WEN:** Dieses Angebot richtet sich an Paare und Genusswanderer, die sanfte Naturaktivität im Vogelsberg perfekt mit regionaler Wellness verbinden möchten.\n* **ERSTER SCHRITT:** Wählen Sie auf unserer Buchungsseite Ihren Wunschtermin aus und sichern Sie sich Ihr digitales Komplett-Ticket mit garantiertem Massage-Zeitslot.",
+      "ts": "2026-11-30 01:19",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-herbstein",
+      "title": "Direktvermarktung — Herbstein  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** \nDie „Vulkan-Brotzeitkiste“ ist ein flexibles Abo-Paket mit knackigem Saison-Gemüse, ehrlicher Vogelsberger Ahler Wurst, Hofkäse und frischem Bauernbrot, das wöchentlich rund um die Uhr aus einer gekühlten Abholstation in Herbstein entnommen werden kann.\n\n**FÜR WEN:** \nFür Pendler und Familien aus der Region Herbstein, die nach Feierabend ohne Supermarkt-Stress echte Landqualität suchen, sowie für Urlauber und Camper der VulkanTherme.\n\n**ERSTER SCHRITT:** \nZwei benachbarte Höfe (z. B. Imker und Käser) sowie einen lokalen Bäcker an einen Tisch holen, um ein fixes Probepaket zu schnüren und dieses vier Wochen lang an 15 Test-Haushalte im Ort auszuliefern.",
+      "ts": "2026-11-30 01:19",
+      "age_min": 0
+    },
+    {
+      "dept": "Kommando",
+      "agent": "biz-board",
+      "title": "Business — Lagebericht  ·  Kommando",
+      "via": "gemini",
+      "text": "Hier ist der Lagebericht:\n\n*   **Offerta:** Solider Leadflow | *Nächster Hebel:* Marge steigern durch harte Nachverhandlungen bei B2B-Partnern.\n*   **Handwerk-Sichtbar:** Operativ stabil | *Nächster Hebel:* Fallstudien-Outbound starten, um Neukunden-Closing-Rate zu erhöhen.\n*   **Vogelsberg-Box:** Stabil, aber zeitintensiv | *Nächster Hebel:* B2B-Firmenkunden-Vorverkauf aufsetzen (Prozesse sonst auf Minimum fahren).\n*   **Termin-KI:** Produkt ist bereit, braucht Traction | *Nächster Hebel:* Erste 10 zahlende Kunden für wiederkehrenden Umsatz closen.\n\n---\n\n### DIE eine Sache für diese Woche:\n**100 % Fokus auf den Vertrieb von Termin-KI (10 Pilotkunden closen).** \n*Warum:* Hier liegt dein größter Hebel für skalierbaren, wiederkehrenden Umsatz (SaaS). Offerta und Handwerk-Sichtbar laufen stabil und brauchen aktuell nur Wartung, keine Extra-Energie.",
+      "ts": "2026-11-30 01:19",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "biz-terminki",
+      "title": "Business — Termin-/Anruf-KI  ·  Kunden",
+      "via": "gemini",
+      "text": "Hier ist das konkrete Demo-Szenario, das wir dem Betrieb vorspielen (oder ihn live anrufen lassen), **bevor** wir über Preise oder Verträge sprechen.\n\n---\n\n### SZENARIO: \"Der Montag-Morgen-Ansturm\" (Beispiel: Handwerk / Sanitär & Heizung)\n\n**Hintergrund:** Ein Kunde ruft um 08:15 Uhr an. Der Chef steht auf der Baustelle, das Büro ist unbesetzt.\n\n* **Anrufer (hektisch):** *\"Hallo? Ja, Guten Tag, Meier hier. Bei uns im Keller tropft seit heute Morgen die Heizung! Haben Sie heute noch jemanden, der vorbeikommen kann?\"*\n* **KI (ruhig, natürlich, unter 600ms Latenz):** *\"Guten Tag Herr Meier. Das schauen wir uns direkt an. Tritt das Wasser spritzend aus oder tropft es nur leicht?\"*\n* **Anrufer:** *\"Es tropft nur leicht, aber die Heizung macht komische Geräusche.\"*\n* **KI (qualifiziert):** *\"Alles klar, also kein akuter Rohrbruch, aber Handlungsbedarf. Ich habe für heute Nachmittag um 14:30 Uhr oder morgen Früh um 08:00 Uhr einen Fenster-Termin frei. Was passt Ihnen besser?\"*\n* **Anrufer:** *\"Heute Nachmittag 14:30 Uhr wäre super.\"*\n* **KI (Datenerfassung & Bestätigung):** *\"Perfekt. Ist die Adresse weiterhin die Hauptstraße 12 in Musterstadt? [...] Super, ich habe den Termin für 14:30 Uhr eingetragen. Sie bekommen gleich eine Bestätigung per SMS. Auf Wiederhören!\"*\n\n---\n\n### WAS ES ZEIGT\n\n1. **Natürlichkeit & Unterbrechbarkeit (Rencora Stack):** Die KI klingt wie eine echte Mitarbeiterin, antwortet ohne spürbare Verzögerung und lässt sich vom Anrufer ins Wort fallen, ohne den Faden zu verlieren.\n2. **Echte Qualifizierung statt Stumm-Abfragen:** Die KI unterscheidet eigenständig zwischen einem echten Notfall (*\"Wasser spritzt\"* -> Notfall-Kette/Chef anrufen) und einem regulären Termin (*\"tropft leicht\"* -> Kalenderbuchung).\n3. **Ergebnis ohne Aufwand:** Der Kunde legt auf und hat innerhalb von 5 Sekunden eine SMS auf dem Handy. Der Eintrag steht direkt im Branchen-Kalender des Betriebs.\n\n---\n\n### ERSTER TAG\n\nAm ersten Tag der Aufschaltung passiert im Betrieb exakt Folgendes:\n\n1. **Kein Systemwechsel:** Der Betrieb behält seine Festnetznummer. Es wird lediglich eine bedingte Rufumleitung eingerichtet (*\"Wenn besetzt\"* oder *\"Nach 15 Sekunden\"* -> KI).\n2. **Sofortige Entlastung:** Sobald das Telefon klingelt und niemand rangeht, übernimmt die KI lautlos.\n3. **Transparenz:** Nach jedem Telefonat erhält der Betrieb eine strukturierte Zusammenfassung per E-Mail/WhatsApp:  \n   * *Name, Telefonnummer, Anliegen, Dringlichkeit (Rot/Gelb/Grün) und gebuchter Termin.*",
+      "ts": "2026-11-30 01:19",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "biz-vogelsbergbox",
+      "title": "Business — Vogelsberg-Box  ·  Chancen",
+      "via": "gemini",
+      "text": "**SCHRITT:**  \nLaunch einer kostenlosen **„Smoke-Test“-Landingpage** (z. B. via Carrd.co oder Canva Websites) für die *„Vogelsberg-Starter-Box“* mit einem Vorbestell-/Wartelisten-Button.\n\n**WARUM:**  \nEs beweist echte Endkunden-Nachfrage (Messung von Klicks und E-Mail-Eintragungen), **bevor** ich Geld für Warenbestand, Kühlkette oder Verträge ausgebe. Zudem habe ich mit den gesammelten E-Mail-Adressen sofort ein valides Argument („Ich habe 100 Kunden, die kaufen wollen“), wenn ich im nächsten Schritt die Höfe anspreche.\n\n**erster Tag:**  \n*   **Vormittag:** Landingpage in 2 Stunden bauen. Inhalt: Ein ansprechendes Symbolbild einer Holzbox mit regionalen Produkten, die Textzeile *„Frische Hofprodukte aus dem Vogelsberg direkt an deine Haustür – Sei unter den ersten 50 Test-Käufern!“* und ein Formular (E-Mail & PLZ).\n*   **Nachmittag:** Den Link mit einem persönlichen Text in 3-5 lokalen Plattformen teilen (z. B. Facebook-Gruppen *„Alsfeld/Lauterbach/Vogelsberg“*, nebenan.de und im eigenen WhatsApp-Status). \n*   **Abend:** Erste Aufrufe und E-Mail-Eintragungen im Dashboard analysieren, um das Interesse im Vogelsberg live zu messen.",
+      "ts": "2026-11-30 01:19",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "biz-handwerk",
+      "title": "Business — Handwerk-Sichtbar  ·  Chancen",
+      "via": "gemini",
+      "text": "Hallo Herr [Name], ich bin [Dein Name] von „Handwerk-Sichtbar“ hier aus dem Vogelsberg. \n\nWenn man in Lauterbach nach einem Dachdecker sucht, landet man online aktuell schnell bei der Konkurrenz – obwohl Sie hier vor Ort die ehrliche Arbeit machen. \n\nIch helfe regionalen Handwerkern mit einem klaren Komplettpaket aus moderner Website, sauberm Google-Profil und festen Angeboten, damit die richtigen Kunden direkt bei Ihnen anfragen. \n\nSie haben damit null IT-Stress und bekommen genau die Aufträge aus der Umgebung, die sich für Ihren Betrieb auch wirklich lohnen. \n\nPasst es Ihnen, wenn ich diesen Donnerstag auf einen kurzen 10-Minuten-Kaffee bei Ihnen im Betrieb vorbeikschaue? \n\nIch zeige Ihnen direkt auf dem Tablet, wo Sie gerade noch Kunden liegen lassen – ganz unverbindlich und ohne Marketing-Blabla.",
+      "ts": "2026-11-30 01:19",
+      "age_min": 0
+    }
+  ],
+  "departments": [
+    {
+      "id": "Kommando",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Kommando",
+          "agent": "biz-board",
+          "title": "Business — Lagebericht  ·  Kommando",
+          "via": "gemini",
+          "text": "Hier ist der Lagebericht:\n\n*   **Offerta:** Solider Leadflow | *Nächster Hebel:* Marge steigern durch harte Nachverhandlungen bei B2B-Partnern.\n*   **Handwerk-Sichtbar:** Operativ stabil | *Nächster Hebel:* Fallstudien-Outbound starten, um Neukunden-Closing-Rate zu erhöhen.\n*   **Vogelsberg-Box:** Stabil, aber zeitintensiv | *Nächster Hebel:* B2B-Firmenkunden-Vorverkauf aufsetzen (Prozesse sonst auf Minimum fahren).\n*   **Termin-KI:** Produkt ist bereit, braucht Traction | *Nächster Hebel:* Erste 10 zahlende Kunden für wiederkehrenden Umsatz closen.\n\n---\n\n### DIE eine Sache für diese Woche:\n**100 % Fokus auf den Vertrieb von Termin-KI (10 Pilotkunden closen).** \n*Warum:* Hier liegt dein größter Hebel für skalierbaren, wiederkehrenden Umsatz (SaaS). Offerta und Handwerk-Sichtbar laufen stabil und brauchen aktuell nur Wartung, keine Extra-Energie.",
+          "ts": "2026-11-30 01:19",
+          "age_min": 0
+        }
+      ]
+    },
+    {
+      "id": "Chancen",
+      "count": 4,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "tourismus-herbstein",
+          "title": "Vulkanregion-Tourismus — Herbstein  ·  Chancen",
+          "via": "gemini",
+          "text": "**Erlebnis-Paket: „Feuer & Wasser – Herbsteiner Vulkan- & Thermen-Auszeit“**\n\n* **WAS:** Das Paket umfasst eine geführte Entdeckertour zu den imposanten Basaltformationen Herbsteins sowie ein anschließendes Tagesticket für die VulkanTherme inklusive einer entspannenden Vulkanstein-Massage.\n* **für WEN:** Dieses Angebot richtet sich an Paare und Genusswanderer, die sanfte Naturaktivität im Vogelsberg perfekt mit regionaler Wellness verbinden möchten.\n* **ERSTER SCHRITT:** Wählen Sie auf unserer Buchungsseite Ihren Wunschtermin aus und sichern Sie sich Ihr digitales Komplett-Ticket mit garantiertem Massage-Zeitslot.",
+          "ts": "2026-11-30 01:19",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "direkt-herbstein",
+          "title": "Direktvermarktung — Herbstein  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** \nDie „Vulkan-Brotzeitkiste“ ist ein flexibles Abo-Paket mit knackigem Saison-Gemüse, ehrlicher Vogelsberger Ahler Wurst, Hofkäse und frischem Bauernbrot, das wöchentlich rund um die Uhr aus einer gekühlten Abholstation in Herbstein entnommen werden kann.\n\n**FÜR WEN:** \nFür Pendler und Familien aus der Region Herbstein, die nach Feierabend ohne Supermarkt-Stress echte Landqualität suchen, sowie für Urlauber und Camper der VulkanTherme.\n\n**ERSTER SCHRITT:** \nZwei benachbarte Höfe (z. B. Imker und Käser) sowie einen lokalen Bäcker an einen Tisch holen, um ein fixes Probepaket zu schnüren und dieses vier Wochen lang an 15 Test-Haushalte im Ort auszuliefern.",
+          "ts": "2026-11-30 01:19",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "biz-vogelsbergbox",
+          "title": "Business — Vogelsberg-Box  ·  Chancen",
+          "via": "gemini",
+          "text": "**SCHRITT:**  \nLaunch einer kostenlosen **„Smoke-Test“-Landingpage** (z. B. via Carrd.co oder Canva Websites) für die *„Vogelsberg-Starter-Box“* mit einem Vorbestell-/Wartelisten-Button.\n\n**WARUM:**  \nEs beweist echte Endkunden-Nachfrage (Messung von Klicks und E-Mail-Eintragungen), **bevor** ich Geld für Warenbestand, Kühlkette oder Verträge ausgebe. Zudem habe ich mit den gesammelten E-Mail-Adressen sofort ein valides Argument („Ich habe 100 Kunden, die kaufen wollen“), wenn ich im nächsten Schritt die Höfe anspreche.\n\n**erster Tag:**  \n*   **Vormittag:** Landingpage in 2 Stunden bauen. Inhalt: Ein ansprechendes Symbolbild einer Holzbox mit regionalen Produkten, die Textzeile *„Frische Hofprodukte aus dem Vogelsberg direkt an deine Haustür – Sei unter den ersten 50 Test-Käufern!“* und ein Formular (E-Mail & PLZ).\n*   **Nachmittag:** Den Link mit einem persönlichen Text in 3-5 lokalen Plattformen teilen (z. B. Facebook-Gruppen *„Alsfeld/Lauterbach/Vogelsberg“*, nebenan.de und im eigenen WhatsApp-Status). \n*   **Abend:** Erste Aufrufe und E-Mail-Eintragungen im Dashboard analysieren, um das Interesse im Vogelsberg live zu messen.",
+          "ts": "2026-11-30 01:19",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "biz-handwerk",
+          "title": "Business — Handwerk-Sichtbar  ·  Chancen",
+          "via": "gemini",
+          "text": "Hallo Herr [Name], ich bin [Dein Name] von „Handwerk-Sichtbar“ hier aus dem Vogelsberg. \n\nWenn man in Lauterbach nach einem Dachdecker sucht, landet man online aktuell schnell bei der Konkurrenz – obwohl Sie hier vor Ort die ehrliche Arbeit machen. \n\nIch helfe regionalen Handwerkern mit einem klaren Komplettpaket aus moderner Website, sauberm Google-Profil und festen Angeboten, damit die richtigen Kunden direkt bei Ihnen anfragen. \n\nSie haben damit null IT-Stress und bekommen genau die Aufträge aus der Umgebung, die sich für Ihren Betrieb auch wirklich lohnen. \n\nPasst es Ihnen, wenn ich diesen Donnerstag auf einen kurzen 10-Minuten-Kaffee bei Ihnen im Betrieb vorbeikschaue? \n\nIch zeige Ihnen direkt auf dem Tablet, wo Sie gerade noch Kunden liegen lassen – ganz unverbindlich und ohne Marketing-Blabla.",
+          "ts": "2026-11-30 01:19",
+          "age_min": 0
+        }
+      ]
+    },
+    {
+      "id": "Kunden",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "biz-terminki",
+          "title": "Business — Termin-/Anruf-KI  ·  Kunden",
+          "via": "gemini",
+          "text": "Hier ist das konkrete Demo-Szenario, das wir dem Betrieb vorspielen (oder ihn live anrufen lassen), **bevor** wir über Preise oder Verträge sprechen.\n\n---\n\n### SZENARIO: \"Der Montag-Morgen-Ansturm\" (Beispiel: Handwerk / Sanitär & Heizung)\n\n**Hintergrund:** Ein Kunde ruft um 08:15 Uhr an. Der Chef steht auf der Baustelle, das Büro ist unbesetzt.\n\n* **Anrufer (hektisch):** *\"Hallo? Ja, Guten Tag, Meier hier. Bei uns im Keller tropft seit heute Morgen die Heizung! Haben Sie heute noch jemanden, der vorbeikommen kann?\"*\n* **KI (ruhig, natürlich, unter 600ms Latenz):** *\"Guten Tag Herr Meier. Das schauen wir uns direkt an. Tritt das Wasser spritzend aus oder tropft es nur leicht?\"*\n* **Anrufer:** *\"Es tropft nur leicht, aber die Heizung macht komische Geräusche.\"*\n* **KI (qualifiziert):** *\"Alles klar, also kein akuter Rohrbruch, aber Handlungsbedarf. Ich habe für heute Nachmittag um 14:30 Uhr oder morgen Früh um 08:00 Uhr einen Fenster-Termin frei. Was passt Ihnen besser?\"*\n* **Anrufer:** *\"Heute Nachmittag 14:30 Uhr wäre super.\"*\n* **KI (Datenerfassung & Bestätigung):** *\"Perfekt. Ist die Adresse weiterhin die Hauptstraße 12 in Musterstadt? [...] Super, ich habe den Termin für 14:30 Uhr eingetragen. Sie bekommen gleich eine Bestätigung per SMS. Auf Wiederhören!\"*\n\n---\n\n### WAS ES ZEIGT\n\n1. **Natürlichkeit & Unterbrechbarkeit (Rencora Stack):** Die KI klingt wie eine echte Mitarbeiterin, antwortet ohne spürbare Verzögerung und lässt sich vom Anrufer ins Wort fallen, ohne den Faden zu verlieren.\n2. **Echte Qualifizierung statt Stumm-Abfragen:** Die KI unterscheidet eigenständig zwischen einem echten Notfall (*\"Wasser spritzt\"* -> Notfall-Kette/Chef anrufen) und einem regulären Termin (*\"tropft leicht\"* -> Kalenderbuchung).\n3. **Ergebnis ohne Aufwand:** Der Kunde legt auf und hat innerhalb von 5 Sekunden eine SMS auf dem Handy. Der Eintrag steht direkt im Branchen-Kalender des Betriebs.\n\n---\n\n### ERSTER TAG\n\nAm ersten Tag der Aufschaltung passiert im Betrieb exakt Folgendes:\n\n1. **Kein Systemwechsel:** Der Betrieb behält seine Festnetznummer. Es wird lediglich eine bedingte Rufumleitung eingerichtet (*\"Wenn besetzt\"* oder *\"Nach 15 Sekunden\"* -> KI).\n2. **Sofortige Entlastung:** Sobald das Telefon klingelt und niemand rangeht, übernimmt die KI lautlos.\n3. **Transparenz:** Nach jedem Telefonat erhält der Betrieb eine strukturierte Zusammenfassung per E-Mail/WhatsApp:  \n   * *Name, Telefonnummer, Anliegen, Dringlichkeit (Rot/Gelb/Grün) und gebuchter Termin.*",
+          "ts": "2026-11-30 01:19",
+          "age_min": 0
+        }
+      ]
+    }
+  ]
 }
