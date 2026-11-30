@@ -1,7 +1,129 @@
 {
-  "updated": "2026-11-30 10:10 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-11-30 23:23 UTC",
+  "total_results": 6,
+  "total_depts": 2,
+  "active": [
+    {
+      "dept": "Kunden",
+      "agent": "senioren-grebenhain",
+      "title": "Senioren-Alltagsdienste — Grebenhain  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS:** Ein verlässlicher, nachbarschaftlicher Begleit- und Fahrdienst („Dorf-Mobil“), der Senioren direkt an der Haustür abholt, zu Terminen oder Besorgungen bringt und ihnen vor Ort aufmerksam zur Seite steht.\n\n**WARUM HIER:** Da die Gemeinde Grebenhain aus 15 weit verstreuten Ortsteilen im Vogelsberg besteht, sichert dieser Dienst die eigenständige Lebensführung und Teilnahme am Gemeinschaftsleben, wenn der eigene Pkw wegfällt.\n\n**ERSTER SCHRITT:** In Kooperation mit der Gemeinde und den Ortsbeiräten ein Auftakttreffen organisieren, um ehrenamtliche Fahrerinnen und Fahrer zu gewinnen und die konkreten Fahrtbedarfe der älteren Bürgerinnen und Bürger abzufragen.",
+      "ts": "2026-11-30 23:23",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-grebenhain",
+      "title": "Vulkanregion-Tourismus — Grebenhain  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Das Paket „Vulkan-Picknick & E-Bike-Panorama“ beinhaltet einen Tag mit Leih-E-Bikes, eine digitale Routenführung zu den beeindruckendsten Basaltformationen rund um Grebenhain und einen Rucksack voller regionaler Vogelsberger Delikatessen.\n\n**fuer WEN:** Das Angebot ist perfekt für naturbegeisterte Paare, Aktive und Genussurlauber, die die vulkanische Landschaft entspannt und ohne eigenen Vorbereitungsaufwand auf zwei Rädern erkunden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Buchungsseite Ihren Wunschtermin aus und sichern Sie sich Ihr Erlebnis-Paket mit nur wenigen Klicks direkt online.",
+      "ts": "2026-11-30 23:23",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-grebenhain",
+      "title": "Direktvermarktung — Grebenhain  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Eine wöchentliche „Vogelsberger Feierabend-Kiste“ im flexiblen Abo, vollgepackt mit frischem Bauernbrot, Hausmacher Wurst, regionalem Käse und Saison-Gemüse direkt von Höfen rund um den Hoherodskopf.\n\n**FÜR WEN:** Für beschäftigte Familien und Pendler aus Grebenhain und den Ortsteilen, die ehrliche, heimische Lebensmittel schätzen, aber unter der Woche keine Zeit für Klapper-Touren von Hof zu Hof haben.\n\n**ERSTER SCHRITT:** Zwei lokale Landwirte, den Dorf-Bäcker und den Metzger an einen Tisch holen, um ein simples Test-Paket zusammenzustellen und über die Dorffunk-App oder Aushänge 20 Test-Abonnenten zu suchen.",
+      "ts": "2026-11-30 23:23",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-grebenhain",
+      "title": "Handwerk-Sichtbarkeit — Grebenhain  ·  Chancen",
+      "via": "gemini",
+      "text": "**Betriebstyp:** \nEin **Heizungs- und Sanitärbetrieb (SHK)** in Grebenhain. *(Grund: Hoher Suchbedarf bei Notfällen im Winter sowie bei der aktuellen Nachfrage nach Wärmepumpen/Heizungstausch in der Region Vogelsberg.)*\n\n**Ansprache-Idee (1 Satz):**\n„Hallo [Name], wenn in Grebenhain und den Ortsteilen die Heizung ausfällt oder modernisiert werden soll, suchen die Leute zuerst auf dem Smartphone – sorgen wir dafür, dass sie direkt bei Ihnen anrufen und diese Aufträge nicht an Betriebe aus Lauterbach oder Fulda verlieren.“",
+      "ts": "2026-11-30 23:23",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-grebenhain",
+      "title": "Chancen-Scout — Grebenhain  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler E-Bike-Pannen-, Reparatur- und Gepäcktransport-Service für Ausflügler sowie für die heimische Bevölkerung.\n\n**WARUM HIER:** Grebenhain liegt direkt am stark frequentierten Vulkanradweg, besitzt jedoch keine eigene Fahrradwerkstatt, um den riesigen Bedarf der E-Bike-Touristen und der älter werdenden Anwohner vor Ort zu bedienen.\n\n**ERSTER SCHRITT:** Einen Gebrauchtwagen mit Basis-Werkzeug ausstatten, Flyer bei den Gastronomen entlang des Radwegs auslegen und eine WhatsApp-Notfall-Hotline schalten.",
+      "ts": "2026-11-30 23:23",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-herbstein",
+      "title": "Senioren-Alltagsdienste — Herbstein  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS:** \nEin mobiler Nachbarschafts- und Besorgungsdienst („Dorf-Paten“), der Seniorinnen und Senioren in den Ortsteilen verlässlich mit Lebensmitteln, Medikamenten und wertvoller Gesellschaft versorgt.\n\n**WARUM HIER:** \nDurch die Lage im Vogelsberg und die weiten Wege zwischen den acht verstreuten Ortsteilen Herbsteins fallen tägliche Besorgungen ohne eigenes Auto oder gute Busverbindungen besonders schwer.\n\n**ERSTER SCHRITT:** \nGemeinsam mit der Stadt Herbstein und den Ortsbeiräten wird eine zentrale Telefonnummer für Hilfegesuche geschaltet und über das örtliche Mitteilungsblatt bekannt gemacht.",
+      "ts": "2026-11-30 23:23",
+      "age_min": 0
+    }
+  ],
+  "departments": [
+    {
+      "id": "Chancen",
+      "count": 4,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "tourismus-grebenhain",
+          "title": "Vulkanregion-Tourismus — Grebenhain  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Das Paket „Vulkan-Picknick & E-Bike-Panorama“ beinhaltet einen Tag mit Leih-E-Bikes, eine digitale Routenführung zu den beeindruckendsten Basaltformationen rund um Grebenhain und einen Rucksack voller regionaler Vogelsberger Delikatessen.\n\n**fuer WEN:** Das Angebot ist perfekt für naturbegeisterte Paare, Aktive und Genussurlauber, die die vulkanische Landschaft entspannt und ohne eigenen Vorbereitungsaufwand auf zwei Rädern erkunden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Buchungsseite Ihren Wunschtermin aus und sichern Sie sich Ihr Erlebnis-Paket mit nur wenigen Klicks direkt online.",
+          "ts": "2026-11-30 23:23",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "direkt-grebenhain",
+          "title": "Direktvermarktung — Grebenhain  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Eine wöchentliche „Vogelsberger Feierabend-Kiste“ im flexiblen Abo, vollgepackt mit frischem Bauernbrot, Hausmacher Wurst, regionalem Käse und Saison-Gemüse direkt von Höfen rund um den Hoherodskopf.\n\n**FÜR WEN:** Für beschäftigte Familien und Pendler aus Grebenhain und den Ortsteilen, die ehrliche, heimische Lebensmittel schätzen, aber unter der Woche keine Zeit für Klapper-Touren von Hof zu Hof haben.\n\n**ERSTER SCHRITT:** Zwei lokale Landwirte, den Dorf-Bäcker und den Metzger an einen Tisch holen, um ein simples Test-Paket zusammenzustellen und über die Dorffunk-App oder Aushänge 20 Test-Abonnenten zu suchen.",
+          "ts": "2026-11-30 23:23",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "handwerk-grebenhain",
+          "title": "Handwerk-Sichtbarkeit — Grebenhain  ·  Chancen",
+          "via": "gemini",
+          "text": "**Betriebstyp:** \nEin **Heizungs- und Sanitärbetrieb (SHK)** in Grebenhain. *(Grund: Hoher Suchbedarf bei Notfällen im Winter sowie bei der aktuellen Nachfrage nach Wärmepumpen/Heizungstausch in der Region Vogelsberg.)*\n\n**Ansprache-Idee (1 Satz):**\n„Hallo [Name], wenn in Grebenhain und den Ortsteilen die Heizung ausfällt oder modernisiert werden soll, suchen die Leute zuerst auf dem Smartphone – sorgen wir dafür, dass sie direkt bei Ihnen anrufen und diese Aufträge nicht an Betriebe aus Lauterbach oder Fulda verlieren.“",
+          "ts": "2026-11-30 23:23",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "chancen-grebenhain",
+          "title": "Chancen-Scout — Grebenhain  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Ein mobiler E-Bike-Pannen-, Reparatur- und Gepäcktransport-Service für Ausflügler sowie für die heimische Bevölkerung.\n\n**WARUM HIER:** Grebenhain liegt direkt am stark frequentierten Vulkanradweg, besitzt jedoch keine eigene Fahrradwerkstatt, um den riesigen Bedarf der E-Bike-Touristen und der älter werdenden Anwohner vor Ort zu bedienen.\n\n**ERSTER SCHRITT:** Einen Gebrauchtwagen mit Basis-Werkzeug ausstatten, Flyer bei den Gastronomen entlang des Radwegs auslegen und eine WhatsApp-Notfall-Hotline schalten.",
+          "ts": "2026-11-30 23:23",
+          "age_min": 0
+        }
+      ]
+    },
+    {
+      "id": "Kunden",
+      "count": 2,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "senioren-grebenhain",
+          "title": "Senioren-Alltagsdienste — Grebenhain  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:** Ein verlässlicher, nachbarschaftlicher Begleit- und Fahrdienst („Dorf-Mobil“), der Senioren direkt an der Haustür abholt, zu Terminen oder Besorgungen bringt und ihnen vor Ort aufmerksam zur Seite steht.\n\n**WARUM HIER:** Da die Gemeinde Grebenhain aus 15 weit verstreuten Ortsteilen im Vogelsberg besteht, sichert dieser Dienst die eigenständige Lebensführung und Teilnahme am Gemeinschaftsleben, wenn der eigene Pkw wegfällt.\n\n**ERSTER SCHRITT:** In Kooperation mit der Gemeinde und den Ortsbeiräten ein Auftakttreffen organisieren, um ehrenamtliche Fahrerinnen und Fahrer zu gewinnen und die konkreten Fahrtbedarfe der älteren Bürgerinnen und Bürger abzufragen.",
+          "ts": "2026-11-30 23:23",
+          "age_min": 0
+        },
+        {
+          "dept": "Kunden",
+          "agent": "senioren-herbstein",
+          "title": "Senioren-Alltagsdienste — Herbstein  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:** \nEin mobiler Nachbarschafts- und Besorgungsdienst („Dorf-Paten“), der Seniorinnen und Senioren in den Ortsteilen verlässlich mit Lebensmitteln, Medikamenten und wertvoller Gesellschaft versorgt.\n\n**WARUM HIER:** \nDurch die Lage im Vogelsberg und die weiten Wege zwischen den acht verstreuten Ortsteilen Herbsteins fallen tägliche Besorgungen ohne eigenes Auto oder gute Busverbindungen besonders schwer.\n\n**ERSTER SCHRITT:** \nGemeinsam mit der Stadt Herbstein und den Ortsbeiräten wird eine zentrale Telefonnummer für Hilfegesuche geschaltet und über das örtliche Mitteilungsblatt bekannt gemacht.",
+          "ts": "2026-11-30 23:23",
+          "age_min": 0
+        }
+      ]
+    }
+  ]
 }
