@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T23:23Z",
+  "updated": "2026-12-01T11:59Z",
   "agents_total": 162,
   "worked": 6,
   "departments": [
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Das Paket „Vulkan-Picknick & E-Bike-Panorama“ beinhaltet einen Tag mit Leih-E-Bikes, eine digitale Routenführung zu den beeindruckendsten Basaltformationen rund um Grebenhain und einen Rucksack voller regionaler Vogelsberger Delikatessen. **fuer WEN:** Das Angebot ist perfekt für naturbegeisterte Paare, Aktive und Genussurlauber, die die vulkanische",
+        "text": "**WAS:** Ein mobiler Haus-, Hof- und Kleinreparatur-Dienst für die sechs Kirtorfer Ortsteile, der Senioren bei der Gebäudeinstandhaltung unterstützt und Pendlern einen verlässlichen Abwesenheits- und Wartungsservice bietet. **WARUM HIER:** In den ländlichen Kirtorfer Teilorten gibt es einen hohen Bestand an älteren Einfamilienhäusern mit älteren Bewohnern so",
         "age_min": 0
       }
     },
@@ -32,7 +32,7 @@
       "count": 32,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Ein verlässlicher, nachbarschaftlicher Begleit- und Fahrdienst („Dorf-Mobil“), der Senioren direkt an der Haustür abholt, zu Terminen oder Besorgungen bringt und ihnen vor Ort aufmerksam zur Seite steht. **WARUM HIER:** Da die Gemeinde Grebenhain aus 15 weit verstreuten Ortsteilen im Vogelsberg besteht, sichert dieser Dienst die eigenständige Lebens",
+        "text": "**WAS:** Ein mobiler Begleit- und Fahrservice auf Augenhöhe, der ältere Menschen aus den umliegenden Ortsteilen verlässlich zu Ärztinnen, Einkäufen oder Gemeinschaftstreffen in die Kernstadt bringt und sie vor Ort geduldig unterstützt. **WARUM HIER:** In den dreizehn teils hügelig und isoliert gelegenen Ortsteilen von Homberg (Ohm) fehlen meist Geschäfte des",
         "age_min": 0
       }
     },
@@ -336,108 +336,108 @@
       "name": "Senioren-Alltagsdienste — Herbstein",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein mobiler Nachbarschafts- und Besorgungsdienst („Dorf-Paten“), der Seniorinnen und Senioren in den Ortsteilen verlässlich mit Lebensmitteln, Medikamenten und wertvoller Gesellschaft versorgt. **WARUM HIER:** D",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-grebenhain",
       "name": "Chancen-Scout — Grebenhain",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler E-Bike-Pannen-, Reparatur- und Gepäcktransport-Service für Ausflügler sowie für die heimische Bevölkerung. **WARUM HIER:** Grebenhain liegt direkt am stark frequentierten Vulkanradweg, besitzt jedoch",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-grebenhain",
       "name": "Handwerk-Sichtbarkeit — Grebenhain",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Ein **Heizungs- und Sanitärbetrieb (SHK)** in Grebenhain. *(Grund: Hoher Suchbedarf bei Notfällen im Winter sowie bei der aktuellen Nachfrage nach Wärmepumpen/Heizungstausch in der Region Vogelsberg.)* *",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-grebenhain",
       "name": "Direktvermarktung — Grebenhain",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Eine wöchentliche „Vogelsberger Feierabend-Kiste“ im flexiblen Abo, vollgepackt mit frischem Bauernbrot, Hausmacher Wurst, regionalem Käse und Saison-Gemüse direkt von Höfen rund um den Hoherodskopf. **FÜR WEN:*",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-grebenhain",
       "name": "Vulkanregion-Tourismus — Grebenhain",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Das Paket „Vulkan-Picknick & E-Bike-Panorama“ beinhaltet einen Tag mit Leih-E-Bikes, eine digitale Routenführung zu den beeindruckendsten Basaltformationen rund um Grebenhain und einen Rucksack voller regionaler",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-grebenhain",
       "name": "Senioren-Alltagsdienste — Grebenhain",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein verlässlicher, nachbarschaftlicher Begleit- und Fahrdienst („Dorf-Mobil“), der Senioren direkt an der Haustür abholt, zu Terminen oder Besorgungen bringt und ihnen vor Ort aufmerksam zur Seite steht. **WARUM",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-homberg-ohm",
       "name": "Chancen-Scout — Homberg (Ohm)",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Mobile Genuss-E-Bike-Station für Tagestouren, die hochwertige E-Bikes im Paket mit gefüllten Picknick-Rucksäcken voller regionaler Vogelsberger Spezialitäten kontaktlos an Ausflügler vermietet. **WARUM HIER:** H",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-homberg-ohm",
       "name": "Handwerk-Sichtbarkeit — Homberg (Ohm)",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Eine **Zimmerei / Dachdeckerei mit Fokus auf Fachwerk- und Altbausanierung** in Homberg (Ohm). *(Gerade in einer Region mit vielen historischen Gebäuden suchen Eigentümer gezielt nach Spezialisten mit si",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-homberg-ohm",
       "name": "Direktvermarktung — Homberg (Ohm)",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Vogelsberger Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit saisonalem Gemüse, frischen Eiern, Bauernbrot und Wurst direkt von Höfen rund um Homberg (Ohm), geliefert an zentrale Abholstationen im Ort",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-homberg-ohm",
       "name": "Vulkanregion-Tourismus — Homberg (Ohm)",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Erlebnis-Paket: „Schloss-Picknick & Historien-Walk in Homberg (Ohm)“** * **WAS:** Du erhältst einen reich gefüllten Picknickkorb mit regionalen Vogelsberger Spezialitäten sowie Zugang zu einer interaktiven Audio-Führun",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-homberg-ohm",
       "name": "Senioren-Alltagsdienste — Homberg (Ohm)",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Begleit- und Fahrservice auf Augenhöhe, der ältere Menschen aus den umliegenden Ortsteilen verlässlich zu Ärztinnen, Einkäufen oder Gemeinschaftstreffen in die Kernstadt bringt und sie vor Ort geduld",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-kirtorf",
       "name": "Chancen-Scout — Kirtorf",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Haus-, Hof- und Kleinreparatur-Dienst für die sechs Kirtorfer Ortsteile, der Senioren bei der Gebäudeinstandhaltung unterstützt und Pendlern einen verlässlichen Abwesenheits- und Wartungsservice biet",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-kirtorf",
@@ -1503,56 +1503,56 @@
     }
   ],
   "budget": {
-    "used": 12,
+    "used": 6,
     "cap": 600
   },
   "recent": [
     {
-      "dept": "Kunden",
-      "agent": "senioren-grebenhain",
-      "via": "gemini",
-      "text": "**WAS:** Ein verlässlicher, nachbarschaftlicher Begleit- und Fahrdienst („Dorf-Mobil“), der Senioren direkt an der Haustür abholt, zu Terminen oder Besorgungen bringt und ihnen vor Ort aufmerksam zur Seite steht. **WARUM HIER:** Da die Gemeinde Grebenhain aus 15 weit verstreuten Ortsteilen im Vogelsberg besteht, sichert dieser Dienst die eigenständige Lebens",
-      "ts": "2026-11-30 23:23",
-      "age_min": 0
-    },
-    {
       "dept": "Chancen",
-      "agent": "tourismus-grebenhain",
+      "agent": "chancen-kirtorf",
       "via": "gemini",
-      "text": "**WAS:** Das Paket „Vulkan-Picknick & E-Bike-Panorama“ beinhaltet einen Tag mit Leih-E-Bikes, eine digitale Routenführung zu den beeindruckendsten Basaltformationen rund um Grebenhain und einen Rucksack voller regionaler Vogelsberger Delikatessen. **fuer WEN:** Das Angebot ist perfekt für naturbegeisterte Paare, Aktive und Genussurlauber, die die vulkanische",
-      "ts": "2026-11-30 23:23",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-grebenhain",
-      "via": "gemini",
-      "text": "**WAS:** Eine wöchentliche „Vogelsberger Feierabend-Kiste“ im flexiblen Abo, vollgepackt mit frischem Bauernbrot, Hausmacher Wurst, regionalem Käse und Saison-Gemüse direkt von Höfen rund um den Hoherodskopf. **FÜR WEN:** Für beschäftigte Familien und Pendler aus Grebenhain und den Ortsteilen, die ehrliche, heimische Lebensmittel schätzen, aber unter der Woc",
-      "ts": "2026-11-30 23:23",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-grebenhain",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Ein **Heizungs- und Sanitärbetrieb (SHK)** in Grebenhain. *(Grund: Hoher Suchbedarf bei Notfällen im Winter sowie bei der aktuellen Nachfrage nach Wärmepumpen/Heizungstausch in der Region Vogelsberg.)* **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn in Grebenhain und den Ortsteilen die Heizung ausfällt oder modernisiert werden soll, suchen ",
-      "ts": "2026-11-30 23:23",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-grebenhain",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike-Pannen-, Reparatur- und Gepäcktransport-Service für Ausflügler sowie für die heimische Bevölkerung. **WARUM HIER:** Grebenhain liegt direkt am stark frequentierten Vulkanradweg, besitzt jedoch keine eigene Fahrradwerkstatt, um den riesigen Bedarf der E-Bike-Touristen und der älter werdenden Anwohner vor Ort zu bedienen. **ERSTER S",
-      "ts": "2026-11-30 23:23",
+      "text": "**WAS:** Ein mobiler Haus-, Hof- und Kleinreparatur-Dienst für die sechs Kirtorfer Ortsteile, der Senioren bei der Gebäudeinstandhaltung unterstützt und Pendlern einen verlässlichen Abwesenheits- und Wartungsservice bietet. **WARUM HIER:** In den ländlichen Kirtorfer Teilorten gibt es einen hohen Bestand an älteren Einfamilienhäusern mit älteren Bewohnern so",
+      "ts": "2026-12-01 11:59",
       "age_min": 0
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-herbstein",
+      "agent": "senioren-homberg-ohm",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler Nachbarschafts- und Besorgungsdienst („Dorf-Paten“), der Seniorinnen und Senioren in den Ortsteilen verlässlich mit Lebensmitteln, Medikamenten und wertvoller Gesellschaft versorgt. **WARUM HIER:** Durch die Lage im Vogelsberg und die weiten Wege zwischen den acht verstreuten Ortsteilen Herbsteins fallen tägliche Besorgungen ohne eigenes",
-      "ts": "2026-11-30 23:23",
+      "text": "**WAS:** Ein mobiler Begleit- und Fahrservice auf Augenhöhe, der ältere Menschen aus den umliegenden Ortsteilen verlässlich zu Ärztinnen, Einkäufen oder Gemeinschaftstreffen in die Kernstadt bringt und sie vor Ort geduldig unterstützt. **WARUM HIER:** In den dreizehn teils hügelig und isoliert gelegenen Ortsteilen von Homberg (Ohm) fehlen meist Geschäfte des",
+      "ts": "2026-12-01 11:59",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-homberg-ohm",
+      "via": "gemini",
+      "text": "**Erlebnis-Paket: „Schloss-Picknick & Historien-Walk in Homberg (Ohm)“** * **WAS:** Du erhältst einen reich gefüllten Picknickkorb mit regionalen Vogelsberger Spezialitäten sowie Zugang zu einer interaktiven Audio-Führung durch den historischen Schlossgarten und die Altstadt von Homberg. * **fuer WEN:** Das Angebot richtet sich an Paare, kleine Freundesgrupp",
+      "ts": "2026-12-01 11:59",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-homberg-ohm",
+      "via": "gemini",
+      "text": "**WAS:** Die „Vogelsberger Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit saisonalem Gemüse, frischen Eiern, Bauernbrot und Wurst direkt von Höfen rund um Homberg (Ohm), geliefert an zentrale Abholstationen im Ort. **für WEN:** Für berufstätige Familien und Pendler aus der Region, die ehrliche Landprodukte schätzen, aber unter der Woche keine Zeit für",
+      "ts": "2026-12-01 11:59",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-homberg-ohm",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Eine **Zimmerei / Dachdeckerei mit Fokus auf Fachwerk- und Altbausanierung** in Homberg (Ohm). *(Gerade in einer Region mit vielen historischen Gebäuden suchen Eigentümer gezielt nach Spezialisten mit sichtbaren Referenzen).* **Ansprache-Idee:** „Viele Hausbesitzer in und um Homberg suchen online gezielt nach Fachbetrieben für Fachwerk- und ",
+      "ts": "2026-12-01 11:59",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-homberg-ohm",
+      "via": "gemini",
+      "text": "**WAS:** Mobile Genuss-E-Bike-Station für Tagestouren, die hochwertige E-Bikes im Paket mit gefüllten Picknick-Rucksäcken voller regionaler Vogelsberger Spezialitäten kontaktlos an Ausflügler vermietet. **WARUM HIER:** Homberg (Ohm) besitzt mit dem Schloss, der Fachwerk-Kulisse und dem Ohmtal-Radweg perfektes Potenzial für den Tagestourismus aus dem Raum Gie",
+      "ts": "2026-12-01 11:59",
       "age_min": 0
     }
   ]
