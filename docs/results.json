@@ -1,126 +1,126 @@
 {
-  "updated": "2026-12-04 17:02 UTC",
+  "updated": "2026-12-04 23:54 UTC",
   "total_results": 6,
   "total_depts": 2,
   "active": [
     {
-      "dept": "Chancen",
-      "agent": "direkt-romrod",
-      "title": "Direktvermarktung — Romrod  ·  Chancen",
+      "dept": "Kunden",
+      "agent": "senioren-feldatal",
+      "title": "Senioren-Alltagsdienste — Feldatal  ·  Kunden",
       "via": "gemini",
-      "text": "**WAS:** Eine regionale „Vogelsberger Feierabend-Box“ im Abo mit frischem Landbrot, Hausmacher Wurst, Hofkäse und saisonalem Gemüsekorb direkt von Erzeugern rund um Romrod.\n\n**für WEN:** Für Pendler und beschäftigte Familien aus der Region, die ehrliche Lebensmittel aus der Heimat wollen, aber unter der Woche keine Zeit für Vor-Ort-Einkäufe auf verschiedenen Höfen haben.\n\n**ERSTER SCHRITT:** Zwei Partner-Höfe sowie eine lokale Bäckerei an einen Tisch holen und über Mundpropaganda sowie den Dorfladen 15 Test-Haushalte für eine vierwöchige Testphase gewinnen.",
-      "ts": "2026-12-04 17:02",
+      "text": "**WAS:** \nEin mobiler Nachbarschafts-Begleitdienst, der ältere Menschen auf Wunsch direkt an der Haustür abholt, verlässlich zu Einkäufen oder Arztterminen begleitet und dabei Zeit für ein persönliches Gespräch auf Augenhöhe mitbringt.\n\n**WARUM HIER:** \nIn den weit verstreuten Ortsteilen von Feldatal sind die Wege lang und Angebote des öffentlichen Nahverkehrs rar, wodurch die eigenständige Lebensführung und die Teilhabe am Dorfleben ohne eigenes Auto stark eingeschränkt sind.\n\n**ERSTER SCHRITT:** \nGemeinsam mit der Gemeindeverwaltung und den örtlichen Landfrauen einen Runden Tisch veranstalten, um den genauen Bedarf in den einzelnen Ortsteilen zu erheben und erste freiwillige Wegbegleiter aus der Nachbarschaft zu gewinnen.",
+      "ts": "2026-12-04 23:54",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "handwerk-romrod",
-      "title": "Handwerk-Sichtbarkeit — Romrod  ·  Chancen",
+      "agent": "tourismus-feldatal",
+      "title": "Vulkanregion-Tourismus — Feldatal  ·  Chancen",
       "via": "gemini",
-      "text": "**Betriebstyp:**  \nEin regionaler **Heizungs- und Sanitärbetrieb** in Romrod (Schwerpunkt: Heizungstausch/Wärmepumpen und Badrenovierung).\n\n**Ansprache-Idee (1 Satz):**  \n„Hallo [Name], wenn Hausbesitzer in und um Romrod aktuell online nach einem Fachbetrieb für eine neue Heizung oder ein Bad suchen, landen sie meist bei der Konkurrenz aus Alsfeld – wollen wir gemeinsam dafür sorgen, dass die regionalen Aufträge wieder direkt auf Ihrem Tisch landen?“",
-      "ts": "2026-12-04 17:02",
+      "text": "**WAS:** Sie wandern mit einem gutmütigen Packesel durch das malerische Feldatal und genießen an einem imposanten Basaltfelsen ein reich gefülltes Picknick aus regionalen Vogelsberger Spezialitäten.\n\n**für WEN:** Perfekt für Paare, Familien und Naturgenießer, die eine entschleunigende Auszeit im Grünen suchen und die vulkanische Landschaft hautnah erleben möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Website Ihren Wunschtermin aus und sichern Sie sich Ihr Esel-Trekking-Paket direkt mit wenigen Klicks online.",
+      "ts": "2026-12-04 23:54",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-romrod",
-      "title": "Chancen-Scout — Romrod  ·  Chancen",
+      "agent": "tourismus-romrod",
+      "title": "Vulkanregion-Tourismus — Romrod  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:**\nEin mobiler Event-Shuttle- und Concierge-Dienst, der Hochzeits- und Tagungsgäste spätabends zu Unterkünften im Umland bringt und bei Feiern flexibel Kinderbetreuung sowie Notfall-Besorgungen anbietet.\n\n**WARUM HIER:**\nSchloss Romrod ist ein extrem stark gebuchter Hotspot für Hochzeiten und Firmen-Events, dessen Gäste regelmäßig auf Pensionen in Nachbarorten ausweichen müssen, während das regionale Taxi- und ÖPNV-Angebot nachts kaum vorhanden ist.\n\n**ERSTER SCHRITT:**\nEin Erstgespräch mit dem Event-Management von Schloss Romrod sowie den Betreibern umliegender Pensionen führen, um deren exakte Bedarfe abzufragen und sich als fester Kooperationspartner listen zu lassen.",
-      "ts": "2026-12-04 17:02",
+      "text": "**WAS:** Ein stimmungsvoller Abendspaziergang im Fackelschein rund um das historische Schloss Romrod, gekrönt von einer exklusiven Verkostung regionaler Vogelsberger Spezialitäten und Vulkan-Gin.\n\n**für WEN:** Dieses Angebot richtet sich an Paare und Genießer-Gruppen, die Lust auf eine romantische Mischung aus Geschichte, stimmungsvoller Natur und regionalen Gaumenfreuden haben.\n\n**ERSTER SCHRITT:** Besuche unsere Buchungsseite, wähle deinen Wunschtermin im Online-Kalender aus und sichere dir dein digitales Ticket mit direktem Bestätigungs-Code.",
+      "ts": "2026-12-04 23:54",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-feldatal",
+      "title": "Handwerk-Sichtbarkeit — Feldatal  ·  Chancen",
+      "via": "gemini",
+      "text": "**Betriebstyp:** \nEin **Sanitär- und Heizungsbaubetrieb** (z. B. spezialisiert auf Wärmepumpen-Tausch und Badsanierung) in Feldatal.\n\n**Ansprache-Idee (1 Satz):**\n„Hallo Herr [Name], wenn Hausbesitzer hier im Vogelsberg auf dem Handy nach einer neuen Heizung oder einem Notdienst suchen, finden sie aktuell die Konkurrenz aus Alsfeld – wollen wir dafür sorgen, dass Ihr Betrieb in Feldatal direkt ganz oben steht?“",
+      "ts": "2026-12-04 23:53",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-feldatal",
+      "title": "Chancen-Scout — Feldatal  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS**\nEin mobiler „Dorf-Kümmerer“-Service, der älteren Hausbesitzern in den Feldataler Ortsteilen kleine Reparaturen, Gartenpflege und Besorgungsfahrten auf Stundensatz- oder Abo-Basis anbietet.\n\n**WARUM HIER**\nIn den verstreuten Dörfern von Feldatal lebt eine zunehmend ältere Bevölkerung in großen Eigenheimen, während regionale Handwerksbetriebe für Mini-Aufträge keine Kapazitäten haben und die Nahversorgung vor Ort schrumpft.\n\n**ERSTER SCHRITT**\nErstelle einen einfachen Flyer mit fünf konkreten Festpreis-Leistungen (z. B. Rasenmähen, Dachrinnenreinigung, Arztfahrt nach Alsfeld) und verteile ihn über die lokalen Bäckereien sowie das Feldataler Mitteilungsblatt.",
+      "ts": "2026-12-04 23:53",
       "age_min": 0
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-muecke",
-      "title": "Senioren-Alltagsdienste — Muecke  ·  Kunden",
+      "agent": "senioren-romrod",
+      "title": "Senioren-Alltagsdienste — Romrod  ·  Kunden",
       "via": "gemini",
-      "text": "**WAS:** \nEin respektvoller Dorfbegleitdienst, der Senioren aus den kleineren Ortsteilen direkt von zuhause abholt und sie persönlich zu Arztterminen, Einkäufen oder Geselligkeiten nach Nieder-Ohmen und Merlau begleitet.\n\n**WARUM HIER:** \nIn der Gemeinde Mücke verteilen sich 12 Dörfer über eine große Fläche, während Ärzte und Supermärkte zentral liegen – dieser Dienst überbrückt die Distanzen individuell und bewahrt die Selbstbestimmung im gewohnten Umfeld.\n\n**ERSTER SCHRITT:** \nEin Abstimmungsgespräch mit dem Seniorenbeirat Mücke und den Ortsvorstehern initiieren, um den genauen Bedarf in den einzelnen Ortsteilen zu erfassen und erste ehrenamtliche Wegbegleiter zu gewinnen.",
-      "ts": "2026-12-04 17:02",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-muecke",
-      "title": "Handwerk-Sichtbarkeit — Muecke  ·  Chancen",
-      "via": "gemini",
-      "text": "**Betriebstyp:**  \nEin **Sanitär- und Heizungsbaubetrieb** in Mücke (z. B. spezialisiert auf Heizungstausch, Badrenovierung und Notdienst).\n\n**Ansprache-Idee (1 Satz):**  \n„Hallo [Name], wenn Hausbesitzer in Mücke online nach einer neuen Wärmepumpe oder Badrenovierung suchen, landen sie aktuell meist bei Betrieben aus Gießen oder Alsfeld – lassen Sie uns dafür sorgen, dass die lukrativen Aufträge aus Ihrer direkten Nachbarschaft wieder bei Ihnen landen.“",
-      "ts": "2026-12-04 17:02",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-kirtorf",
-      "title": "Vulkanregion-Tourismus — Kirtorf  ·  Chancen",
-      "via": "gemini",
-      "text": "**Erlebnis-Paket: „Kirtorfer Basalt- & Genuss-Rallye“**\n\n**WAS:** Sie erkunden auf einer App-geführten E-Bike-Tour die versteckten Basaltformationen rund um Kirtorf und genießen unterwegs ein Picknick mit regionalen Vogelsberger Spezialitäten.\n\n**fuer WEN:** Perfekt für Paare und Naturgenießer, die eine entspannte Aktivtour in der Vulkanregion mit kulinarischen Highlights verbinden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie Ihren Wunschtermin auf unserem Buchungsportal aus und reservieren Sie das Paket mit wenigen Klicks online.",
-      "ts": "2026-12-04 17:01",
+      "text": "**WAS:** \nEin ehrenamtlich getragener, persönlicher Begleit- und Fahrdienst, der ältere Menschen auf Augenhöhe bei Besorgungen, Arztbesuchen und der Teilnahme am sozialen Leben unterstützt.\n\n**WARUM HIER:** \nIn den verstreuten Ortsteilen von Romrod fehlen oft Einkaufsmöglichkeiten und dichte Taktzeiten im Nahverkehr, wodurch verlässliche Mobilität die zentrale Voraussetzung für ein würdevolles Altern im eigenen Zuhause ist.\n\n**ERSTER SCHRITT:** \nGemeinsam mit dem lokalen Ortsbeirat und den Vereinen wird ein einfaches „Dorf-Telefon“ als zentrale Anlaufstelle eingerichtet, um Bedarfe unbürokratisch aufzunehmen und erste Fahrten zu koordinieren.",
+      "ts": "2026-12-04 23:53",
       "age_min": 0
     }
   ],
   "departments": [
     {
       "id": "Chancen",
-      "count": 5,
+      "count": 4,
       "items": [
         {
           "dept": "Chancen",
-          "agent": "direkt-romrod",
-          "title": "Direktvermarktung — Romrod  ·  Chancen",
+          "agent": "tourismus-feldatal",
+          "title": "Vulkanregion-Tourismus — Feldatal  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Eine regionale „Vogelsberger Feierabend-Box“ im Abo mit frischem Landbrot, Hausmacher Wurst, Hofkäse und saisonalem Gemüsekorb direkt von Erzeugern rund um Romrod.\n\n**für WEN:** Für Pendler und beschäftigte Familien aus der Region, die ehrliche Lebensmittel aus der Heimat wollen, aber unter der Woche keine Zeit für Vor-Ort-Einkäufe auf verschiedenen Höfen haben.\n\n**ERSTER SCHRITT:** Zwei Partner-Höfe sowie eine lokale Bäckerei an einen Tisch holen und über Mundpropaganda sowie den Dorfladen 15 Test-Haushalte für eine vierwöchige Testphase gewinnen.",
-          "ts": "2026-12-04 17:02",
+          "text": "**WAS:** Sie wandern mit einem gutmütigen Packesel durch das malerische Feldatal und genießen an einem imposanten Basaltfelsen ein reich gefülltes Picknick aus regionalen Vogelsberger Spezialitäten.\n\n**für WEN:** Perfekt für Paare, Familien und Naturgenießer, die eine entschleunigende Auszeit im Grünen suchen und die vulkanische Landschaft hautnah erleben möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Website Ihren Wunschtermin aus und sichern Sie sich Ihr Esel-Trekking-Paket direkt mit wenigen Klicks online.",
+          "ts": "2026-12-04 23:54",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "handwerk-romrod",
-          "title": "Handwerk-Sichtbarkeit — Romrod  ·  Chancen",
+          "agent": "tourismus-romrod",
+          "title": "Vulkanregion-Tourismus — Romrod  ·  Chancen",
           "via": "gemini",
-          "text": "**Betriebstyp:**  \nEin regionaler **Heizungs- und Sanitärbetrieb** in Romrod (Schwerpunkt: Heizungstausch/Wärmepumpen und Badrenovierung).\n\n**Ansprache-Idee (1 Satz):**  \n„Hallo [Name], wenn Hausbesitzer in und um Romrod aktuell online nach einem Fachbetrieb für eine neue Heizung oder ein Bad suchen, landen sie meist bei der Konkurrenz aus Alsfeld – wollen wir gemeinsam dafür sorgen, dass die regionalen Aufträge wieder direkt auf Ihrem Tisch landen?“",
-          "ts": "2026-12-04 17:02",
+          "text": "**WAS:** Ein stimmungsvoller Abendspaziergang im Fackelschein rund um das historische Schloss Romrod, gekrönt von einer exklusiven Verkostung regionaler Vogelsberger Spezialitäten und Vulkan-Gin.\n\n**für WEN:** Dieses Angebot richtet sich an Paare und Genießer-Gruppen, die Lust auf eine romantische Mischung aus Geschichte, stimmungsvoller Natur und regionalen Gaumenfreuden haben.\n\n**ERSTER SCHRITT:** Besuche unsere Buchungsseite, wähle deinen Wunschtermin im Online-Kalender aus und sichere dir dein digitales Ticket mit direktem Bestätigungs-Code.",
+          "ts": "2026-12-04 23:54",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "chancen-romrod",
-          "title": "Chancen-Scout — Romrod  ·  Chancen",
+          "agent": "handwerk-feldatal",
+          "title": "Handwerk-Sichtbarkeit — Feldatal  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:**\nEin mobiler Event-Shuttle- und Concierge-Dienst, der Hochzeits- und Tagungsgäste spätabends zu Unterkünften im Umland bringt und bei Feiern flexibel Kinderbetreuung sowie Notfall-Besorgungen anbietet.\n\n**WARUM HIER:**\nSchloss Romrod ist ein extrem stark gebuchter Hotspot für Hochzeiten und Firmen-Events, dessen Gäste regelmäßig auf Pensionen in Nachbarorten ausweichen müssen, während das regionale Taxi- und ÖPNV-Angebot nachts kaum vorhanden ist.\n\n**ERSTER SCHRITT:**\nEin Erstgespräch mit dem Event-Management von Schloss Romrod sowie den Betreibern umliegender Pensionen führen, um deren exakte Bedarfe abzufragen und sich als fester Kooperationspartner listen zu lassen.",
-          "ts": "2026-12-04 17:02",
+          "text": "**Betriebstyp:** \nEin **Sanitär- und Heizungsbaubetrieb** (z. B. spezialisiert auf Wärmepumpen-Tausch und Badsanierung) in Feldatal.\n\n**Ansprache-Idee (1 Satz):**\n„Hallo Herr [Name], wenn Hausbesitzer hier im Vogelsberg auf dem Handy nach einer neuen Heizung oder einem Notdienst suchen, finden sie aktuell die Konkurrenz aus Alsfeld – wollen wir dafür sorgen, dass Ihr Betrieb in Feldatal direkt ganz oben steht?“",
+          "ts": "2026-12-04 23:53",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "handwerk-muecke",
-          "title": "Handwerk-Sichtbarkeit — Muecke  ·  Chancen",
+          "agent": "chancen-feldatal",
+          "title": "Chancen-Scout — Feldatal  ·  Chancen",
           "via": "gemini",
-          "text": "**Betriebstyp:**  \nEin **Sanitär- und Heizungsbaubetrieb** in Mücke (z. B. spezialisiert auf Heizungstausch, Badrenovierung und Notdienst).\n\n**Ansprache-Idee (1 Satz):**  \n„Hallo [Name], wenn Hausbesitzer in Mücke online nach einer neuen Wärmepumpe oder Badrenovierung suchen, landen sie aktuell meist bei Betrieben aus Gießen oder Alsfeld – lassen Sie uns dafür sorgen, dass die lukrativen Aufträge aus Ihrer direkten Nachbarschaft wieder bei Ihnen landen.“",
-          "ts": "2026-12-04 17:02",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "tourismus-kirtorf",
-          "title": "Vulkanregion-Tourismus — Kirtorf  ·  Chancen",
-          "via": "gemini",
-          "text": "**Erlebnis-Paket: „Kirtorfer Basalt- & Genuss-Rallye“**\n\n**WAS:** Sie erkunden auf einer App-geführten E-Bike-Tour die versteckten Basaltformationen rund um Kirtorf und genießen unterwegs ein Picknick mit regionalen Vogelsberger Spezialitäten.\n\n**fuer WEN:** Perfekt für Paare und Naturgenießer, die eine entspannte Aktivtour in der Vulkanregion mit kulinarischen Highlights verbinden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie Ihren Wunschtermin auf unserem Buchungsportal aus und reservieren Sie das Paket mit wenigen Klicks online.",
-          "ts": "2026-12-04 17:01",
+          "text": "**WAS**\nEin mobiler „Dorf-Kümmerer“-Service, der älteren Hausbesitzern in den Feldataler Ortsteilen kleine Reparaturen, Gartenpflege und Besorgungsfahrten auf Stundensatz- oder Abo-Basis anbietet.\n\n**WARUM HIER**\nIn den verstreuten Dörfern von Feldatal lebt eine zunehmend ältere Bevölkerung in großen Eigenheimen, während regionale Handwerksbetriebe für Mini-Aufträge keine Kapazitäten haben und die Nahversorgung vor Ort schrumpft.\n\n**ERSTER SCHRITT**\nErstelle einen einfachen Flyer mit fünf konkreten Festpreis-Leistungen (z. B. Rasenmähen, Dachrinnenreinigung, Arztfahrt nach Alsfeld) und verteile ihn über die lokalen Bäckereien sowie das Feldataler Mitteilungsblatt.",
+          "ts": "2026-12-04 23:53",
           "age_min": 0
         }
       ]
     },
     {
       "id": "Kunden",
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "dept": "Kunden",
-          "agent": "senioren-muecke",
-          "title": "Senioren-Alltagsdienste — Muecke  ·  Kunden",
+          "agent": "senioren-feldatal",
+          "title": "Senioren-Alltagsdienste — Feldatal  ·  Kunden",
           "via": "gemini",
-          "text": "**WAS:** \nEin respektvoller Dorfbegleitdienst, der Senioren aus den kleineren Ortsteilen direkt von zuhause abholt und sie persönlich zu Arztterminen, Einkäufen oder Geselligkeiten nach Nieder-Ohmen und Merlau begleitet.\n\n**WARUM HIER:** \nIn der Gemeinde Mücke verteilen sich 12 Dörfer über eine große Fläche, während Ärzte und Supermärkte zentral liegen – dieser Dienst überbrückt die Distanzen individuell und bewahrt die Selbstbestimmung im gewohnten Umfeld.\n\n**ERSTER SCHRITT:** \nEin Abstimmungsgespräch mit dem Seniorenbeirat Mücke und den Ortsvorstehern initiieren, um den genauen Bedarf in den einzelnen Ortsteilen zu erfassen und erste ehrenamtliche Wegbegleiter zu gewinnen.",
-          "ts": "2026-12-04 17:02",
+          "text": "**WAS:** \nEin mobiler Nachbarschafts-Begleitdienst, der ältere Menschen auf Wunsch direkt an der Haustür abholt, verlässlich zu Einkäufen oder Arztterminen begleitet und dabei Zeit für ein persönliches Gespräch auf Augenhöhe mitbringt.\n\n**WARUM HIER:** \nIn den weit verstreuten Ortsteilen von Feldatal sind die Wege lang und Angebote des öffentlichen Nahverkehrs rar, wodurch die eigenständige Lebensführung und die Teilhabe am Dorfleben ohne eigenes Auto stark eingeschränkt sind.\n\n**ERSTER SCHRITT:** \nGemeinsam mit der Gemeindeverwaltung und den örtlichen Landfrauen einen Runden Tisch veranstalten, um den genauen Bedarf in den einzelnen Ortsteilen zu erheben und erste freiwillige Wegbegleiter aus der Nachbarschaft zu gewinnen.",
+          "ts": "2026-12-04 23:54",
+          "age_min": 0
+        },
+        {
+          "dept": "Kunden",
+          "agent": "senioren-romrod",
+          "title": "Senioren-Alltagsdienste — Romrod  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:** \nEin ehrenamtlich getragener, persönlicher Begleit- und Fahrdienst, der ältere Menschen auf Augenhöhe bei Besorgungen, Arztbesuchen und der Teilnahme am sozialen Leben unterstützt.\n\n**WARUM HIER:** \nIn den verstreuten Ortsteilen von Romrod fehlen oft Einkaufsmöglichkeiten und dichte Taktzeiten im Nahverkehr, wodurch verlässliche Mobilität die zentrale Voraussetzung für ein würdevolles Altern im eigenen Zuhause ist.\n\n**ERSTER SCHRITT:** \nGemeinsam mit dem lokalen Ortsbeirat und den Vereinen wird ein einfaches „Dorf-Telefon“ als zentrale Anlaufstelle eingerichtet, um Bedarfe unbürokratisch aufzunehmen und erste Fahrten zu koordinieren.",
+          "ts": "2026-12-04 23:53",
           "age_min": 0
         }
       ]
