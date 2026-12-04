@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03T12:53Z",
+  "updated": "2026-12-04T08:14Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 6,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** **Alpaka-Trekking & Vulkan-Vesper auf den Mücker Erzpfaden** – Eine entspannte, geführte Tour mit sanftmütigen Alpakas durch die historische Vulkanlandschaft von Mücke, abgerundet durch ein Picknick mit regionalen Spezialitäten aus dem Vogelsberg. **für WEN:** Das Paket richtet sich an Familien, Paare und Erholungssuchende, die eine entschleunigende",
+        "age_min": 0
+      }
     },
     {
       "id": "Recherche",
@@ -26,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**Dienst:** Das „Kirtorfer Dorf-Tandem“ (Mobiler Fahr- und Begleitdienst) * **WAS:** Ein verlässlicher, nachbarschaftlicher Fahr- und Begleitdienst, der ältere Menschen aus den verstreuten Ortsteilen würdevoll zu Arztterminen, Besorgungen im Kernort oder sozialen Treffpunkten bringt und sie vor Ort persönlich unterstützt. * **WARUM HIER:** Da in den kleinen ",
+        "age_min": 0
+      }
     },
     {
       "id": "Finanzen",
@@ -436,18 +444,18 @@
       "name": "Handwerk-Sichtbarkeit — Kirtorf",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Sanitär- und Heizungsbauer (SHK-Betrieb) **Ansprache-Idee:** „Wenn im Vogelsberg die Heizung ausfällt oder eine neue Wärmepumpe geplant wird, greifen die Leute sofort zum Smartphone – sorgen wir dafür, d",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-kirtorf",
       "name": "Direktvermarktung — Kirtorf",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Kirtorfer Feierabend-Kiste“ – ein wöchentliches Regio-Abo mit frischem Brot, Eiern, Hausmacher Wurst und Saison-Gemüse aus dem Vogelsberg, kontaktlos abholbar an einem zentralen Hof-Schrank in Kirtorf. **fu",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-kirtorf",
@@ -463,18 +471,18 @@
       "name": "Senioren-Alltagsdienste — Kirtorf",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Dienst:** Das „Kirtorfer Dorf-Tandem“ (Mobiler Fahr- und Begleitdienst) * **WAS:** Ein verlässlicher, nachbarschaftlicher Fahr- und Begleitdienst, der ältere Menschen aus den verstreuten Ortsteilen würdevoll zu Arztter",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-muecke",
       "name": "Chancen-Scout — Muecke",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Vor-Ort-Reparaturservice für E-Bikes und Fahrräder mit flexiblem Hol- und Bringdienst für Berufspendler und Anwohner. **WARUM HIER:** Mücke hat durch die Bahn-Anbindung Richtung Gießen/Frankfurt und ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-muecke",
@@ -490,18 +498,18 @@
       "name": "Direktvermarktung — Muecke",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Mücker Feierabend-Kiste“ – eine wöchentlich wechselnde Abo-Box mit frischem Brot, Vogelsberger Wurst, Käse und Saison-Gemüse von lokalen Höfen, kontaktlos abholbar an einem 24/7-Regiomaten am Bahnhof Mücke.",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-muecke",
       "name": "Vulkanregion-Tourismus — Muecke",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** **Alpaka-Trekking & Vulkan-Vesper auf den Mücker Erzpfaden** – Eine entspannte, geführte Tour mit sanftmütigen Alpakas durch die historische Vulkanlandschaft von Mücke, abgerundet durch ein Picknick mit regional",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-muecke",
@@ -1495,8 +1503,57 @@
     }
   ],
   "budget": {
-    "used": 0,
+    "used": 6,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-muecke",
+      "via": "gemini",
+      "text": "**WAS:** **Alpaka-Trekking & Vulkan-Vesper auf den Mücker Erzpfaden** – Eine entspannte, geführte Tour mit sanftmütigen Alpakas durch die historische Vulkanlandschaft von Mücke, abgerundet durch ein Picknick mit regionalen Spezialitäten aus dem Vogelsberg. **für WEN:** Das Paket richtet sich an Familien, Paare und Erholungssuchende, die eine entschleunigende",
+      "ts": "2026-12-04 08:14",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-muecke",
+      "via": "gemini",
+      "text": "**WAS:** Die „Mücker Feierabend-Kiste“ – eine wöchentlich wechselnde Abo-Box mit frischem Brot, Vogelsberger Wurst, Käse und Saison-Gemüse von lokalen Höfen, kontaktlos abholbar an einem 24/7-Regiomaten am Bahnhof Mücke. **für WEN:** Für Pendler und beschäftigte Familien aus der Gemeinde, die Wert auf ehrliche Landprodukte legen, aber unter der Woche keine Z",
+      "ts": "2026-12-04 08:14",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-muecke",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler Vor-Ort-Reparaturservice für E-Bikes und Fahrräder mit flexiblem Hol- und Bringdienst für Berufspendler und Anwohner. **WARUM HIER:** Mücke hat durch die Bahn-Anbindung Richtung Gießen/Frankfurt und die Lage am Vulkanradweg extrem viele Fahrrad-Pendler und Freizeitradler, aber keine eigene, schnelle Werkstatt vor Ort. **ERSTER SCHRITT:**",
+      "ts": "2026-12-04 08:14",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-kirtorf",
+      "via": "gemini",
+      "text": "**Dienst:** Das „Kirtorfer Dorf-Tandem“ (Mobiler Fahr- und Begleitdienst) * **WAS:** Ein verlässlicher, nachbarschaftlicher Fahr- und Begleitdienst, der ältere Menschen aus den verstreuten Ortsteilen würdevoll zu Arztterminen, Besorgungen im Kernort oder sozialen Treffpunkten bringt und sie vor Ort persönlich unterstützt. * **WARUM HIER:** Da in den kleinen ",
+      "ts": "2026-12-04 08:14",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-kirtorf",
+      "via": "gemini",
+      "text": "**WAS:** Die „Kirtorfer Feierabend-Kiste“ – ein wöchentliches Regio-Abo mit frischem Brot, Eiern, Hausmacher Wurst und Saison-Gemüse aus dem Vogelsberg, kontaktlos abholbar an einem zentralen Hof-Schrank in Kirtorf. **fuer WEN:** Für berufstätige Pendler und Familien aus Kirtorf und den Ortsteilen, die ohne Aufwand ehrliche Lebensmittel direkt von den Bauern",
+      "ts": "2026-12-04 08:14",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-kirtorf",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Sanitär- und Heizungsbauer (SHK-Betrieb) **Ansprache-Idee:** „Wenn im Vogelsberg die Heizung ausfällt oder eine neue Wärmepumpe geplant wird, greifen die Leute sofort zum Smartphone – sorgen wir dafür, dass die Kirtorfer direkt Ihre Nummer wählen und der Auftrag nicht an die Konkurrenz aus Alsfeld oder Stadtallendorf geht.“",
+      "ts": "2026-12-04 08:14",
+      "age_min": 0
+    }
+  ]
 }

@@ -1,7 +1,129 @@
 {
-  "updated": "2026-12-03 12:53 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-12-04 08:14 UTC",
+  "total_results": 6,
+  "total_depts": 2,
+  "active": [
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-muecke",
+      "title": "Vulkanregion-Tourismus — Muecke  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** **Alpaka-Trekking & Vulkan-Vesper auf den Mücker Erzpfaden** – Eine entspannte, geführte Tour mit sanftmütigen Alpakas durch die historische Vulkanlandschaft von Mücke, abgerundet durch ein Picknick mit regionalen Spezialitäten aus dem Vogelsberg.\n\n**für WEN:** Das Paket richtet sich an Familien, Paare und Erholungssuchende, die eine entschleunigende Auszeit in der Natur mit kulinarischem Genuss verbinden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Plattform einfach Ihren Wunschtermin aus und sichern Sie sich Ihr Ticket inklusive Verpflegungs-Option mit nur wenigen Klicks.",
+      "ts": "2026-12-04 08:14",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-muecke",
+      "title": "Direktvermarktung — Muecke  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Die „Mücker Feierabend-Kiste“ – eine wöchentlich wechselnde Abo-Box mit frischem Brot, Vogelsberger Wurst, Käse und Saison-Gemüse von lokalen Höfen, kontaktlos abholbar an einem 24/7-Regiomaten am Bahnhof Mücke.\n\n**für WEN:** Für Pendler und beschäftigte Familien aus der Gemeinde, die Wert auf ehrliche Landprodukte legen, aber unter der Woche keine Zeit für einzelne Hofladen-Touren haben.\n\n**ERSTER SCHRITT:** Drei regionale Erzeuger aus dem Umkreis an einen Tisch holen, um ein gemeinsames Start-Sortiment abzustimmen und bei der Gemeinde wegen eines Automaten-Stellplatzes am Bahnhof anzufragen.",
+      "ts": "2026-12-04 08:14",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-muecke",
+      "title": "Chancen-Scout — Muecke  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler Vor-Ort-Reparaturservice für E-Bikes und Fahrräder mit flexiblem Hol- und Bringdienst für Berufspendler und Anwohner.\n\n**WARUM HIER:** Mücke hat durch die Bahn-Anbindung Richtung Gießen/Frankfurt und die Lage am Vulkanradweg extrem viele Fahrrad-Pendler und Freizeitradler, aber keine eigene, schnelle Werkstatt vor Ort.\n\n**ERSTER SCHRITT:** Einen vorhandenen Transporter mit Grundwerkzeug ausstatten und Termine direkt an den Bahnhöfen (Nieder-Ohmen/Mücke) sowie in den Ortsteil-Facebook-Gruppen anbieten.",
+      "ts": "2026-12-04 08:14",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-kirtorf",
+      "title": "Senioren-Alltagsdienste — Kirtorf  ·  Kunden",
+      "via": "gemini",
+      "text": "**Dienst:** Das „Kirtorfer Dorf-Tandem“ (Mobiler Fahr- und Begleitdienst)\n\n* **WAS:** Ein verlässlicher, nachbarschaftlicher Fahr- und Begleitdienst, der ältere Menschen aus den verstreuten Ortsteilen würdevoll zu Arztterminen, Besorgungen im Kernort oder sozialen Treffpunkten bringt und sie vor Ort persönlich unterstützt.\n* **WARUM HIER:** Da in den kleinen Ortsteilen Kirtorfs die Nahversorgung fehlt und der öffentliche Nahverkehr eingeschränkt ist, sichert dieser Dienst die eigenständige Lebensführung im angestammten Zuhause, ohne die eigene Würde durch das Ausgeliefertsein an starre Fahrpläne zu gefährden.\n* **ERSTER SCHRITT:** In Zusammenarbeit mit der Stadt Kirtorf und den Ortsbeiräten wird eine zentrale, einfach erreichbare Telefon-Vermittlung eingerichtet, die den wöchentlichen Bedarf der Senioren unbürokratisch mit mobilen Ehrenamtlichen zusammenbringt.",
+      "ts": "2026-12-04 08:14",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-kirtorf",
+      "title": "Direktvermarktung — Kirtorf  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** \nDie „Kirtorfer Feierabend-Kiste“ – ein wöchentliches Regio-Abo mit frischem Brot, Eiern, Hausmacher Wurst und Saison-Gemüse aus dem Vogelsberg, kontaktlos abholbar an einem zentralen Hof-Schrank in Kirtorf.\n\n**fuer WEN:** \nFür berufstätige Pendler und Familien aus Kirtorf und den Ortsteilen, die ohne Aufwand ehrliche Lebensmittel direkt von den Bauern aus der Nachbarschaft auf dem Tisch haben wollen.\n\n**ERSTER SCHRITT:** \nZwei bis drei lokale Höfe und Handwerksbetriebe (z. B. Bäcker, Metzger, Geflügelhof) an einen Tisch holen, um den Kisteninhalt abzustimmen und 20 Test-Abonnenten im Ort zu gewinnen.",
+      "ts": "2026-12-04 08:14",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-kirtorf",
+      "title": "Handwerk-Sichtbarkeit — Kirtorf  ·  Chancen",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Sanitär- und Heizungsbauer (SHK-Betrieb)\n\n**Ansprache-Idee:** \n„Wenn im Vogelsberg die Heizung ausfällt oder eine neue Wärmepumpe geplant wird, greifen die Leute sofort zum Smartphone – sorgen wir dafür, dass die Kirtorfer direkt Ihre Nummer wählen und der Auftrag nicht an die Konkurrenz aus Alsfeld oder Stadtallendorf geht.“",
+      "ts": "2026-12-04 08:14",
+      "age_min": 0
+    }
+  ],
+  "departments": [
+    {
+      "id": "Chancen",
+      "count": 5,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "tourismus-muecke",
+          "title": "Vulkanregion-Tourismus — Muecke  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** **Alpaka-Trekking & Vulkan-Vesper auf den Mücker Erzpfaden** – Eine entspannte, geführte Tour mit sanftmütigen Alpakas durch die historische Vulkanlandschaft von Mücke, abgerundet durch ein Picknick mit regionalen Spezialitäten aus dem Vogelsberg.\n\n**für WEN:** Das Paket richtet sich an Familien, Paare und Erholungssuchende, die eine entschleunigende Auszeit in der Natur mit kulinarischem Genuss verbinden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Plattform einfach Ihren Wunschtermin aus und sichern Sie sich Ihr Ticket inklusive Verpflegungs-Option mit nur wenigen Klicks.",
+          "ts": "2026-12-04 08:14",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "direkt-muecke",
+          "title": "Direktvermarktung — Muecke  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Die „Mücker Feierabend-Kiste“ – eine wöchentlich wechselnde Abo-Box mit frischem Brot, Vogelsberger Wurst, Käse und Saison-Gemüse von lokalen Höfen, kontaktlos abholbar an einem 24/7-Regiomaten am Bahnhof Mücke.\n\n**für WEN:** Für Pendler und beschäftigte Familien aus der Gemeinde, die Wert auf ehrliche Landprodukte legen, aber unter der Woche keine Zeit für einzelne Hofladen-Touren haben.\n\n**ERSTER SCHRITT:** Drei regionale Erzeuger aus dem Umkreis an einen Tisch holen, um ein gemeinsames Start-Sortiment abzustimmen und bei der Gemeinde wegen eines Automaten-Stellplatzes am Bahnhof anzufragen.",
+          "ts": "2026-12-04 08:14",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "chancen-muecke",
+          "title": "Chancen-Scout — Muecke  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Ein mobiler Vor-Ort-Reparaturservice für E-Bikes und Fahrräder mit flexiblem Hol- und Bringdienst für Berufspendler und Anwohner.\n\n**WARUM HIER:** Mücke hat durch die Bahn-Anbindung Richtung Gießen/Frankfurt und die Lage am Vulkanradweg extrem viele Fahrrad-Pendler und Freizeitradler, aber keine eigene, schnelle Werkstatt vor Ort.\n\n**ERSTER SCHRITT:** Einen vorhandenen Transporter mit Grundwerkzeug ausstatten und Termine direkt an den Bahnhöfen (Nieder-Ohmen/Mücke) sowie in den Ortsteil-Facebook-Gruppen anbieten.",
+          "ts": "2026-12-04 08:14",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "direkt-kirtorf",
+          "title": "Direktvermarktung — Kirtorf  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** \nDie „Kirtorfer Feierabend-Kiste“ – ein wöchentliches Regio-Abo mit frischem Brot, Eiern, Hausmacher Wurst und Saison-Gemüse aus dem Vogelsberg, kontaktlos abholbar an einem zentralen Hof-Schrank in Kirtorf.\n\n**fuer WEN:** \nFür berufstätige Pendler und Familien aus Kirtorf und den Ortsteilen, die ohne Aufwand ehrliche Lebensmittel direkt von den Bauern aus der Nachbarschaft auf dem Tisch haben wollen.\n\n**ERSTER SCHRITT:** \nZwei bis drei lokale Höfe und Handwerksbetriebe (z. B. Bäcker, Metzger, Geflügelhof) an einen Tisch holen, um den Kisteninhalt abzustimmen und 20 Test-Abonnenten im Ort zu gewinnen.",
+          "ts": "2026-12-04 08:14",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "handwerk-kirtorf",
+          "title": "Handwerk-Sichtbarkeit — Kirtorf  ·  Chancen",
+          "via": "gemini",
+          "text": "**Betriebstyp:** Sanitär- und Heizungsbauer (SHK-Betrieb)\n\n**Ansprache-Idee:** \n„Wenn im Vogelsberg die Heizung ausfällt oder eine neue Wärmepumpe geplant wird, greifen die Leute sofort zum Smartphone – sorgen wir dafür, dass die Kirtorfer direkt Ihre Nummer wählen und der Auftrag nicht an die Konkurrenz aus Alsfeld oder Stadtallendorf geht.“",
+          "ts": "2026-12-04 08:14",
+          "age_min": 0
+        }
+      ]
+    },
+    {
+      "id": "Kunden",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "senioren-kirtorf",
+          "title": "Senioren-Alltagsdienste — Kirtorf  ·  Kunden",
+          "via": "gemini",
+          "text": "**Dienst:** Das „Kirtorfer Dorf-Tandem“ (Mobiler Fahr- und Begleitdienst)\n\n* **WAS:** Ein verlässlicher, nachbarschaftlicher Fahr- und Begleitdienst, der ältere Menschen aus den verstreuten Ortsteilen würdevoll zu Arztterminen, Besorgungen im Kernort oder sozialen Treffpunkten bringt und sie vor Ort persönlich unterstützt.\n* **WARUM HIER:** Da in den kleinen Ortsteilen Kirtorfs die Nahversorgung fehlt und der öffentliche Nahverkehr eingeschränkt ist, sichert dieser Dienst die eigenständige Lebensführung im angestammten Zuhause, ohne die eigene Würde durch das Ausgeliefertsein an starre Fahrpläne zu gefährden.\n* **ERSTER SCHRITT:** In Zusammenarbeit mit der Stadt Kirtorf und den Ortsbeiräten wird eine zentrale, einfach erreichbare Telefon-Vermittlung eingerichtet, die den wöchentlichen Bedarf der Senioren unbürokratisch mit mobilen Ehrenamtlichen zusammenbringt.",
+          "ts": "2026-12-04 08:14",
+          "age_min": 0
+        }
+      ]
+    }
+  ]
 }
