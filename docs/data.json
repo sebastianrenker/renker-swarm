@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:14Z",
+  "updated": "2026-12-04T17:02Z",
   "agents_total": 162,
   "worked": 6,
   "departments": [
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** **Alpaka-Trekking & Vulkan-Vesper auf den Mücker Erzpfaden** – Eine entspannte, geführte Tour mit sanftmütigen Alpakas durch die historische Vulkanlandschaft von Mücke, abgerundet durch ein Picknick mit regionalen Spezialitäten aus dem Vogelsberg. **für WEN:** Das Paket richtet sich an Familien, Paare und Erholungssuchende, die eine entschleunigende",
+        "text": "**WAS:** Eine regionale „Vogelsberger Feierabend-Box“ im Abo mit frischem Landbrot, Hausmacher Wurst, Hofkäse und saisonalem Gemüsekorb direkt von Erzeugern rund um Romrod. **für WEN:** Für Pendler und beschäftigte Familien aus der Region, die ehrliche Lebensmittel aus der Heimat wollen, aber unter der Woche keine Zeit für Vor-Ort-Einkäufe auf verschiedenen ",
         "age_min": 0
       }
     },
@@ -32,7 +32,7 @@
       "count": 32,
       "latest": {
         "via": "gemini",
-        "text": "**Dienst:** Das „Kirtorfer Dorf-Tandem“ (Mobiler Fahr- und Begleitdienst) * **WAS:** Ein verlässlicher, nachbarschaftlicher Fahr- und Begleitdienst, der ältere Menschen aus den verstreuten Ortsteilen würdevoll zu Arztterminen, Besorgungen im Kernort oder sozialen Treffpunkten bringt und sie vor Ort persönlich unterstützt. * **WARUM HIER:** Da in den kleinen ",
+        "text": "**WAS:** Ein respektvoller Dorfbegleitdienst, der Senioren aus den kleineren Ortsteilen direkt von zuhause abholt und sie persönlich zu Arztterminen, Einkäufen oder Geselligkeiten nach Nieder-Ohmen und Merlau begleitet. **WARUM HIER:** In der Gemeinde Mücke verteilen sich 12 Dörfer über eine große Fläche, während Ärzte und Supermärkte zentral liegen – dieser",
         "age_min": 0
       }
     },
@@ -444,108 +444,108 @@
       "name": "Handwerk-Sichtbarkeit — Kirtorf",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Sanitär- und Heizungsbauer (SHK-Betrieb) **Ansprache-Idee:** „Wenn im Vogelsberg die Heizung ausfällt oder eine neue Wärmepumpe geplant wird, greifen die Leute sofort zum Smartphone – sorgen wir dafür, d",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-kirtorf",
       "name": "Direktvermarktung — Kirtorf",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Kirtorfer Feierabend-Kiste“ – ein wöchentliches Regio-Abo mit frischem Brot, Eiern, Hausmacher Wurst und Saison-Gemüse aus dem Vogelsberg, kontaktlos abholbar an einem zentralen Hof-Schrank in Kirtorf. **fu",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-kirtorf",
       "name": "Vulkanregion-Tourismus — Kirtorf",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Erlebnis-Paket: „Kirtorfer Basalt- & Genuss-Rallye“** **WAS:** Sie erkunden auf einer App-geführten E-Bike-Tour die versteckten Basaltformationen rund um Kirtorf und genießen unterwegs ein Picknick mit regionalen Vogel",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-kirtorf",
       "name": "Senioren-Alltagsdienste — Kirtorf",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**Dienst:** Das „Kirtorfer Dorf-Tandem“ (Mobiler Fahr- und Begleitdienst) * **WAS:** Ein verlässlicher, nachbarschaftlicher Fahr- und Begleitdienst, der ältere Menschen aus den verstreuten Ortsteilen würdevoll zu Arztter",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-muecke",
       "name": "Chancen-Scout — Muecke",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler Vor-Ort-Reparaturservice für E-Bikes und Fahrräder mit flexiblem Hol- und Bringdienst für Berufspendler und Anwohner. **WARUM HIER:** Mücke hat durch die Bahn-Anbindung Richtung Gießen/Frankfurt und ",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-muecke",
       "name": "Handwerk-Sichtbarkeit — Muecke",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein **Sanitär- und Heizungsbaubetrieb** in Mücke (z. B. spezialisiert auf Heizungstausch, Badrenovierung und Notdienst). **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Hausbesitzer in Mücke online nach",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-muecke",
       "name": "Direktvermarktung — Muecke",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Mücker Feierabend-Kiste“ – eine wöchentlich wechselnde Abo-Box mit frischem Brot, Vogelsberger Wurst, Käse und Saison-Gemüse von lokalen Höfen, kontaktlos abholbar an einem 24/7-Regiomaten am Bahnhof Mücke.",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-muecke",
       "name": "Vulkanregion-Tourismus — Muecke",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** **Alpaka-Trekking & Vulkan-Vesper auf den Mücker Erzpfaden** – Eine entspannte, geführte Tour mit sanftmütigen Alpakas durch die historische Vulkanlandschaft von Mücke, abgerundet durch ein Picknick mit regional",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-muecke",
       "name": "Senioren-Alltagsdienste — Muecke",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein respektvoller Dorfbegleitdienst, der Senioren aus den kleineren Ortsteilen direkt von zuhause abholt und sie persönlich zu Arztterminen, Einkäufen oder Geselligkeiten nach Nieder-Ohmen und Merlau begleitet. ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-romrod",
       "name": "Chancen-Scout — Romrod",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Event-Shuttle- und Concierge-Dienst, der Hochzeits- und Tagungsgäste spätabends zu Unterkünften im Umland bringt und bei Feiern flexibel Kinderbetreuung sowie Notfall-Besorgungen anbietet. **WARUM HI",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-romrod",
       "name": "Handwerk-Sichtbarkeit — Romrod",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein regionaler **Heizungs- und Sanitärbetrieb** in Romrod (Schwerpunkt: Heizungstausch/Wärmepumpen und Badrenovierung). **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Hausbesitzer in und um Romrod aktu",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-romrod",
       "name": "Direktvermarktung — Romrod",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Eine regionale „Vogelsberger Feierabend-Box“ im Abo mit frischem Landbrot, Hausmacher Wurst, Hofkäse und saisonalem Gemüsekorb direkt von Erzeugern rund um Romrod. **für WEN:** Für Pendler und beschäftigte Famil",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-romrod",
@@ -1503,56 +1503,56 @@
     }
   ],
   "budget": {
-    "used": 6,
+    "used": 12,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "tourismus-muecke",
+      "agent": "direkt-romrod",
       "via": "gemini",
-      "text": "**WAS:** **Alpaka-Trekking & Vulkan-Vesper auf den Mücker Erzpfaden** – Eine entspannte, geführte Tour mit sanftmütigen Alpakas durch die historische Vulkanlandschaft von Mücke, abgerundet durch ein Picknick mit regionalen Spezialitäten aus dem Vogelsberg. **für WEN:** Das Paket richtet sich an Familien, Paare und Erholungssuchende, die eine entschleunigende",
-      "ts": "2026-12-04 08:14",
+      "text": "**WAS:** Eine regionale „Vogelsberger Feierabend-Box“ im Abo mit frischem Landbrot, Hausmacher Wurst, Hofkäse und saisonalem Gemüsekorb direkt von Erzeugern rund um Romrod. **für WEN:** Für Pendler und beschäftigte Familien aus der Region, die ehrliche Lebensmittel aus der Heimat wollen, aber unter der Woche keine Zeit für Vor-Ort-Einkäufe auf verschiedenen ",
+      "ts": "2026-12-04 17:02",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-muecke",
+      "agent": "handwerk-romrod",
       "via": "gemini",
-      "text": "**WAS:** Die „Mücker Feierabend-Kiste“ – eine wöchentlich wechselnde Abo-Box mit frischem Brot, Vogelsberger Wurst, Käse und Saison-Gemüse von lokalen Höfen, kontaktlos abholbar an einem 24/7-Regiomaten am Bahnhof Mücke. **für WEN:** Für Pendler und beschäftigte Familien aus der Gemeinde, die Wert auf ehrliche Landprodukte legen, aber unter der Woche keine Z",
-      "ts": "2026-12-04 08:14",
+      "text": "**Betriebstyp:** Ein regionaler **Heizungs- und Sanitärbetrieb** in Romrod (Schwerpunkt: Heizungstausch/Wärmepumpen und Badrenovierung). **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Hausbesitzer in und um Romrod aktuell online nach einem Fachbetrieb für eine neue Heizung oder ein Bad suchen, landen sie meist bei der Konkurrenz aus Alsfeld – wollen wir ge",
+      "ts": "2026-12-04 17:02",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-muecke",
+      "agent": "chancen-romrod",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler Vor-Ort-Reparaturservice für E-Bikes und Fahrräder mit flexiblem Hol- und Bringdienst für Berufspendler und Anwohner. **WARUM HIER:** Mücke hat durch die Bahn-Anbindung Richtung Gießen/Frankfurt und die Lage am Vulkanradweg extrem viele Fahrrad-Pendler und Freizeitradler, aber keine eigene, schnelle Werkstatt vor Ort. **ERSTER SCHRITT:**",
-      "ts": "2026-12-04 08:14",
+      "text": "**WAS:** Ein mobiler Event-Shuttle- und Concierge-Dienst, der Hochzeits- und Tagungsgäste spätabends zu Unterkünften im Umland bringt und bei Feiern flexibel Kinderbetreuung sowie Notfall-Besorgungen anbietet. **WARUM HIER:** Schloss Romrod ist ein extrem stark gebuchter Hotspot für Hochzeiten und Firmen-Events, dessen Gäste regelmäßig auf Pensionen in Nachb",
+      "ts": "2026-12-04 17:02",
       "age_min": 0
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-kirtorf",
+      "agent": "senioren-muecke",
       "via": "gemini",
-      "text": "**Dienst:** Das „Kirtorfer Dorf-Tandem“ (Mobiler Fahr- und Begleitdienst) * **WAS:** Ein verlässlicher, nachbarschaftlicher Fahr- und Begleitdienst, der ältere Menschen aus den verstreuten Ortsteilen würdevoll zu Arztterminen, Besorgungen im Kernort oder sozialen Treffpunkten bringt und sie vor Ort persönlich unterstützt. * **WARUM HIER:** Da in den kleinen ",
-      "ts": "2026-12-04 08:14",
+      "text": "**WAS:** Ein respektvoller Dorfbegleitdienst, der Senioren aus den kleineren Ortsteilen direkt von zuhause abholt und sie persönlich zu Arztterminen, Einkäufen oder Geselligkeiten nach Nieder-Ohmen und Merlau begleitet. **WARUM HIER:** In der Gemeinde Mücke verteilen sich 12 Dörfer über eine große Fläche, während Ärzte und Supermärkte zentral liegen – dieser",
+      "ts": "2026-12-04 17:02",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-kirtorf",
+      "agent": "handwerk-muecke",
       "via": "gemini",
-      "text": "**WAS:** Die „Kirtorfer Feierabend-Kiste“ – ein wöchentliches Regio-Abo mit frischem Brot, Eiern, Hausmacher Wurst und Saison-Gemüse aus dem Vogelsberg, kontaktlos abholbar an einem zentralen Hof-Schrank in Kirtorf. **fuer WEN:** Für berufstätige Pendler und Familien aus Kirtorf und den Ortsteilen, die ohne Aufwand ehrliche Lebensmittel direkt von den Bauern",
-      "ts": "2026-12-04 08:14",
+      "text": "**Betriebstyp:** Ein **Sanitär- und Heizungsbaubetrieb** in Mücke (z. B. spezialisiert auf Heizungstausch, Badrenovierung und Notdienst). **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Hausbesitzer in Mücke online nach einer neuen Wärmepumpe oder Badrenovierung suchen, landen sie aktuell meist bei Betrieben aus Gießen oder Alsfeld – lassen Sie uns dafür so",
+      "ts": "2026-12-04 17:02",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "handwerk-kirtorf",
+      "agent": "tourismus-kirtorf",
       "via": "gemini",
-      "text": "**Betriebstyp:** Sanitär- und Heizungsbauer (SHK-Betrieb) **Ansprache-Idee:** „Wenn im Vogelsberg die Heizung ausfällt oder eine neue Wärmepumpe geplant wird, greifen die Leute sofort zum Smartphone – sorgen wir dafür, dass die Kirtorfer direkt Ihre Nummer wählen und der Auftrag nicht an die Konkurrenz aus Alsfeld oder Stadtallendorf geht.“",
-      "ts": "2026-12-04 08:14",
+      "text": "**Erlebnis-Paket: „Kirtorfer Basalt- & Genuss-Rallye“** **WAS:** Sie erkunden auf einer App-geführten E-Bike-Tour die versteckten Basaltformationen rund um Kirtorf und genießen unterwegs ein Picknick mit regionalen Vogelsberger Spezialitäten. **fuer WEN:** Perfekt für Paare und Naturgenießer, die eine entspannte Aktivtour in der Vulkanregion mit kulinarische",
+      "ts": "2026-12-04 17:01",
       "age_min": 0
     }
   ]
