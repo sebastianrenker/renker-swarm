@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T23:54Z",
+  "updated": "2026-12-05T05:44Z",
   "agents_total": 162,
-  "worked": 6,
+  "worked": 3,
   "departments": [
     {
       "id": "Kommando",
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Sie wandern mit einem gutmütigen Packesel durch das malerische Feldatal und genießen an einem imposanten Basaltfelsen ein reich gefülltes Picknick aus regionalen Vogelsberger Spezialitäten. **für WEN:** Perfekt für Paare, Familien und Naturgenießer, die eine entschleunigende Auszeit im Grünen suchen und die vulkanische Landschaft hautnah erleben möc",
+        "text": "**Betriebstyp:** **Sanitär- und Heizungsbauer** (in einer ländlichen Gemeinde wie Gemünden besonders gefragt bei Notfällen, Heizungsmodernisierung und Bad-Sanierungen). **Ansprache-Idee:** „Wenn in Gemünden die Heizung streikt oder ein Bad saniert werden soll, suchen die Leute heute auf dem Smartphone – sorgen wir dafür, dass Ihr Betrieb auf Google Maps dire",
         "age_min": 0
       }
     },
@@ -30,11 +30,7 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS:** Ein mobiler Nachbarschafts-Begleitdienst, der ältere Menschen auf Wunsch direkt an der Haustür abholt, verlässlich zu Einkäufen oder Arztterminen begleitet und dabei Zeit für ein persönliches Gespräch auf Augenhöhe mitbringt. **WARUM HIER:** In den weit verstreuten Ortsteilen von Feldatal sind die Wege lang und Angebote des öffentlichen Nahverkehrs ",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Finanzen",
@@ -552,36 +548,36 @@
       "name": "Vulkanregion-Tourismus — Romrod",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Ein stimmungsvoller Abendspaziergang im Fackelschein rund um das historische Schloss Romrod, gekrönt von einer exklusiven Verkostung regionaler Vogelsberger Spezialitäten und Vulkan-Gin. **für WEN:** Dieses Ange",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-romrod",
       "name": "Senioren-Alltagsdienste — Romrod",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein ehrenamtlich getragener, persönlicher Begleit- und Fahrdienst, der ältere Menschen auf Augenhöhe bei Besorgungen, Arztbesuchen und der Teilnahme am sozialen Leben unterstützt. **WARUM HIER:** In den verstreu",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-feldatal",
       "name": "Chancen-Scout — Feldatal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS** Ein mobiler „Dorf-Kümmerer“-Service, der älteren Hausbesitzern in den Feldataler Ortsteilen kleine Reparaturen, Gartenpflege und Besorgungsfahrten auf Stundensatz- oder Abo-Basis anbietet. **WARUM HIER** In den v",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-feldatal",
       "name": "Handwerk-Sichtbarkeit — Feldatal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Ein **Sanitär- und Heizungsbaubetrieb** (z. B. spezialisiert auf Wärmepumpen-Tausch und Badsanierung) in Feldatal. **Ansprache-Idee (1 Satz):** „Hallo Herr [Name], wenn Hausbesitzer hier im Vogelsberg au",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-feldatal",
@@ -597,45 +593,45 @@
       "name": "Vulkanregion-Tourismus — Feldatal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Sie wandern mit einem gutmütigen Packesel durch das malerische Feldatal und genießen an einem imposanten Basaltfelsen ein reich gefülltes Picknick aus regionalen Vogelsberger Spezialitäten. **für WEN:** Perfekt ",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-feldatal",
       "name": "Senioren-Alltagsdienste — Feldatal",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein mobiler Nachbarschafts-Begleitdienst, der ältere Menschen auf Wunsch direkt an der Haustür abholt, verlässlich zu Einkäufen oder Arztterminen begleitet und dabei Zeit für ein persönliches Gespräch auf Augenh",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-gemuenden-felda",
       "name": "Chancen-Scout — Gemuenden (Felda)",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Lohn-Spalt- und Grundstücksservice, der mit kurzzeitig angemieteten Profi-Geräten Brennholz direkt auf den Höfen der Kunden aufarbeitet und Außenanlagen pflegt. **WARUM HIER:** In Gemünden (Felda) tr",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-gemuenden-felda",
       "name": "Handwerk-Sichtbarkeit — Gemuenden (Felda)",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** **Sanitär- und Heizungsbauer** (in einer ländlichen Gemeinde wie Gemünden besonders gefragt bei Notfällen, Heizungsmodernisierung und Bad-Sanierungen). **Ansprache-Idee:** „Wenn in Gemünden die Heizung s",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-gemuenden-felda",
       "name": "Direktvermarktung — Gemuenden (Felda)",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Idee: „Feldataler Feierabend-Kiste“** * **WAS:** Eine wöchentlich wechselnde Abo-Box mit saisonalem Gemüse, frischem Brot, Eiern und Ahler Wurst von Höfen rund um Gemünden, die kontaktlos aus einem gekühlten Unterstand",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-gemuenden-felda",
@@ -1503,56 +1499,32 @@
     }
   ],
   "budget": {
-    "used": 18,
+    "used": 3,
     "cap": 600
   },
   "recent": [
     {
-      "dept": "Kunden",
-      "agent": "senioren-feldatal",
+      "dept": "Chancen",
+      "agent": "handwerk-gemuenden-felda",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler Nachbarschafts-Begleitdienst, der ältere Menschen auf Wunsch direkt an der Haustür abholt, verlässlich zu Einkäufen oder Arztterminen begleitet und dabei Zeit für ein persönliches Gespräch auf Augenhöhe mitbringt. **WARUM HIER:** In den weit verstreuten Ortsteilen von Feldatal sind die Wege lang und Angebote des öffentlichen Nahverkehrs ",
-      "ts": "2026-12-04 23:54",
+      "text": "**Betriebstyp:** **Sanitär- und Heizungsbauer** (in einer ländlichen Gemeinde wie Gemünden besonders gefragt bei Notfällen, Heizungsmodernisierung und Bad-Sanierungen). **Ansprache-Idee:** „Wenn in Gemünden die Heizung streikt oder ein Bad saniert werden soll, suchen die Leute heute auf dem Smartphone – sorgen wir dafür, dass Ihr Betrieb auf Google Maps dire",
+      "ts": "2026-12-05 05:44",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-feldatal",
+      "agent": "direkt-gemuenden-felda",
       "via": "gemini",
-      "text": "**WAS:** Sie wandern mit einem gutmütigen Packesel durch das malerische Feldatal und genießen an einem imposanten Basaltfelsen ein reich gefülltes Picknick aus regionalen Vogelsberger Spezialitäten. **für WEN:** Perfekt für Paare, Familien und Naturgenießer, die eine entschleunigende Auszeit im Grünen suchen und die vulkanische Landschaft hautnah erleben möc",
-      "ts": "2026-12-04 23:54",
+      "text": "**Idee: „Feldataler Feierabend-Kiste“** * **WAS:** Eine wöchentlich wechselnde Abo-Box mit saisonalem Gemüse, frischem Brot, Eiern und Ahler Wurst von Höfen rund um Gemünden, die kontaktlos aus einem gekühlten Unterstand im Ort abgeholt werden kann. * **fuer WEN:** Für Berufspendler und Familien aus Gemünden und den Ortsteilen, die ehrliche regionale Lebensm",
+      "ts": "2026-12-05 05:44",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-romrod",
+      "agent": "chancen-gemuenden-felda",
       "via": "gemini",
-      "text": "**WAS:** Ein stimmungsvoller Abendspaziergang im Fackelschein rund um das historische Schloss Romrod, gekrönt von einer exklusiven Verkostung regionaler Vogelsberger Spezialitäten und Vulkan-Gin. **für WEN:** Dieses Angebot richtet sich an Paare und Genießer-Gruppen, die Lust auf eine romantische Mischung aus Geschichte, stimmungsvoller Natur und regionalen ",
-      "ts": "2026-12-04 23:54",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-feldatal",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Ein **Sanitär- und Heizungsbaubetrieb** (z. B. spezialisiert auf Wärmepumpen-Tausch und Badsanierung) in Feldatal. **Ansprache-Idee (1 Satz):** „Hallo Herr [Name], wenn Hausbesitzer hier im Vogelsberg auf dem Handy nach einer neuen Heizung oder einem Notdienst suchen, finden sie aktuell die Konkurrenz aus Alsfeld – wollen wir dafür sorgen, d",
-      "ts": "2026-12-04 23:53",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-feldatal",
-      "via": "gemini",
-      "text": "**WAS** Ein mobiler „Dorf-Kümmerer“-Service, der älteren Hausbesitzern in den Feldataler Ortsteilen kleine Reparaturen, Gartenpflege und Besorgungsfahrten auf Stundensatz- oder Abo-Basis anbietet. **WARUM HIER** In den verstreuten Dörfern von Feldatal lebt eine zunehmend ältere Bevölkerung in großen Eigenheimen, während regionale Handwerksbetriebe für Mini-A",
-      "ts": "2026-12-04 23:53",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-romrod",
-      "via": "gemini",
-      "text": "**WAS:** Ein ehrenamtlich getragener, persönlicher Begleit- und Fahrdienst, der ältere Menschen auf Augenhöhe bei Besorgungen, Arztbesuchen und der Teilnahme am sozialen Leben unterstützt. **WARUM HIER:** In den verstreuten Ortsteilen von Romrod fehlen oft Einkaufsmöglichkeiten und dichte Taktzeiten im Nahverkehr, wodurch verlässliche Mobilität die zentrale ",
-      "ts": "2026-12-04 23:53",
+      "text": "**WAS:** Ein mobiler Lohn-Spalt- und Grundstücksservice, der mit kurzzeitig angemieteten Profi-Geräten Brennholz direkt auf den Höfen der Kunden aufarbeitet und Außenanlagen pflegt. **WARUM HIER:** In Gemünden (Felda) treffen ein extrem hoher Anteil an Kaminholz-Heizern im waldreichen Vogelsberg auf eine älter werdende Bevölkerung mit großen Grundstücken, de",
+      "ts": "2026-12-05 05:44",
       "age_min": 0
     }
   ]
