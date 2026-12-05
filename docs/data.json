@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-05T05:44Z",
+  "updated": "2026-12-05T14:44Z",
   "agents_total": 162,
-  "worked": 3,
+  "worked": 6,
   "departments": [
     {
       "id": "Kommando",
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**Betriebstyp:** **Sanitär- und Heizungsbauer** (in einer ländlichen Gemeinde wie Gemünden besonders gefragt bei Notfällen, Heizungsmodernisierung und Bad-Sanierungen). **Ansprache-Idee:** „Wenn in Gemünden die Heizung streikt oder ein Bad saniert werden soll, suchen die Leute heute auf dem Smartphone – sorgen wir dafür, dass Ihr Betrieb auf Google Maps dire",
+        "text": "**WAS:** Eine wöchentliche „Vogelsberger Feierabend-Kiste“ im Abo, vollgepackt mit frischem Holzofenbrot, Hausmacher Wurst oder Hofkäse, Eiern und saisonalem Rohkost-Gemüse von Betrieben direkt aus dem Gemeindebiet. **fuer WEN:** Für Pendler und beschäftigte Familien aus Freiensteinau und den Ortsteilen, die unter der Woche wenig Zeit zum Einkaufen haben, ab",
         "age_min": 0
       }
     },
@@ -30,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Ein verlässlicher, würdevoller Fahr- und Begleitdienst („Felda-Mobil“), der ältere Menschen aus den kleineren Ortsteilen direkt an der Haustür abholt, zu Einkäufen oder Arztterminen nach Nieder-Gemünden begleitet und Zeit für ein persönliches Gespräch bietet. **WARUM HIER:** Da sich die Infrastruktur in Gemünden (Felda) auf den Hauptort konzentriert",
+        "age_min": 0
+      }
     },
     {
       "id": "Finanzen",
@@ -584,9 +588,9 @@
       "name": "Direktvermarktung — Feldatal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Vogelsberger Feierabend-Box“ ist eine wöchentliche Abo-Box mit vorportionierten Hofprodukten aus dem Feldatal und der Umgebung – inklusive passendem Landfrauen-Rezept zum schnellen Nachkochen. **für WEN:** ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-feldatal",
@@ -611,72 +615,72 @@
       "name": "Chancen-Scout — Gemuenden (Felda)",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler Lohn-Spalt- und Grundstücksservice, der mit kurzzeitig angemieteten Profi-Geräten Brennholz direkt auf den Höfen der Kunden aufarbeitet und Außenanlagen pflegt. **WARUM HIER:** In Gemünden (Felda) tr",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-gemuenden-felda",
       "name": "Handwerk-Sichtbarkeit — Gemuenden (Felda)",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** **Sanitär- und Heizungsbauer** (in einer ländlichen Gemeinde wie Gemünden besonders gefragt bei Notfällen, Heizungsmodernisierung und Bad-Sanierungen). **Ansprache-Idee:** „Wenn in Gemünden die Heizung s",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-gemuenden-felda",
       "name": "Direktvermarktung — Gemuenden (Felda)",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**Idee: „Feldataler Feierabend-Kiste“** * **WAS:** Eine wöchentlich wechselnde Abo-Box mit saisonalem Gemüse, frischem Brot, Eiern und Ahler Wurst von Höfen rund um Gemünden, die kontaktlos aus einem gekühlten Unterstand",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-gemuenden-felda",
       "name": "Vulkanregion-Tourismus — Gemuenden (Felda)",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Bei der geführten Entdeckertour „Basalt & Bachgeflüster“ wandern Sie entlang des natürlichen Flusslaufs der Felda zu versteckten Vulkanstein-Formationen und genießen im Anschluss ein regionales Picknick mit Voge",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-gemuenden-felda",
       "name": "Senioren-Alltagsdienste — Gemuenden (Felda)",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein verlässlicher, würdevoller Fahr- und Begleitdienst („Felda-Mobil“), der ältere Menschen aus den kleineren Ortsteilen direkt an der Haustür abholt, zu Einkäufen oder Arztterminen nach Nieder-Gemünden begleite",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-freiensteinau",
       "name": "Chancen-Scout — Freiensteinau",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler E-Bike-Pannendienst mit integriertem Hol- und Bring-Leihradservice für Feriengäste und Tagestouristen im Gemeindegebiet. **WARUM HIER:** Rund um den Nieder-Mooser See herrscht im Sommer hoher Radtour",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-freiensteinau",
       "name": "Handwerk-Sichtbarkeit — Freiensteinau",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein **Heizungs- und Sanitärbetrieb** (mit Fokus auf den Einbau von Wärmepumpen und Badsanierungen). **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Hausbesitzer hier im Vogelsberg nach einer neuen Wärme",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-freiensteinau",
       "name": "Direktvermarktung — Freiensteinau",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Eine wöchentliche „Vogelsberger Feierabend-Kiste“ im Abo, vollgepackt mit frischem Holzofenbrot, Hausmacher Wurst oder Hofkäse, Eiern und saisonalem Rohkost-Gemüse von Betrieben direkt aus dem Gemeindebiet. **fu",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-freiensteinau",
@@ -1499,32 +1503,56 @@
     }
   ],
   "budget": {
-    "used": 3,
+    "used": 9,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "handwerk-gemuenden-felda",
+      "agent": "direkt-freiensteinau",
       "via": "gemini",
-      "text": "**Betriebstyp:** **Sanitär- und Heizungsbauer** (in einer ländlichen Gemeinde wie Gemünden besonders gefragt bei Notfällen, Heizungsmodernisierung und Bad-Sanierungen). **Ansprache-Idee:** „Wenn in Gemünden die Heizung streikt oder ein Bad saniert werden soll, suchen die Leute heute auf dem Smartphone – sorgen wir dafür, dass Ihr Betrieb auf Google Maps dire",
-      "ts": "2026-12-05 05:44",
+      "text": "**WAS:** Eine wöchentliche „Vogelsberger Feierabend-Kiste“ im Abo, vollgepackt mit frischem Holzofenbrot, Hausmacher Wurst oder Hofkäse, Eiern und saisonalem Rohkost-Gemüse von Betrieben direkt aus dem Gemeindebiet. **fuer WEN:** Für Pendler und beschäftigte Familien aus Freiensteinau und den Ortsteilen, die unter der Woche wenig Zeit zum Einkaufen haben, ab",
+      "ts": "2026-12-05 14:44",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-gemuenden-felda",
+      "agent": "handwerk-freiensteinau",
       "via": "gemini",
-      "text": "**Idee: „Feldataler Feierabend-Kiste“** * **WAS:** Eine wöchentlich wechselnde Abo-Box mit saisonalem Gemüse, frischem Brot, Eiern und Ahler Wurst von Höfen rund um Gemünden, die kontaktlos aus einem gekühlten Unterstand im Ort abgeholt werden kann. * **fuer WEN:** Für Berufspendler und Familien aus Gemünden und den Ortsteilen, die ehrliche regionale Lebensm",
-      "ts": "2026-12-05 05:44",
+      "text": "**Betriebstyp:** Ein **Heizungs- und Sanitärbetrieb** (mit Fokus auf den Einbau von Wärmepumpen und Badsanierungen). **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Hausbesitzer hier im Vogelsberg nach einer neuen Wärmepumpe googeln, landen sie aktuell bei der Konkurrenz aus Fulda oder Lauterbach – wollen wir gemeinsam dafür sorgen, dass der nächste lukrati",
+      "ts": "2026-12-05 14:44",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-gemuenden-felda",
+      "agent": "chancen-freiensteinau",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler Lohn-Spalt- und Grundstücksservice, der mit kurzzeitig angemieteten Profi-Geräten Brennholz direkt auf den Höfen der Kunden aufarbeitet und Außenanlagen pflegt. **WARUM HIER:** In Gemünden (Felda) treffen ein extrem hoher Anteil an Kaminholz-Heizern im waldreichen Vogelsberg auf eine älter werdende Bevölkerung mit großen Grundstücken, de",
-      "ts": "2026-12-05 05:44",
+      "text": "**WAS:** Ein mobiler E-Bike-Pannendienst mit integriertem Hol- und Bring-Leihradservice für Feriengäste und Tagestouristen im Gemeindegebiet. **WARUM HIER:** Rund um den Nieder-Mooser See herrscht im Sommer hoher Radtourismus, es fehlt vor Ort jedoch an flexibler Soforthilfe bei Defekten sowie an unkomplizierten Mieträdern direkt an die Unterkunft. **ERSTER ",
+      "ts": "2026-12-05 14:44",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-gemuenden-felda",
+      "via": "gemini",
+      "text": "**WAS:** Ein verlässlicher, würdevoller Fahr- und Begleitdienst („Felda-Mobil“), der ältere Menschen aus den kleineren Ortsteilen direkt an der Haustür abholt, zu Einkäufen oder Arztterminen nach Nieder-Gemünden begleitet und Zeit für ein persönliches Gespräch bietet. **WARUM HIER:** Da sich die Infrastruktur in Gemünden (Felda) auf den Hauptort konzentriert",
+      "ts": "2026-12-05 14:43",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-gemuenden-felda",
+      "via": "gemini",
+      "text": "**WAS:** Bei der geführten Entdeckertour „Basalt & Bachgeflüster“ wandern Sie entlang des natürlichen Flusslaufs der Felda zu versteckten Vulkanstein-Formationen und genießen im Anschluss ein regionales Picknick mit Vogelsberger Wildkräuter-Spezialitäten. **für WEN:** Perfekt für Naturgenießer, Paare und Familien, die eine entspannte Auszeit suchen und die v",
+      "ts": "2026-12-05 14:43",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-feldatal",
+      "via": "gemini",
+      "text": "**WAS:** Die „Vogelsberger Feierabend-Box“ ist eine wöchentliche Abo-Box mit vorportionierten Hofprodukten aus dem Feldatal und der Umgebung – inklusive passendem Landfrauen-Rezept zum schnellen Nachkochen. **für WEN:** Für berufstätige Pendler und Familien in der Region Vogelsberg, die auch unter der Woche ohne großen Einkaufsaufwand frisch und lokal kochen",
+      "ts": "2026-12-05 14:43",
       "age_min": 0
     }
   ]
