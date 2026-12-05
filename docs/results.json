@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-05 14:44 UTC",
+  "updated": "2026-12-05 22:02 UTC",
   "total_results": 6,
   "total_depts": 2,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "direkt-freiensteinau",
-      "title": "Direktvermarktung — Freiensteinau  ·  Chancen",
+      "agent": "tourismus-ulrichstein",
+      "title": "Vulkanregion-Tourismus — Ulrichstein  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nEine wöchentliche „Vogelsberger Feierabend-Kiste“ im Abo, vollgepackt mit frischem Holzofenbrot, Hausmacher Wurst oder Hofkäse, Eiern und saisonalem Rohkost-Gemüse von Betrieben direkt aus dem Gemeindebiet.\n\n**fuer WEN:** \nFür Pendler und beschäftigte Familien aus Freiensteinau und den Ortsteilen, die unter der Woche wenig Zeit zum Einkaufen haben, aber Wert auf ein ehrliches, regionales Abendbrot legen.\n\n**ERSTER SCHRITT:** \nDrei lokale Erzeuger (z. B. Dorfbackhaus, Geflügelhof, Direktvermarkter) an einen Tisch holen, ein einfaches Start-Paket schnüren und über das Mitteilungsblatt 15 Test-Abonnenten für einen vierwöchigen Probelauf suchen.",
-      "ts": "2026-12-05 14:44",
+      "text": "**WAS:** „Vulkan-Sunset & Sternenzauber“: Ein exklusives Abend-Paket inklusive gefülltem Picknickkorb mit regionalen Vogelsberger Spezialitäten und einer geführten Sternenbeobachtung auf der Burgruine Schlossberg in Ulrichstein.\n\n**fuer WEN:** Dieses Erlebnis richtet sich an Paare, Genießer und Hobby-Astronomen, die eine romantische Auszeit und den unverbauten Nachthimmel über der höchsten Stadt Hessens suchen.\n\n**ERSTER SCHRITT:** Klicke auf den Online-Buchungskalender, wähle deinen Wunsch-Termin aus und stelle die Zutaten für deinen Picknickkorb mit einem Klick zusammen.",
+      "ts": "2026-12-05 22:02",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "handwerk-freiensteinau",
-      "title": "Handwerk-Sichtbarkeit — Freiensteinau  ·  Chancen",
+      "agent": "direkt-ulrichstein",
+      "title": "Direktvermarktung — Ulrichstein  ·  Chancen",
       "via": "gemini",
-      "text": "**Betriebstyp:** \nEin **Heizungs- und Sanitärbetrieb** (mit Fokus auf den Einbau von Wärmepumpen und Badsanierungen).\n\n**Ansprache-Idee (1 Satz):**\n„Hallo [Name], wenn Hausbesitzer hier im Vogelsberg nach einer neuen Wärmepumpe googeln, landen sie aktuell bei der Konkurrenz aus Fulda oder Lauterbach – wollen wir gemeinsam dafür sorgen, dass der nächste lukrative Auftrag direkt bei Ihnen in Freiensteinau hängenbleibt?“",
-      "ts": "2026-12-05 14:44",
+      "text": "**WAS:** Die „Vogelsberger Höhen-Brotzeitbox“ – ein monatliches Abo-Paket vollgepackt mit bodenständigen Spezialitäten wie Knackern vom lokalen Weiderind, Vogelsberger Bergkäse, Holzofenbrot und Imker-Honig direkt aus Ulrichstein und den Umliegenden Dörfern.\n\n**für WEN:** Für beschäftigte Familien, Pendler und Heimatverbundene im Raum Lauterbach, Gießen und Fulda, die ehrliches Handwerk und regionale Qualität schätzen, aber unter der Woche keine Zeit für Klapper-Touren von Hof zu Hof haben.\n\n**ERSTER SCHRITT:** Drei lokale Erzeuger aus dem Ulrichsteiner Land an einen Tisch holen, ein erstes Test-Paket packen und über die lokalen Vereine sowie Social Media 20 Test-Abonnenten für den Start suchen.",
+      "ts": "2026-12-05 22:01",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-freiensteinau",
-      "title": "Chancen-Scout — Freiensteinau  ·  Chancen",
+      "agent": "handwerk-ulrichstein",
+      "title": "Handwerk-Sichtbarkeit — Ulrichstein  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike-Pannendienst mit integriertem Hol- und Bring-Leihradservice für Feriengäste und Tagestouristen im Gemeindegebiet.\n\n**WARUM HIER:** Rund um den Nieder-Mooser See herrscht im Sommer hoher Radtourismus, es fehlt vor Ort jedoch an flexibler Soforthilfe bei Defekten sowie an unkomplizierten Mieträdern direkt an die Unterkunft.\n\n**ERSTER SCHRITT:** Eine Kooperation mit dem Campingplatzbetreiber Nieder-Moos vereinbaren und das Angebot an einem Test-Wochenende mit zwei Miet-E-Bikes und Basis-Werkzeug im eigenen Transporter validieren.",
-      "ts": "2026-12-05 14:44",
+      "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb** (mit Fokus auf modernen Heizungstausch / Wärmepumpen).\n\n**Ansprache-Idee:**\n„Damit Hausbesitzer aus der Region Vogelsberg bei einem Heizungswechsel oder Notfall direkt Ihren Meisterbetrieb in Ulrichstein auf dem Smartphone finden – und der Auftrag nicht an die Konkurrenz aus Lauterbach oder Schotten geht.“",
+      "ts": "2026-12-05 22:01",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-ulrichstein",
+      "title": "Chancen-Scout — Ulrichstein  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler E-Bike-Service auf Auftragsbasis, der Reparaturen, Verleih und Akku-Pannenhilfe direkt zu Ferienunterkünften und Wanderparkplätzen bringt.\n\n**WARUM HIER:** Als höchste Stadt Hessens im hügeligen Vogelsberg zieht Ulrichstein massiv E-Bike-Touristen an, verfügt aber vor Ort über keinerlei Fahrradinfrastruktur oder Werkstatt.\n\n**ERSTER SCHRITT:** Das Gewerbe als Nebenerwerb anmelden, einen vorhandenen Kombi/Anhänger mit Basiswerkzeug bestücken und Kooperationen mit den örtlichen Ferienwohnungsvermietern vereinbaren.",
+      "ts": "2026-12-05 22:01",
       "age_min": 0
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-gemuenden-felda",
-      "title": "Senioren-Alltagsdienste — Gemuenden (Felda)  ·  Kunden",
+      "agent": "senioren-freiensteinau",
+      "title": "Senioren-Alltagsdienste — Freiensteinau  ·  Kunden",
       "via": "gemini",
-      "text": "**WAS:** Ein verlässlicher, würdevoller Fahr- und Begleitdienst („Felda-Mobil“), der ältere Menschen aus den kleineren Ortsteilen direkt an der Haustür abholt, zu Einkäufen oder Arztterminen nach Nieder-Gemünden begleitet und Zeit für ein persönliches Gespräch bietet.\n\n**WARUM HIER:** Da sich die Infrastruktur in Gemünden (Felda) auf den Hauptort konzentriert und Busverbindungen aus Ortsteilen wie Elpenrod oder Rülfenrod spärlich sind, bewahrt dieser Dienst die geschätzte Selbstständigkeit im gewohnten Dorfumfeld.\n\n**ERSTER SCHRITT:** In Kooperation mit der Gemeinde und den örtlichen Landfrauen ein Treffen einberufen, um ehrenamtliche Fahrer zu gewinnen und feste, gut planbare Wochentage für die Ortsteile festzulegen.",
-      "ts": "2026-12-05 14:43",
+      "text": "**WAS:** \nEin mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen fährt und sie auf Wunsch respektvoll sowie ohne Zeitdruck im Alltag unterstützt.\n\n**WARUM HIER:** \nDa sich das Leben in Freiensteinau auf 12 weit verstreute Ortsteile mit eingeschränktem Nahverkehr verteilt, erhält dieses Angebot die Selbstständigkeit im eigenen Zuhause und schützt vor Isolation.\n\n**ERSTER SCHRITT:** \nIn Zusammenarbeit mit der Gemeinde und den Ortsbeiräten wird eine einfache Rufnummer für den Bedarf eingerichtet und im Mitteilungsblatt nach ehrenamtlichen Fahrerinnen und Fahrern aus den Dörfern gesucht.",
+      "ts": "2026-12-05 22:01",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-gemuenden-felda",
-      "title": "Vulkanregion-Tourismus — Gemuenden (Felda)  ·  Chancen",
+      "agent": "tourismus-freiensteinau",
+      "title": "Vulkanregion-Tourismus — Freiensteinau  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** Bei der geführten Entdeckertour „Basalt & Bachgeflüster“ wandern Sie entlang des natürlichen Flusslaufs der Felda zu versteckten Vulkanstein-Formationen und genießen im Anschluss ein regionales Picknick mit Vogelsberger Wildkräuter-Spezialitäten.\n\n**für WEN:** Perfekt für Naturgenießer, Paare und Familien, die eine entspannte Auszeit suchen und die vulkanische Natur des Vogelsbergs mit allen Sinnen erleben möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Buchungsplattform einfach Ihren Wunschtermin aus und sichern Sie sich Ihr digitales Ticket inklusive gepacktem Picknickkorb.",
-      "ts": "2026-12-05 14:43",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-feldatal",
-      "title": "Direktvermarktung — Feldatal  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Die „Vogelsberger Feierabend-Box“ ist eine wöchentliche Abo-Box mit vorportionierten Hofprodukten aus dem Feldatal und der Umgebung – inklusive passendem Landfrauen-Rezept zum schnellen Nachkochen.\n\n**für WEN:** Für berufstätige Pendler und Familien in der Region Vogelsberg, die auch unter der Woche ohne großen Einkaufsaufwand frisch und lokal kochen möchten.\n\n**ERSTER SCHRITT:** Drei regionale Betriebe (z. B. Kartoffel-, Gemüse- und Fleischbetrieb) an einen Tisch holen und eine Test-Auflage von 20 Boxen über lokale WhatsApp-Gruppen zur Abholung am Hof anbieten.",
-      "ts": "2026-12-05 14:43",
-      "age_min": 0
+      "text": "**WAS:** \nDas Erlebnis-Paket „Sternenstunden & Seen-Genuss“ umfasst einen reich gefüllten Picknick-Rucksack mit regionalen Vogelsberger Spezialitäten sowie eine digitale Routenführung zu den schönsten Sonnenuntergangs- und Sternenbeobachtungsplätzen rund um die Freiensteiner Seen.\n\n**fuer WEN:** \nPerfekt geeignet für Paare und kleine Freundesgruppen, die einen romantisch-entspannten Feierabend in der Natur mit kulinarischem Genuss verbinden möchten.\n\n**ERSTER SCHRITT:** \nWähle auf unserer Plattform dein Wunschdatum sowie die Rucksack-Variante (klassisch oder vegetarisch) aus und erhalte direkt nach der Online-Buchung deinen digitalen Code zur Freischaltung der Abhol-Station in Freiensteinau.",
+      "ts": "2026-12-05 22:00",
+      "age_min": 1
     }
   ],
   "departments": [
@@ -65,48 +65,48 @@
       "items": [
         {
           "dept": "Chancen",
-          "agent": "direkt-freiensteinau",
-          "title": "Direktvermarktung — Freiensteinau  ·  Chancen",
+          "agent": "tourismus-ulrichstein",
+          "title": "Vulkanregion-Tourismus — Ulrichstein  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nEine wöchentliche „Vogelsberger Feierabend-Kiste“ im Abo, vollgepackt mit frischem Holzofenbrot, Hausmacher Wurst oder Hofkäse, Eiern und saisonalem Rohkost-Gemüse von Betrieben direkt aus dem Gemeindebiet.\n\n**fuer WEN:** \nFür Pendler und beschäftigte Familien aus Freiensteinau und den Ortsteilen, die unter der Woche wenig Zeit zum Einkaufen haben, aber Wert auf ein ehrliches, regionales Abendbrot legen.\n\n**ERSTER SCHRITT:** \nDrei lokale Erzeuger (z. B. Dorfbackhaus, Geflügelhof, Direktvermarkter) an einen Tisch holen, ein einfaches Start-Paket schnüren und über das Mitteilungsblatt 15 Test-Abonnenten für einen vierwöchigen Probelauf suchen.",
-          "ts": "2026-12-05 14:44",
+          "text": "**WAS:** „Vulkan-Sunset & Sternenzauber“: Ein exklusives Abend-Paket inklusive gefülltem Picknickkorb mit regionalen Vogelsberger Spezialitäten und einer geführten Sternenbeobachtung auf der Burgruine Schlossberg in Ulrichstein.\n\n**fuer WEN:** Dieses Erlebnis richtet sich an Paare, Genießer und Hobby-Astronomen, die eine romantische Auszeit und den unverbauten Nachthimmel über der höchsten Stadt Hessens suchen.\n\n**ERSTER SCHRITT:** Klicke auf den Online-Buchungskalender, wähle deinen Wunsch-Termin aus und stelle die Zutaten für deinen Picknickkorb mit einem Klick zusammen.",
+          "ts": "2026-12-05 22:02",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "handwerk-freiensteinau",
-          "title": "Handwerk-Sichtbarkeit — Freiensteinau  ·  Chancen",
+          "agent": "direkt-ulrichstein",
+          "title": "Direktvermarktung — Ulrichstein  ·  Chancen",
           "via": "gemini",
-          "text": "**Betriebstyp:** \nEin **Heizungs- und Sanitärbetrieb** (mit Fokus auf den Einbau von Wärmepumpen und Badsanierungen).\n\n**Ansprache-Idee (1 Satz):**\n„Hallo [Name], wenn Hausbesitzer hier im Vogelsberg nach einer neuen Wärmepumpe googeln, landen sie aktuell bei der Konkurrenz aus Fulda oder Lauterbach – wollen wir gemeinsam dafür sorgen, dass der nächste lukrative Auftrag direkt bei Ihnen in Freiensteinau hängenbleibt?“",
-          "ts": "2026-12-05 14:44",
+          "text": "**WAS:** Die „Vogelsberger Höhen-Brotzeitbox“ – ein monatliches Abo-Paket vollgepackt mit bodenständigen Spezialitäten wie Knackern vom lokalen Weiderind, Vogelsberger Bergkäse, Holzofenbrot und Imker-Honig direkt aus Ulrichstein und den Umliegenden Dörfern.\n\n**für WEN:** Für beschäftigte Familien, Pendler und Heimatverbundene im Raum Lauterbach, Gießen und Fulda, die ehrliches Handwerk und regionale Qualität schätzen, aber unter der Woche keine Zeit für Klapper-Touren von Hof zu Hof haben.\n\n**ERSTER SCHRITT:** Drei lokale Erzeuger aus dem Ulrichsteiner Land an einen Tisch holen, ein erstes Test-Paket packen und über die lokalen Vereine sowie Social Media 20 Test-Abonnenten für den Start suchen.",
+          "ts": "2026-12-05 22:01",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "chancen-freiensteinau",
-          "title": "Chancen-Scout — Freiensteinau  ·  Chancen",
+          "agent": "handwerk-ulrichstein",
+          "title": "Handwerk-Sichtbarkeit — Ulrichstein  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Ein mobiler E-Bike-Pannendienst mit integriertem Hol- und Bring-Leihradservice für Feriengäste und Tagestouristen im Gemeindegebiet.\n\n**WARUM HIER:** Rund um den Nieder-Mooser See herrscht im Sommer hoher Radtourismus, es fehlt vor Ort jedoch an flexibler Soforthilfe bei Defekten sowie an unkomplizierten Mieträdern direkt an die Unterkunft.\n\n**ERSTER SCHRITT:** Eine Kooperation mit dem Campingplatzbetreiber Nieder-Moos vereinbaren und das Angebot an einem Test-Wochenende mit zwei Miet-E-Bikes und Basis-Werkzeug im eigenen Transporter validieren.",
-          "ts": "2026-12-05 14:44",
+          "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb** (mit Fokus auf modernen Heizungstausch / Wärmepumpen).\n\n**Ansprache-Idee:**\n„Damit Hausbesitzer aus der Region Vogelsberg bei einem Heizungswechsel oder Notfall direkt Ihren Meisterbetrieb in Ulrichstein auf dem Smartphone finden – und der Auftrag nicht an die Konkurrenz aus Lauterbach oder Schotten geht.“",
+          "ts": "2026-12-05 22:01",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "tourismus-gemuenden-felda",
-          "title": "Vulkanregion-Tourismus — Gemuenden (Felda)  ·  Chancen",
+          "agent": "chancen-ulrichstein",
+          "title": "Chancen-Scout — Ulrichstein  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Bei der geführten Entdeckertour „Basalt & Bachgeflüster“ wandern Sie entlang des natürlichen Flusslaufs der Felda zu versteckten Vulkanstein-Formationen und genießen im Anschluss ein regionales Picknick mit Vogelsberger Wildkräuter-Spezialitäten.\n\n**für WEN:** Perfekt für Naturgenießer, Paare und Familien, die eine entspannte Auszeit suchen und die vulkanische Natur des Vogelsbergs mit allen Sinnen erleben möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Buchungsplattform einfach Ihren Wunschtermin aus und sichern Sie sich Ihr digitales Ticket inklusive gepacktem Picknickkorb.",
-          "ts": "2026-12-05 14:43",
+          "text": "**WAS:** Ein mobiler E-Bike-Service auf Auftragsbasis, der Reparaturen, Verleih und Akku-Pannenhilfe direkt zu Ferienunterkünften und Wanderparkplätzen bringt.\n\n**WARUM HIER:** Als höchste Stadt Hessens im hügeligen Vogelsberg zieht Ulrichstein massiv E-Bike-Touristen an, verfügt aber vor Ort über keinerlei Fahrradinfrastruktur oder Werkstatt.\n\n**ERSTER SCHRITT:** Das Gewerbe als Nebenerwerb anmelden, einen vorhandenen Kombi/Anhänger mit Basiswerkzeug bestücken und Kooperationen mit den örtlichen Ferienwohnungsvermietern vereinbaren.",
+          "ts": "2026-12-05 22:01",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "direkt-feldatal",
-          "title": "Direktvermarktung — Feldatal  ·  Chancen",
+          "agent": "tourismus-freiensteinau",
+          "title": "Vulkanregion-Tourismus — Freiensteinau  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Die „Vogelsberger Feierabend-Box“ ist eine wöchentliche Abo-Box mit vorportionierten Hofprodukten aus dem Feldatal und der Umgebung – inklusive passendem Landfrauen-Rezept zum schnellen Nachkochen.\n\n**für WEN:** Für berufstätige Pendler und Familien in der Region Vogelsberg, die auch unter der Woche ohne großen Einkaufsaufwand frisch und lokal kochen möchten.\n\n**ERSTER SCHRITT:** Drei regionale Betriebe (z. B. Kartoffel-, Gemüse- und Fleischbetrieb) an einen Tisch holen und eine Test-Auflage von 20 Boxen über lokale WhatsApp-Gruppen zur Abholung am Hof anbieten.",
-          "ts": "2026-12-05 14:43",
-          "age_min": 0
+          "text": "**WAS:** \nDas Erlebnis-Paket „Sternenstunden & Seen-Genuss“ umfasst einen reich gefüllten Picknick-Rucksack mit regionalen Vogelsberger Spezialitäten sowie eine digitale Routenführung zu den schönsten Sonnenuntergangs- und Sternenbeobachtungsplätzen rund um die Freiensteiner Seen.\n\n**fuer WEN:** \nPerfekt geeignet für Paare und kleine Freundesgruppen, die einen romantisch-entspannten Feierabend in der Natur mit kulinarischem Genuss verbinden möchten.\n\n**ERSTER SCHRITT:** \nWähle auf unserer Plattform dein Wunschdatum sowie die Rucksack-Variante (klassisch oder vegetarisch) aus und erhalte direkt nach der Online-Buchung deinen digitalen Code zur Freischaltung der Abhol-Station in Freiensteinau.",
+          "ts": "2026-12-05 22:00",
+          "age_min": 1
         }
       ]
     },
@@ -116,11 +116,11 @@
       "items": [
         {
           "dept": "Kunden",
-          "agent": "senioren-gemuenden-felda",
-          "title": "Senioren-Alltagsdienste — Gemuenden (Felda)  ·  Kunden",
+          "agent": "senioren-freiensteinau",
+          "title": "Senioren-Alltagsdienste — Freiensteinau  ·  Kunden",
           "via": "gemini",
-          "text": "**WAS:** Ein verlässlicher, würdevoller Fahr- und Begleitdienst („Felda-Mobil“), der ältere Menschen aus den kleineren Ortsteilen direkt an der Haustür abholt, zu Einkäufen oder Arztterminen nach Nieder-Gemünden begleitet und Zeit für ein persönliches Gespräch bietet.\n\n**WARUM HIER:** Da sich die Infrastruktur in Gemünden (Felda) auf den Hauptort konzentriert und Busverbindungen aus Ortsteilen wie Elpenrod oder Rülfenrod spärlich sind, bewahrt dieser Dienst die geschätzte Selbstständigkeit im gewohnten Dorfumfeld.\n\n**ERSTER SCHRITT:** In Kooperation mit der Gemeinde und den örtlichen Landfrauen ein Treffen einberufen, um ehrenamtliche Fahrer zu gewinnen und feste, gut planbare Wochentage für die Ortsteile festzulegen.",
-          "ts": "2026-12-05 14:43",
+          "text": "**WAS:** \nEin mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen fährt und sie auf Wunsch respektvoll sowie ohne Zeitdruck im Alltag unterstützt.\n\n**WARUM HIER:** \nDa sich das Leben in Freiensteinau auf 12 weit verstreute Ortsteile mit eingeschränktem Nahverkehr verteilt, erhält dieses Angebot die Selbstständigkeit im eigenen Zuhause und schützt vor Isolation.\n\n**ERSTER SCHRITT:** \nIn Zusammenarbeit mit der Gemeinde und den Ortsbeiräten wird eine einfache Rufnummer für den Bedarf eingerichtet und im Mitteilungsblatt nach ehrenamtlichen Fahrerinnen und Fahrern aus den Dörfern gesucht.",
+          "ts": "2026-12-05 22:01",
           "age_min": 0
         }
       ]
