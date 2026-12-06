@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:02Z",
+  "updated": "2026-12-06T03:14Z",
   "agents_total": 162,
   "worked": 6,
   "departments": [
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** „Vulkan-Sunset & Sternenzauber“: Ein exklusives Abend-Paket inklusive gefülltem Picknickkorb mit regionalen Vogelsberger Spezialitäten und einer geführten Sternenbeobachtung auf der Burgruine Schlossberg in Ulrichstein. **fuer WEN:** Dieses Erlebnis richtet sich an Paare, Genießer und Hobby-Astronomen, die eine romantische Auszeit und den unverbaute",
+        "text": "**WAS:** Eine geführte E-Bike-Genusstour durch das Schwalmtal inklusive eines prall gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten für eine Rast am Flussufer. **fuer WEN:** Dieses Paket richtet sich an Naturgenießer, Paare und kleine Gruppen, die die sanfte Vulkanlandschaft ohne große Anstrengung erkunden und dabei lokale Kulinarik erleben",
         "age_min": 0
       }
     },
@@ -32,7 +32,7 @@
       "count": 32,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Ein mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen fährt und sie auf Wunsch respektvoll sowie ohne Zeitdruck im Alltag unterstützt. **WARUM HIER:** Da sich das Leben in Freiensteinau auf 12 weit verstreute Ortsteile mit eingeschränktem Nahverkehr verteilt, erhält dieses A",
+        "text": "**WAS:** Ein nachbarschaftlicher Fahr- und Begleitdienst, der Seniorinnen und Senioren aus den kleineren Ortsteilen direkt an der Haustür abholt, sie würdevoll zum Einkauf oder Arzttermin begleitet und ihnen so die eigenständige Lebensführung im gewohnten Zuhause ermöglicht. **WARUM HIER:** Da sich Geschäfte und Arztpraxen in Schwalmtal auf die Hauptorte Wal",
         "age_min": 0
       }
     },
@@ -687,108 +687,108 @@
       "name": "Vulkanregion-Tourismus — Freiensteinau",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Das Erlebnis-Paket „Sternenstunden & Seen-Genuss“ umfasst einen reich gefüllten Picknick-Rucksack mit regionalen Vogelsberger Spezialitäten sowie eine digitale Routenführung zu den schönsten Sonnenuntergangs- un",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-freiensteinau",
       "name": "Senioren-Alltagsdienste — Freiensteinau",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen fährt und sie auf Wunsch respektvoll sowie ohne Zeitdruck im Alltag unterstützt. ",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-ulrichstein",
       "name": "Chancen-Scout — Ulrichstein",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler E-Bike-Service auf Auftragsbasis, der Reparaturen, Verleih und Akku-Pannenhilfe direkt zu Ferienunterkünften und Wanderparkplätzen bringt. **WARUM HIER:** Als höchste Stadt Hessens im hügeligen Vogel",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-ulrichstein",
       "name": "Handwerk-Sichtbarkeit — Ulrichstein",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb** (mit Fokus auf modernen Heizungstausch / Wärmepumpen). **Ansprache-Idee:** „Damit Hausbesitzer aus der Region Vogelsberg bei einem Heizungswechsel oder Notfall direkt Ihr",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-ulrichstein",
       "name": "Direktvermarktung — Ulrichstein",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Vogelsberger Höhen-Brotzeitbox“ – ein monatliches Abo-Paket vollgepackt mit bodenständigen Spezialitäten wie Knackern vom lokalen Weiderind, Vogelsberger Bergkäse, Holzofenbrot und Imker-Honig direkt aus Ul",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-ulrichstein",
       "name": "Vulkanregion-Tourismus — Ulrichstein",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** „Vulkan-Sunset & Sternenzauber“: Ein exklusives Abend-Paket inklusive gefülltem Picknickkorb mit regionalen Vogelsberger Spezialitäten und einer geführten Sternenbeobachtung auf der Burgruine Schlossberg in Ulri",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-ulrichstein",
       "name": "Senioren-Alltagsdienste — Ulrichstein",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein ehrenamtlich getragener, mobiler Besorgungs- und Begleitdienst, der Seniorinnen und Senioren individuell im Alltag unterstützt – vom gemeinsamen Wocheneinkauf bis zum sicheren Geleit bei schwierigen Witterun",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-schwalmtal",
       "name": "Chancen-Scout — Schwalmtal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS** Mobiler Vor-Ort-Wartungs- und Reparaturservice für Rasentraktoren, Mähroboter und Gartengeräte direkt auf dem Hof oder Grundstück der Kunden. **WARUM HIER** In den weitläufigen Ortsteilen Schwalmtals besitzen ext",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-schwalmtal",
       "name": "Handwerk-Sichtbarkeit — Schwalmtal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein lokaler **Dachdeckerbetrieb** in Schwalmtal. **Ansprache-Idee (1 Satz):** „Wenn Hausbesitzer in Schwalmtal nach einem Sturm oder für eine Dachsanierung auf dem Handy nach einem Dachdecker suchen, lan",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-schwalmtal",
       "name": "Direktvermarktung — Schwalmtal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Eine knackige „Schwalmtaler Feierabend-Kiste“ mit saisonalem Gemüse, frischen Eiern, Landbrot und zwei passenden Ruck-Zuck-Rezepten für die Arbeitswoche. **FÜR WEN:** Für beschäftigte Pendler und Familien aus Sc",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-schwalmtal",
       "name": "Vulkanregion-Tourismus — Schwalmtal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Eine geführte E-Bike-Genusstour durch das Schwalmtal inklusive eines prall gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten für eine Rast am Flussufer. **fuer WEN:** Dieses Paket richtet sich an",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-schwalmtal",
       "name": "Senioren-Alltagsdienste — Schwalmtal",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein nachbarschaftlicher Fahr- und Begleitdienst, der Seniorinnen und Senioren aus den kleineren Ortsteilen direkt an der Haustür abholt, sie würdevoll zum Einkauf oder Arzttermin begleitet und ihnen so die eigen",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-wartenberg",
@@ -1503,57 +1503,57 @@
     }
   ],
   "budget": {
-    "used": 15,
+    "used": 6,
     "cap": 600
   },
   "recent": [
     {
-      "dept": "Chancen",
-      "agent": "tourismus-ulrichstein",
+      "dept": "Kunden",
+      "agent": "senioren-schwalmtal",
       "via": "gemini",
-      "text": "**WAS:** „Vulkan-Sunset & Sternenzauber“: Ein exklusives Abend-Paket inklusive gefülltem Picknickkorb mit regionalen Vogelsberger Spezialitäten und einer geführten Sternenbeobachtung auf der Burgruine Schlossberg in Ulrichstein. **fuer WEN:** Dieses Erlebnis richtet sich an Paare, Genießer und Hobby-Astronomen, die eine romantische Auszeit und den unverbaute",
-      "ts": "2026-12-05 22:02",
+      "text": "**WAS:** Ein nachbarschaftlicher Fahr- und Begleitdienst, der Seniorinnen und Senioren aus den kleineren Ortsteilen direkt an der Haustür abholt, sie würdevoll zum Einkauf oder Arzttermin begleitet und ihnen so die eigenständige Lebensführung im gewohnten Zuhause ermöglicht. **WARUM HIER:** Da sich Geschäfte und Arztpraxen in Schwalmtal auf die Hauptorte Wal",
+      "ts": "2026-12-06 03:14",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-ulrichstein",
+      "agent": "tourismus-schwalmtal",
       "via": "gemini",
-      "text": "**WAS:** Die „Vogelsberger Höhen-Brotzeitbox“ – ein monatliches Abo-Paket vollgepackt mit bodenständigen Spezialitäten wie Knackern vom lokalen Weiderind, Vogelsberger Bergkäse, Holzofenbrot und Imker-Honig direkt aus Ulrichstein und den Umliegenden Dörfern. **für WEN:** Für beschäftigte Familien, Pendler und Heimatverbundene im Raum Lauterbach, Gießen und F",
-      "ts": "2026-12-05 22:01",
+      "text": "**WAS:** Eine geführte E-Bike-Genusstour durch das Schwalmtal inklusive eines prall gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten für eine Rast am Flussufer. **fuer WEN:** Dieses Paket richtet sich an Naturgenießer, Paare und kleine Gruppen, die die sanfte Vulkanlandschaft ohne große Anstrengung erkunden und dabei lokale Kulinarik erleben",
+      "ts": "2026-12-06 03:14",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "handwerk-ulrichstein",
+      "agent": "direkt-schwalmtal",
       "via": "gemini",
-      "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb** (mit Fokus auf modernen Heizungstausch / Wärmepumpen). **Ansprache-Idee:** „Damit Hausbesitzer aus der Region Vogelsberg bei einem Heizungswechsel oder Notfall direkt Ihren Meisterbetrieb in Ulrichstein auf dem Smartphone finden – und der Auftrag nicht an die Konkurrenz aus Lauterbach oder Schotten geht.“",
-      "ts": "2026-12-05 22:01",
+      "text": "**WAS:** Eine knackige „Schwalmtaler Feierabend-Kiste“ mit saisonalem Gemüse, frischen Eiern, Landbrot und zwei passenden Ruck-Zuck-Rezepten für die Arbeitswoche. **FÜR WEN:** Für beschäftigte Pendler und Familien aus Schwalmtal und Umgebung, die bodenständig und lokal kochen wollen, aber unter der Woche kaum Zeit für den Hofladen haben. **ERSTER SCHRITT:** ",
+      "ts": "2026-12-06 03:14",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-ulrichstein",
+      "agent": "handwerk-schwalmtal",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike-Service auf Auftragsbasis, der Reparaturen, Verleih und Akku-Pannenhilfe direkt zu Ferienunterkünften und Wanderparkplätzen bringt. **WARUM HIER:** Als höchste Stadt Hessens im hügeligen Vogelsberg zieht Ulrichstein massiv E-Bike-Touristen an, verfügt aber vor Ort über keinerlei Fahrradinfrastruktur oder Werkstatt. **ERSTER SCHRIT",
-      "ts": "2026-12-05 22:01",
+      "text": "**Betriebstyp:** Ein lokaler **Dachdeckerbetrieb** in Schwalmtal. **Ansprache-Idee (1 Satz):** „Wenn Hausbesitzer in Schwalmtal nach einem Sturm oder für eine Dachsanierung auf dem Handy nach einem Dachdecker suchen, landen sie aktuell bei der Konkurrenz aus Mönchengladbach – sorgen wir dafür, dass Ihr Betrieb in der Region direkt an erster Stelle steht.“",
+      "ts": "2026-12-06 03:14",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-schwalmtal",
+      "via": "gemini",
+      "text": "**WAS** Mobiler Vor-Ort-Wartungs- und Reparaturservice für Rasentraktoren, Mähroboter und Gartengeräte direkt auf dem Hof oder Grundstück der Kunden. **WARUM HIER** In den weitläufigen Ortsteilen Schwalmtals besitzen extrem viele Haushalte große Grünflächen, scheuen aber den zeitraubenden Transport defekter Geräte in die nächsten Vertragswerkstätten nach Als",
+      "ts": "2026-12-06 03:14",
       "age_min": 0
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-freiensteinau",
+      "agent": "senioren-ulrichstein",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen fährt und sie auf Wunsch respektvoll sowie ohne Zeitdruck im Alltag unterstützt. **WARUM HIER:** Da sich das Leben in Freiensteinau auf 12 weit verstreute Ortsteile mit eingeschränktem Nahverkehr verteilt, erhält dieses A",
-      "ts": "2026-12-05 22:01",
+      "text": "**WAS:** Ein ehrenamtlich getragener, mobiler Besorgungs- und Begleitdienst, der Seniorinnen und Senioren individuell im Alltag unterstützt – vom gemeinsamen Wocheneinkauf bis zum sicheren Geleit bei schwierigen Witterungsverhältnissen. **WARUM HIER:** Als höchste Stadt Hessens stellt Ulrichstein ältere Menschen durch die steile Topografie, die weit verstreu",
+      "ts": "2026-12-06 03:13",
       "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-freiensteinau",
-      "via": "gemini",
-      "text": "**WAS:** Das Erlebnis-Paket „Sternenstunden & Seen-Genuss“ umfasst einen reich gefüllten Picknick-Rucksack mit regionalen Vogelsberger Spezialitäten sowie eine digitale Routenführung zu den schönsten Sonnenuntergangs- und Sternenbeobachtungsplätzen rund um die Freiensteiner Seen. **fuer WEN:** Perfekt geeignet für Paare und kleine Freundesgruppen, die einen ",
-      "ts": "2026-12-05 22:00",
-      "age_min": 1
     }
   ]
 }
