@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T12:01Z",
+  "updated": "2026-12-06T20:05Z",
   "agents_total": 162,
-  "worked": 4,
+  "worked": 0,
   "departments": [
     {
       "id": "Kommando",
@@ -11,11 +11,7 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS:** Ein mobiler Wochenend-Verpflegungsstand (Kaffee, regionaler Blechkuchen und Vesper) direkt an den Frequentierungspunkten der Antrifttalsperre. **WARUM HIER:** Der Stausee ist der zentrale Naherholungs-Hotspot der Gemeinde für Wanderer und Radfahrer, bietet aber derzeit kaum unkomplizierte, spontane Außengastronomie. **ERSTER SCHRITT:** Bei der Gemei",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Recherche",
@@ -30,11 +26,7 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS** Ein verlässlicher Begleit- und Fahrdienst („Wartenberger Dorfmobil“), der ältere Menschen auf Augenhöhe von Haustür zu Haustür bringt und sie bei Wocheneinkäufen, Apotheken- oder Arztbesuchen persönlich unterstützt. **WARUM HIER** In den verteilt liegenden Ortsteilen Wartenbergs fehlen zunehmend fußläufige Einkaufsmöglichkeiten, weshalb eine würdevol",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Finanzen",
@@ -795,9 +787,9 @@
       "name": "Chancen-Scout — Wartenberg",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler E-Bike-Inspektions- und Hol-Bring-Service für Pendler und Senioren direkt vor der Haustür. **WARUM HIER:** Wartenberg profitiert vom E-Bike-Boom im Vogelsberg und der Nähe zu Fulda, hat aber keine ei",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-wartenberg",
@@ -822,27 +814,27 @@
       "name": "Vulkanregion-Tourismus — Wartenberg",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Ein geführtes E-Bike-Erlebnis durch das malerische Lautertal mit historischer Entdeckertour an der Burgruine Wartenberg und abschließendem regionalen Vulkan-Picknick. **für WEN:** Ideal für Genussradler, Paare u",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-wartenberg",
       "name": "Senioren-Alltagsdienste — Wartenberg",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS** Ein verlässlicher Begleit- und Fahrdienst („Wartenberger Dorfmobil“), der ältere Menschen auf Augenhöhe von Haustür zu Haustür bringt und sie bei Wocheneinkäufen, Apotheken- oder Arztbesuchen persönlich unterstüt",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-antrifttal",
       "name": "Chancen-Scout — Antrifttal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler Wochenend-Verpflegungsstand (Kaffee, regionaler Blechkuchen und Vesper) direkt an den Frequentierungspunkten der Antrifttalsperre. **WARUM HIER:** Der Stausee ist der zentrale Naherholungs-Hotspot de",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-antrifttal",
@@ -1506,38 +1498,5 @@
     "used": 10,
     "cap": 600
   },
-  "recent": [
-    {
-      "dept": "Chancen",
-      "agent": "chancen-antrifttal",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler Wochenend-Verpflegungsstand (Kaffee, regionaler Blechkuchen und Vesper) direkt an den Frequentierungspunkten der Antrifttalsperre. **WARUM HIER:** Der Stausee ist der zentrale Naherholungs-Hotspot der Gemeinde für Wanderer und Radfahrer, bietet aber derzeit kaum unkomplizierte, spontane Außengastronomie. **ERSTER SCHRITT:** Bei der Gemei",
-      "ts": "2026-12-06 12:01",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-wartenberg",
-      "via": "gemini",
-      "text": "**WAS** Ein verlässlicher Begleit- und Fahrdienst („Wartenberger Dorfmobil“), der ältere Menschen auf Augenhöhe von Haustür zu Haustür bringt und sie bei Wocheneinkäufen, Apotheken- oder Arztbesuchen persönlich unterstützt. **WARUM HIER** In den verteilt liegenden Ortsteilen Wartenbergs fehlen zunehmend fußläufige Einkaufsmöglichkeiten, weshalb eine würdevol",
-      "ts": "2026-12-06 12:01",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-wartenberg",
-      "via": "gemini",
-      "text": "**WAS:** Ein geführtes E-Bike-Erlebnis durch das malerische Lautertal mit historischer Entdeckertour an der Burgruine Wartenberg und abschließendem regionalen Vulkan-Picknick. **für WEN:** Ideal für Genussradler, Paare und kleine Gruppen, die Natur, Geschichte und regionale Kulinarik entspannt miteinander verbinden möchten. **ERSTER SCHRITT:** Wähle online d",
-      "ts": "2026-12-06 12:01",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-wartenberg",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike-Inspektions- und Hol-Bring-Service für Pendler und Senioren direkt vor der Haustür. **WARUM HIER:** Wartenberg profitiert vom E-Bike-Boom im Vogelsberg und der Nähe zu Fulda, hat aber keine eigene Fahrradwerkstatt für die vielen Berufspendler und Ausflügler vor Ort. **ERSTER SCHRITT:** Erstelle eine einfache Website zur Online-Ter",
-      "ts": "2026-12-06 11:58",
-      "age_min": 2
-    }
-  ]
+  "recent": []
 }
