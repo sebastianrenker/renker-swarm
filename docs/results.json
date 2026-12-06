@@ -1,126 +1,90 @@
 {
-  "updated": "2026-12-06 03:14 UTC",
-  "total_results": 6,
+  "updated": "2026-12-06 12:01 UTC",
+  "total_results": 4,
   "total_depts": 2,
   "active": [
     {
-      "dept": "Kunden",
-      "agent": "senioren-schwalmtal",
-      "title": "Senioren-Alltagsdienste — Schwalmtal  ·  Kunden",
-      "via": "gemini",
-      "text": "**WAS:**  \nEin nachbarschaftlicher Fahr- und Begleitdienst, der Seniorinnen und Senioren aus den kleineren Ortsteilen direkt an der Haustür abholt, sie würdevoll zum Einkauf oder Arzttermin begleitet und ihnen so die eigenständige Lebensführung im gewohnten Zuhause ermöglicht.\n\n**WARUM HIER:**  \nDa sich Geschäfte und Arztpraxen in Schwalmtal auf die Hauptorte Waldniel und Amern konzentrieren, sind ältere Menschen in den umliegenden, dünn besiedelten Weilern ohne eigenes Auto zunehmend von der täglichen Versorgung abgeschnitten.\n\n**ERSTER SCHRITT:**  \nIn Kooperation mit der Gemeinde Schwalmtal und den örtlichen Kirchengemeinden wird ein Runder Tisch eingerichtet, um ehrenamtliche Begleitpersonen aus den Dörfern zu gewinnen und bedarfsgerechte Anruf-Fahrten zu organisieren.",
-      "ts": "2026-12-06 03:14",
-      "age_min": 0
-    },
-    {
       "dept": "Chancen",
-      "agent": "tourismus-schwalmtal",
-      "title": "Vulkanregion-Tourismus — Schwalmtal  ·  Chancen",
+      "agent": "chancen-antrifttal",
+      "title": "Chancen-Scout — Antrifttal  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nEine geführte E-Bike-Genusstour durch das Schwalmtal inklusive eines prall gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten für eine Rast am Flussufer.\n\n**fuer WEN:** \nDieses Paket richtet sich an Naturgenießer, Paare und kleine Gruppen, die die sanfte Vulkanlandschaft ohne große Anstrengung erkunden und dabei lokale Kulinarik erleben möchten.\n\n**ERSTER SCHRITT:** \nWähle deinen Wunschtermin auf unserer Buchungsplattform aus und reserviere dein Komplettpaket inklusive E-Bike und Verpflegung mit nur wenigen Klicks online.",
-      "ts": "2026-12-06 03:14",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-schwalmtal",
-      "title": "Direktvermarktung — Schwalmtal  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Eine knackige „Schwalmtaler Feierabend-Kiste“ mit saisonalem Gemüse, frischen Eiern, Landbrot und zwei passenden Ruck-Zuck-Rezepten für die Arbeitswoche.\n\n**FÜR WEN:** Für beschäftigte Pendler und Familien aus Schwalmtal und Umgebung, die bodenständig und lokal kochen wollen, aber unter der Woche kaum Zeit für den Hofladen haben.\n\n**ERSTER SCHRITT:** Über Mundpropaganda und einen einfachen Aushang im Dorf 15 Test-Haushalte für einen vierwöchigen Probelauf suchen.",
-      "ts": "2026-12-06 03:14",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-schwalmtal",
-      "title": "Handwerk-Sichtbarkeit — Schwalmtal  ·  Chancen",
-      "via": "gemini",
-      "text": "**Betriebstyp:**  \nEin lokaler **Dachdeckerbetrieb** in Schwalmtal.\n\n**Ansprache-Idee (1 Satz):**  \n„Wenn Hausbesitzer in Schwalmtal nach einem Sturm oder für eine Dachsanierung auf dem Handy nach einem Dachdecker suchen, landen sie aktuell bei der Konkurrenz aus Mönchengladbach – sorgen wir dafür, dass Ihr Betrieb in der Region direkt an erster Stelle steht.“",
-      "ts": "2026-12-06 03:14",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-schwalmtal",
-      "title": "Chancen-Scout — Schwalmtal  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS**  \nMobiler Vor-Ort-Wartungs- und Reparaturservice für Rasentraktoren, Mähroboter und Gartengeräte direkt auf dem Hof oder Grundstück der Kunden.\n\n**WARUM HIER**  \nIn den weitläufigen Ortsteilen Schwalmtals besitzen extrem viele Haushalte große Grünflächen, scheuen aber den zeitraubenden Transport defekter Geräte in die nächsten Vertragswerkstätten nach Alsfeld oder Lauterbach.\n\n**ERSTER SCHRITT**  \nMelde ein Nebenerwerbsgewerbe an und verteile Flyer für einen „Saison-Check vor der eigenen Haustür“ in den Gemeindeteilen Brauerschwend und Storndorf.",
-      "ts": "2026-12-06 03:14",
+      "text": "**WAS:** Ein mobiler Wochenend-Verpflegungsstand (Kaffee, regionaler Blechkuchen und Vesper) direkt an den Frequentierungspunkten der Antrifttalsperre.\n\n**WARUM HIER:** Der Stausee ist der zentrale Naherholungs-Hotspot der Gemeinde für Wanderer und Radfahrer, bietet aber derzeit kaum unkomplizierte, spontane Außengastronomie.\n\n**ERSTER SCHRITT:** Bei der Gemeinde Antrifttal eine Stellplatzgenehmigung für Spitzenzeiten (Samstag/Sonntag) anfragen und das Konzept schlank mit einem gebrauchten Anhänger oder Pavillon testen.",
+      "ts": "2026-12-06 12:01",
       "age_min": 0
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-ulrichstein",
-      "title": "Senioren-Alltagsdienste — Ulrichstein  ·  Kunden",
+      "agent": "senioren-wartenberg",
+      "title": "Senioren-Alltagsdienste — Wartenberg  ·  Kunden",
       "via": "gemini",
-      "text": "**WAS:** Ein ehrenamtlich getragener, mobiler Besorgungs- und Begleitdienst, der Seniorinnen und Senioren individuell im Alltag unterstützt – vom gemeinsamen Wocheneinkauf bis zum sicheren Geleit bei schwierigen Witterungsverhältnissen.\n\n**WARUM HIER:** Als höchste Stadt Hessens stellt Ulrichstein ältere Menschen durch die steile Topografie, die weit verstreuten Ortsteile und raue Winter vor besondere Herausforderungen bei der eigenständigen Selbstversorgung.\n\n**ERSTER SCHRITT:** In Zusammenarbeit mit der Stadtverwaltung und lokalen Vereinen werden feste Ansprechpersonen in den Ortsteilen gewonnen und eine einfache, zentrale Telefonnummer für Hilfegesuche geschaltet.",
-      "ts": "2026-12-06 03:13",
+      "text": "**WAS**\nEin verlässlicher Begleit- und Fahrdienst („Wartenberger Dorfmobil“), der ältere Menschen auf Augenhöhe von Haustür zu Haustür bringt und sie bei Wocheneinkäufen, Apotheken- oder Arztbesuchen persönlich unterstützt.\n\n**WARUM HIER**\nIn den verteilt liegenden Ortsteilen Wartenbergs fehlen zunehmend fußläufige Einkaufsmöglichkeiten, weshalb eine würdevolle und individuelle Beförderung der Schlüssel für ein selbstbestimmtes Leben im eigenen Zuhause ist.\n\n**ERSTER SCHRITT**\nEin gemeinsames Auftakttreffen von Gemeindeverwaltung, Seniorenvertretung und örtlichen Vereinen, um den genauen Bedarf in den Ortsteilen zu kartieren und ehrenamtliche Fahrerinnen und Fahrer zu gewinnen.",
+      "ts": "2026-12-06 12:01",
       "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-wartenberg",
+      "title": "Vulkanregion-Tourismus — Wartenberg  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Ein geführtes E-Bike-Erlebnis durch das malerische Lautertal mit historischer Entdeckertour an der Burgruine Wartenberg und abschließendem regionalen Vulkan-Picknick.\n\n**für WEN:** Ideal für Genussradler, Paare und kleine Gruppen, die Natur, Geschichte und regionale Kulinarik entspannt miteinander verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle online dein Wunschdatum sowie die Gruppengröße aus und buche dein Rundum-sorglos-Paket direkt mit sofortiger Bestätigung.",
+      "ts": "2026-12-06 12:01",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-wartenberg",
+      "title": "Chancen-Scout — Wartenberg  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler E-Bike-Inspektions- und Hol-Bring-Service für Pendler und Senioren direkt vor der Haustür.\n\n**WARUM HIER:** Wartenberg profitiert vom E-Bike-Boom im Vogelsberg und der Nähe zu Fulda, hat aber keine eigene Fahrradwerkstatt für die vielen Berufspendler und Ausflügler vor Ort.\n\n**ERSTER SCHRITT:** Erstelle eine einfache Website zur Online-Terminbuchung und verteile Flyer an den Bahnhöfen Angersbach und Bad Salzschlirf sowie in den lokalen Bäckereien.",
+      "ts": "2026-12-06 11:58",
+      "age_min": 2
     }
   ],
   "departments": [
     {
       "id": "Chancen",
-      "count": 4,
+      "count": 3,
       "items": [
         {
           "dept": "Chancen",
-          "agent": "tourismus-schwalmtal",
-          "title": "Vulkanregion-Tourismus — Schwalmtal  ·  Chancen",
+          "agent": "chancen-antrifttal",
+          "title": "Chancen-Scout — Antrifttal  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nEine geführte E-Bike-Genusstour durch das Schwalmtal inklusive eines prall gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten für eine Rast am Flussufer.\n\n**fuer WEN:** \nDieses Paket richtet sich an Naturgenießer, Paare und kleine Gruppen, die die sanfte Vulkanlandschaft ohne große Anstrengung erkunden und dabei lokale Kulinarik erleben möchten.\n\n**ERSTER SCHRITT:** \nWähle deinen Wunschtermin auf unserer Buchungsplattform aus und reserviere dein Komplettpaket inklusive E-Bike und Verpflegung mit nur wenigen Klicks online.",
-          "ts": "2026-12-06 03:14",
+          "text": "**WAS:** Ein mobiler Wochenend-Verpflegungsstand (Kaffee, regionaler Blechkuchen und Vesper) direkt an den Frequentierungspunkten der Antrifttalsperre.\n\n**WARUM HIER:** Der Stausee ist der zentrale Naherholungs-Hotspot der Gemeinde für Wanderer und Radfahrer, bietet aber derzeit kaum unkomplizierte, spontane Außengastronomie.\n\n**ERSTER SCHRITT:** Bei der Gemeinde Antrifttal eine Stellplatzgenehmigung für Spitzenzeiten (Samstag/Sonntag) anfragen und das Konzept schlank mit einem gebrauchten Anhänger oder Pavillon testen.",
+          "ts": "2026-12-06 12:01",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "direkt-schwalmtal",
-          "title": "Direktvermarktung — Schwalmtal  ·  Chancen",
+          "agent": "tourismus-wartenberg",
+          "title": "Vulkanregion-Tourismus — Wartenberg  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Eine knackige „Schwalmtaler Feierabend-Kiste“ mit saisonalem Gemüse, frischen Eiern, Landbrot und zwei passenden Ruck-Zuck-Rezepten für die Arbeitswoche.\n\n**FÜR WEN:** Für beschäftigte Pendler und Familien aus Schwalmtal und Umgebung, die bodenständig und lokal kochen wollen, aber unter der Woche kaum Zeit für den Hofladen haben.\n\n**ERSTER SCHRITT:** Über Mundpropaganda und einen einfachen Aushang im Dorf 15 Test-Haushalte für einen vierwöchigen Probelauf suchen.",
-          "ts": "2026-12-06 03:14",
+          "text": "**WAS:** Ein geführtes E-Bike-Erlebnis durch das malerische Lautertal mit historischer Entdeckertour an der Burgruine Wartenberg und abschließendem regionalen Vulkan-Picknick.\n\n**für WEN:** Ideal für Genussradler, Paare und kleine Gruppen, die Natur, Geschichte und regionale Kulinarik entspannt miteinander verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle online dein Wunschdatum sowie die Gruppengröße aus und buche dein Rundum-sorglos-Paket direkt mit sofortiger Bestätigung.",
+          "ts": "2026-12-06 12:01",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "handwerk-schwalmtal",
-          "title": "Handwerk-Sichtbarkeit — Schwalmtal  ·  Chancen",
+          "agent": "chancen-wartenberg",
+          "title": "Chancen-Scout — Wartenberg  ·  Chancen",
           "via": "gemini",
-          "text": "**Betriebstyp:**  \nEin lokaler **Dachdeckerbetrieb** in Schwalmtal.\n\n**Ansprache-Idee (1 Satz):**  \n„Wenn Hausbesitzer in Schwalmtal nach einem Sturm oder für eine Dachsanierung auf dem Handy nach einem Dachdecker suchen, landen sie aktuell bei der Konkurrenz aus Mönchengladbach – sorgen wir dafür, dass Ihr Betrieb in der Region direkt an erster Stelle steht.“",
-          "ts": "2026-12-06 03:14",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "chancen-schwalmtal",
-          "title": "Chancen-Scout — Schwalmtal  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS**  \nMobiler Vor-Ort-Wartungs- und Reparaturservice für Rasentraktoren, Mähroboter und Gartengeräte direkt auf dem Hof oder Grundstück der Kunden.\n\n**WARUM HIER**  \nIn den weitläufigen Ortsteilen Schwalmtals besitzen extrem viele Haushalte große Grünflächen, scheuen aber den zeitraubenden Transport defekter Geräte in die nächsten Vertragswerkstätten nach Alsfeld oder Lauterbach.\n\n**ERSTER SCHRITT**  \nMelde ein Nebenerwerbsgewerbe an und verteile Flyer für einen „Saison-Check vor der eigenen Haustür“ in den Gemeindeteilen Brauerschwend und Storndorf.",
-          "ts": "2026-12-06 03:14",
-          "age_min": 0
+          "text": "**WAS:** Ein mobiler E-Bike-Inspektions- und Hol-Bring-Service für Pendler und Senioren direkt vor der Haustür.\n\n**WARUM HIER:** Wartenberg profitiert vom E-Bike-Boom im Vogelsberg und der Nähe zu Fulda, hat aber keine eigene Fahrradwerkstatt für die vielen Berufspendler und Ausflügler vor Ort.\n\n**ERSTER SCHRITT:** Erstelle eine einfache Website zur Online-Terminbuchung und verteile Flyer an den Bahnhöfen Angersbach und Bad Salzschlirf sowie in den lokalen Bäckereien.",
+          "ts": "2026-12-06 11:58",
+          "age_min": 2
         }
       ]
     },
     {
       "id": "Kunden",
-      "count": 2,
+      "count": 1,
       "items": [
         {
           "dept": "Kunden",
-          "agent": "senioren-schwalmtal",
-          "title": "Senioren-Alltagsdienste — Schwalmtal  ·  Kunden",
+          "agent": "senioren-wartenberg",
+          "title": "Senioren-Alltagsdienste — Wartenberg  ·  Kunden",
           "via": "gemini",
-          "text": "**WAS:**  \nEin nachbarschaftlicher Fahr- und Begleitdienst, der Seniorinnen und Senioren aus den kleineren Ortsteilen direkt an der Haustür abholt, sie würdevoll zum Einkauf oder Arzttermin begleitet und ihnen so die eigenständige Lebensführung im gewohnten Zuhause ermöglicht.\n\n**WARUM HIER:**  \nDa sich Geschäfte und Arztpraxen in Schwalmtal auf die Hauptorte Waldniel und Amern konzentrieren, sind ältere Menschen in den umliegenden, dünn besiedelten Weilern ohne eigenes Auto zunehmend von der täglichen Versorgung abgeschnitten.\n\n**ERSTER SCHRITT:**  \nIn Kooperation mit der Gemeinde Schwalmtal und den örtlichen Kirchengemeinden wird ein Runder Tisch eingerichtet, um ehrenamtliche Begleitpersonen aus den Dörfern zu gewinnen und bedarfsgerechte Anruf-Fahrten zu organisieren.",
-          "ts": "2026-12-06 03:14",
-          "age_min": 0
-        },
-        {
-          "dept": "Kunden",
-          "agent": "senioren-ulrichstein",
-          "title": "Senioren-Alltagsdienste — Ulrichstein  ·  Kunden",
-          "via": "gemini",
-          "text": "**WAS:** Ein ehrenamtlich getragener, mobiler Besorgungs- und Begleitdienst, der Seniorinnen und Senioren individuell im Alltag unterstützt – vom gemeinsamen Wocheneinkauf bis zum sicheren Geleit bei schwierigen Witterungsverhältnissen.\n\n**WARUM HIER:** Als höchste Stadt Hessens stellt Ulrichstein ältere Menschen durch die steile Topografie, die weit verstreuten Ortsteile und raue Winter vor besondere Herausforderungen bei der eigenständigen Selbstversorgung.\n\n**ERSTER SCHRITT:** In Zusammenarbeit mit der Stadtverwaltung und lokalen Vereinen werden feste Ansprechpersonen in den Ortsteilen gewonnen und eine einfache, zentrale Telefonnummer für Hilfegesuche geschaltet.",
-          "ts": "2026-12-06 03:13",
+          "text": "**WAS**\nEin verlässlicher Begleit- und Fahrdienst („Wartenberger Dorfmobil“), der ältere Menschen auf Augenhöhe von Haustür zu Haustür bringt und sie bei Wocheneinkäufen, Apotheken- oder Arztbesuchen persönlich unterstützt.\n\n**WARUM HIER**\nIn den verteilt liegenden Ortsteilen Wartenbergs fehlen zunehmend fußläufige Einkaufsmöglichkeiten, weshalb eine würdevolle und individuelle Beförderung der Schlüssel für ein selbstbestimmtes Leben im eigenen Zuhause ist.\n\n**ERSTER SCHRITT**\nEin gemeinsames Auftakttreffen von Gemeindeverwaltung, Seniorenvertretung und örtlichen Vereinen, um den genauen Bedarf in den Ortsteilen zu kartieren und ehrenamtliche Fahrerinnen und Fahrer zu gewinnen.",
+          "ts": "2026-12-06 12:01",
           "age_min": 0
         }
       ]
