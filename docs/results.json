@@ -1,67 +1,31 @@
 {
-  "updated": "2026-12-07 01:52 UTC",
-  "total_results": 3,
+  "updated": "2026-12-07 10:58 UTC",
+  "total_results": 1,
   "total_depts": 1,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "handwerk-antrifttal",
-      "title": "Handwerk-Sichtbarkeit — Antrifttal  ·  Chancen",
+      "agent": "chancen-grebenau",
+      "title": "Chancen-Scout — Grebenau  ·  Chancen",
       "via": "gemini",
-      "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb (SHK)**\n\n**Ansprache-Idee:**\n„Wenn im Winter in Antrifttal die Heizung ausfällt oder ein Hausbesitzer auf eine Wärmepumpe umrüsten will: Finden die Leute dann direkt Ihren Betrieb auf dem Smartphone – oder zieht der Auftrag automatisch zum größeren Konkurrenten nach Alsfeld weiter?“",
-      "ts": "2026-12-07 01:52",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-wartenberg",
-      "title": "Direktvermarktung — Wartenberg  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Eine „Wartenberger Feierabend-Kiste“ mit frischem Holzofenbrot, Käse, Kaminwurzen und Saison-Gemüse von Höfen aus der Umgebung, verpackt zum einfachen Abholen in einer gekühlten 24/7-Hofstation.\n\n**für WEN:** Für Pendler und beschäftigte Familien aus Wartenberg und den benachbarten Orten, die nach der Arbeit ohne Aufwand gscheide, regionale Lebensmittel genießen wollen.\n\n**ERSTER SCHRITT:** Mit zwei passenden Nachbarbetrieben (z. B. Bäcker und Imker/Metzger) das Sortiment für eine zweiwöchige Test-Aktion abstimmen und über die örtliche Vereins-WG oder Handzettel Abnehmer suchen.",
-      "ts": "2026-12-07 01:52",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-wartenberg",
-      "title": "Handwerk-Sichtbarkeit — Wartenberg  ·  Chancen",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Ein lokaler **Sanitär- und Heizungsbetrieb** (spezialisiert auf Badsanierung und modernste Heiztechnik wie Wärmepumpen).\n\n**Ansprache-Idee (1 Satz):** \n„Hallo Herr [Name], wenn Eigenheimbesitzer direkt hier in Wartenberg nach Wärmepumpen oder einer Badsanierung googeln, landen sie aktuell noch bei Betrieben aus den Nachbarstädten – wollen wir gemeinsam dafür sorgen, dass Ihr Telefon bei diesen lukrativen Aufträgen als Erstes klingelt?“",
-      "ts": "2026-12-07 01:52",
-      "age_min": 0
+      "text": "**WAS**\nEin mobiler Vor-Ort-Service für Brennholzaufbereitung und schwere Hofarbeiten, der mit einem mietbaren Säge-Spalt-Anhänger direkt zu den Kunden im Gründchen fährt.\n\n**WARUM HIER**\nIn den Ortsteilen von Grebenau heizen überdurchschnittlich viele Eigenheimbesitzer mit Holz, während die älter werdende Bevölkerung die kräftezehrende Arbeit des Spaltens und Stapelns zunehmend abgeben möchte.\n\n**ERSTER SCHRITT**\nLeihe dir für ein Wochenende einen mobilen Holzspalter, verteile einen einfachen Flyer in Grebenau samt Ortsteilen und absolviere die ersten drei Test-Aufträge gegen Aufwandsentschädigung.",
+      "ts": "2026-12-07 10:55",
+      "age_min": 3
     }
   ],
   "departments": [
     {
       "id": "Chancen",
-      "count": 3,
+      "count": 1,
       "items": [
         {
           "dept": "Chancen",
-          "agent": "handwerk-antrifttal",
-          "title": "Handwerk-Sichtbarkeit — Antrifttal  ·  Chancen",
+          "agent": "chancen-grebenau",
+          "title": "Chancen-Scout — Grebenau  ·  Chancen",
           "via": "gemini",
-          "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb (SHK)**\n\n**Ansprache-Idee:**\n„Wenn im Winter in Antrifttal die Heizung ausfällt oder ein Hausbesitzer auf eine Wärmepumpe umrüsten will: Finden die Leute dann direkt Ihren Betrieb auf dem Smartphone – oder zieht der Auftrag automatisch zum größeren Konkurrenten nach Alsfeld weiter?“",
-          "ts": "2026-12-07 01:52",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "direkt-wartenberg",
-          "title": "Direktvermarktung — Wartenberg  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Eine „Wartenberger Feierabend-Kiste“ mit frischem Holzofenbrot, Käse, Kaminwurzen und Saison-Gemüse von Höfen aus der Umgebung, verpackt zum einfachen Abholen in einer gekühlten 24/7-Hofstation.\n\n**für WEN:** Für Pendler und beschäftigte Familien aus Wartenberg und den benachbarten Orten, die nach der Arbeit ohne Aufwand gscheide, regionale Lebensmittel genießen wollen.\n\n**ERSTER SCHRITT:** Mit zwei passenden Nachbarbetrieben (z. B. Bäcker und Imker/Metzger) das Sortiment für eine zweiwöchige Test-Aktion abstimmen und über die örtliche Vereins-WG oder Handzettel Abnehmer suchen.",
-          "ts": "2026-12-07 01:52",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "handwerk-wartenberg",
-          "title": "Handwerk-Sichtbarkeit — Wartenberg  ·  Chancen",
-          "via": "gemini",
-          "text": "**Betriebstyp:** Ein lokaler **Sanitär- und Heizungsbetrieb** (spezialisiert auf Badsanierung und modernste Heiztechnik wie Wärmepumpen).\n\n**Ansprache-Idee (1 Satz):** \n„Hallo Herr [Name], wenn Eigenheimbesitzer direkt hier in Wartenberg nach Wärmepumpen oder einer Badsanierung googeln, landen sie aktuell noch bei Betrieben aus den Nachbarstädten – wollen wir gemeinsam dafür sorgen, dass Ihr Telefon bei diesen lukrativen Aufträgen als Erstes klingelt?“",
-          "ts": "2026-12-07 01:52",
-          "age_min": 0
+          "text": "**WAS**\nEin mobiler Vor-Ort-Service für Brennholzaufbereitung und schwere Hofarbeiten, der mit einem mietbaren Säge-Spalt-Anhänger direkt zu den Kunden im Gründchen fährt.\n\n**WARUM HIER**\nIn den Ortsteilen von Grebenau heizen überdurchschnittlich viele Eigenheimbesitzer mit Holz, während die älter werdende Bevölkerung die kräftezehrende Arbeit des Spaltens und Stapelns zunehmend abgeben möchte.\n\n**ERSTER SCHRITT**\nLeihe dir für ein Wochenende einen mobilen Holzspalter, verteile einen einfachen Flyer in Grebenau samt Ortsteilen und absolviere die ersten drei Test-Aufträge gegen Aufwandsentschädigung.",
+          "ts": "2026-12-07 10:55",
+          "age_min": 3
         }
       ]
     }
