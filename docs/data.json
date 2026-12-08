@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T10:58Z",
+  "updated": "2026-12-08T00:18Z",
   "agents_total": 162,
-  "worked": 1,
+  "worked": 6,
   "departments": [
     {
       "id": "Kommando",
@@ -13,8 +13,8 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS** Ein mobiler Vor-Ort-Service für Brennholzaufbereitung und schwere Hofarbeiten, der mit einem mietbaren Säge-Spalt-Anhänger direkt zu den Kunden im Gründchen fährt. **WARUM HIER** In den Ortsteilen von Grebenau heizen überdurchschnittlich viele Eigenheimbesitzer mit Holz, während die älter werdende Bevölkerung die kräftezehrende Arbeit des Spaltens un",
-        "age_min": 3
+        "text": "**WAS:** Bei der „Gründchen-Auszeit“ erleben Sie ein dreistündiges, geführtes Waldbaden in den unberührten Wäldern rund um Grebenau mit anschließendem Picknick aus regionalen Vogelsberger Bio-Spezialitäten. **fuer WEN:** Das Angebot richtet sich an ruhesuchende Paare und gestresste Naturgenießer, die eine nachhaltige Entschleunigung im Grünen suchen. **ERSTE",
+        "age_min": 0
       }
     },
     {
@@ -30,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS** Ein mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen auf Augenhöhe bei alltäglichen Fahrten zum Arzt, zum Einkaufen oder zu sozialen Treffpunkten unterstützt. **WARUM HIER** Da die fünf Ortsteile von Antrifttal sehr weitläufig liegen und kaum noch eigene Nahversorgung bieten, ist verlässliche Mobilität die Grundvoraussetzung für ein wür",
+        "age_min": 0
+      }
     },
     {
       "id": "Finanzen",
@@ -854,63 +858,63 @@
       "name": "Direktvermarktung — Antrifttal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Antrifttaler Feierabend-Kiste“: Ein wöchentliches Frische-Abo mit Brot, Eiern, Hausmacher-Wurst und Saison-Gemüse direkt von Höfen aus der Gemeinde, flexibel abholbar an einer gekühlten 24/7-Abholstation in",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "tourismus-antrifttal",
       "name": "Vulkanregion-Tourismus — Antrifttal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Das Paket „Vulkan-Picknick & See-Auszeit“ umfasst zwei Leih-E-Bikes für einen Tag, eine geführte digitale Erlebnisroute rund um den Antriftstausee und einen prall gefüllten Picknickkorb mit regionalen Vogelsberg",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-antrifttal",
       "name": "Senioren-Alltagsdienste — Antrifttal",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS** Ein mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen auf Augenhöhe bei alltäglichen Fahrten zum Arzt, zum Einkaufen oder zu sozialen Treffpunkten unterstützt. **WARUM HIER** Da die fünf Ortsteile vo",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-grebenau",
       "name": "Chancen-Scout — Grebenau",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS** Ein mobiler Vor-Ort-Service für Brennholzaufbereitung und schwere Hofarbeiten, der mit einem mietbaren Säge-Spalt-Anhänger direkt zu den Kunden im Gründchen fährt. **WARUM HIER** In den Ortsteilen von Grebenau he",
-      "via": "gemini",
-      "age_min": 3
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-grebenau",
       "name": "Handwerk-Sichtbarkeit — Grebenau",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (z. B. für Badsanierung, Heizungstausch und Notdienste in der Region). **Ansprache-Idee:** „Wenn bei den Leuten im Vogelsberg die Heizung streikt oder das Bad neu gemacht wer",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-grebenau",
       "name": "Direktvermarktung — Grebenau",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Gründchen-Vesperkiste“ – ein monatliches Abo-Paket vollgepackt mit regionalen Klassikern wie Vogelsberger Ahler Wurscht, Bauernkäse, frischem Landbrot und Saison-Gemüse direkt von Erzeugern aus Grebenau und",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-grebenau",
       "name": "Vulkanregion-Tourismus — Grebenau",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Bei der „Gründchen-Auszeit“ erleben Sie ein dreistündiges, geführtes Waldbaden in den unberührten Wäldern rund um Grebenau mit anschließendem Picknick aus regionalen Vogelsberger Bio-Spezialitäten. **fuer WEN:**",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-grebenau",
@@ -1499,17 +1503,57 @@
     }
   ],
   "budget": {
-    "used": 4,
+    "used": 6,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "chancen-grebenau",
+      "agent": "tourismus-grebenau",
       "via": "gemini",
-      "text": "**WAS** Ein mobiler Vor-Ort-Service für Brennholzaufbereitung und schwere Hofarbeiten, der mit einem mietbaren Säge-Spalt-Anhänger direkt zu den Kunden im Gründchen fährt. **WARUM HIER** In den Ortsteilen von Grebenau heizen überdurchschnittlich viele Eigenheimbesitzer mit Holz, während die älter werdende Bevölkerung die kräftezehrende Arbeit des Spaltens un",
-      "ts": "2026-12-07 10:55",
-      "age_min": 3
+      "text": "**WAS:** Bei der „Gründchen-Auszeit“ erleben Sie ein dreistündiges, geführtes Waldbaden in den unberührten Wäldern rund um Grebenau mit anschließendem Picknick aus regionalen Vogelsberger Bio-Spezialitäten. **fuer WEN:** Das Angebot richtet sich an ruhesuchende Paare und gestresste Naturgenießer, die eine nachhaltige Entschleunigung im Grünen suchen. **ERSTE",
+      "ts": "2026-12-08 00:18",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-antrifttal",
+      "via": "gemini",
+      "text": "**WAS** Ein mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen auf Augenhöhe bei alltäglichen Fahrten zum Arzt, zum Einkaufen oder zu sozialen Treffpunkten unterstützt. **WARUM HIER** Da die fünf Ortsteile von Antrifttal sehr weitläufig liegen und kaum noch eigene Nahversorgung bieten, ist verlässliche Mobilität die Grundvoraussetzung für ein wür",
+      "ts": "2026-12-08 00:17",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-grebenau",
+      "via": "gemini",
+      "text": "**WAS:** Die „Gründchen-Vesperkiste“ – ein monatliches Abo-Paket vollgepackt mit regionalen Klassikern wie Vogelsberger Ahler Wurscht, Bauernkäse, frischem Landbrot und Saison-Gemüse direkt von Erzeugern aus Grebenau und den Nachbardörfern. **FÜR WEN:** Für berufstätige Familien, Pendler und heimatverbundene Genießer aus der Region, die ohne Markt-Stress ehr",
+      "ts": "2026-12-08 00:17",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-grebenau",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (z. B. für Badsanierung, Heizungstausch und Notdienste in der Region). **Ansprache-Idee:** „Wenn bei den Leuten im Vogelsberg die Heizung streikt oder das Bad neu gemacht werden soll, suchen sie auf dem Smartphone – sorgen wir dafür, dass sie direkt Ihren Handwerksbetrieb aus Grebenau anrufen und nicht die teure ",
+      "ts": "2026-12-08 00:17",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-antrifttal",
+      "via": "gemini",
+      "text": "**WAS:** Das Paket „Vulkan-Picknick & See-Auszeit“ umfasst zwei Leih-E-Bikes für einen Tag, eine geführte digitale Erlebnisroute rund um den Antriftstausee und einen prall gefüllten Picknickkorb mit regionalen Vogelsberger Spezialitäten. **für WEN:** Dieses Angebot richtet sich an Paare und Naturliebhaber, die eine entspannte Aktiv-Auszeit am Wasser mit regi",
+      "ts": "2026-12-08 00:17",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-antrifttal",
+      "via": "gemini",
+      "text": "**WAS:** Die „Antrifttaler Feierabend-Kiste“: Ein wöchentliches Frische-Abo mit Brot, Eiern, Hausmacher-Wurst und Saison-Gemüse direkt von Höfen aus der Gemeinde, flexibel abholbar an einer gekühlten 24/7-Abholstation in Ruhlkirchen. **fuer WEN:** Für beschäftigte Familien und Pendler im Antrifttal, die ehrliche Lebensmittel aus der Nachbarschaft wollen, es ",
+      "ts": "2026-12-08 00:17",
+      "age_min": 1
     }
   ]
 }
