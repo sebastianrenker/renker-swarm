@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-08T00:18Z",
+  "updated": "2026-12-08T11:09Z",
   "agents_total": 162,
-  "worked": 6,
+  "worked": 5,
   "departments": [
     {
       "id": "Kommando",
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Bei der „Gründchen-Auszeit“ erleben Sie ein dreistündiges, geführtes Waldbaden in den unberührten Wäldern rund um Grebenau mit anschließendem Picknick aus regionalen Vogelsberger Bio-Spezialitäten. **fuer WEN:** Das Angebot richtet sich an ruhesuchende Paare und gestresste Naturgenießer, die eine nachhaltige Entschleunigung im Grünen suchen. **ERSTE",
+        "text": "**WAS:** Eine wöchentliche Abo-Box mit frischem Rhöner Saison-Gemüse, ehrlicher Ahle Wurscht, Hof-Käse und Bauernbrot, die flexibel an gekühlten SB-Stationen (z. B. am Bahnhof Fulda) abgeholt werden kann. **fuer WEN:** Für Pendler und Vielbeschäftigte aus Fulda und Umgebung, die trotz vollem Alltag bodenständig und regional einkaufen wollen. **ERSTER SCHRITT",
         "age_min": 0
       }
     },
@@ -32,8 +32,8 @@
       "count": 32,
       "latest": {
         "via": "gemini",
-        "text": "**WAS** Ein mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen auf Augenhöhe bei alltäglichen Fahrten zum Arzt, zum Einkaufen oder zu sozialen Treffpunkten unterstützt. **WARUM HIER** Da die fünf Ortsteile von Antrifttal sehr weitläufig liegen und kaum noch eigene Nahversorgung bieten, ist verlässliche Mobilität die Grundvoraussetzung für ein wür",
-        "age_min": 0
+        "text": "**WAS:** Ein nachbarschaftlicher Fahr- und Begleitdienst („Gründchen-Mobil“), der ältere Menschen würdevoll und ohne Zeitdruck aus ihren Ortsteilen zu Arztterminen, Einkäufen oder Gemeinschaftstreffen bringt. **WARUM HIER:** In den sieben weit verstreuten Ortsteilen von Grebenau ist das Versorgungsangebot dünn und der ÖPNV spärlich, sodass mobile Begleitung ",
+        "age_min": 3
       }
     },
     {
@@ -858,27 +858,27 @@
       "name": "Direktvermarktung — Antrifttal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Antrifttaler Feierabend-Kiste“: Ein wöchentliches Frische-Abo mit Brot, Eiern, Hausmacher-Wurst und Saison-Gemüse direkt von Höfen aus der Gemeinde, flexibel abholbar an einer gekühlten 24/7-Abholstation in",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-antrifttal",
       "name": "Vulkanregion-Tourismus — Antrifttal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Das Paket „Vulkan-Picknick & See-Auszeit“ umfasst zwei Leih-E-Bikes für einen Tag, eine geführte digitale Erlebnisroute rund um den Antriftstausee und einen prall gefüllten Picknickkorb mit regionalen Vogelsberg",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-antrifttal",
       "name": "Senioren-Alltagsdienste — Antrifttal",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS** Ein mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen auf Augenhöhe bei alltäglichen Fahrten zum Arzt, zum Einkaufen oder zu sozialen Treffpunkten unterstützt. **WARUM HIER** Da die fünf Ortsteile vo",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-grebenau",
@@ -894,36 +894,36 @@
       "name": "Handwerk-Sichtbarkeit — Grebenau",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (z. B. für Badsanierung, Heizungstausch und Notdienste in der Region). **Ansprache-Idee:** „Wenn bei den Leuten im Vogelsberg die Heizung streikt oder das Bad neu gemacht wer",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-grebenau",
       "name": "Direktvermarktung — Grebenau",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Gründchen-Vesperkiste“ – ein monatliches Abo-Paket vollgepackt mit regionalen Klassikern wie Vogelsberger Ahler Wurscht, Bauernkäse, frischem Landbrot und Saison-Gemüse direkt von Erzeugern aus Grebenau und",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-grebenau",
       "name": "Vulkanregion-Tourismus — Grebenau",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Bei der „Gründchen-Auszeit“ erleben Sie ein dreistündiges, geführtes Waldbaden in den unberührten Wäldern rund um Grebenau mit anschließendem Picknick aus regionalen Vogelsberger Bio-Spezialitäten. **fuer WEN:**",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-grebenau",
       "name": "Senioren-Alltagsdienste — Grebenau",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein nachbarschaftlicher Fahr- und Begleitdienst („Gründchen-Mobil“), der ältere Menschen würdevoll und ohne Zeitdruck aus ihren Ortsteilen zu Arztterminen, Einkäufen oder Gemeinschaftstreffen bringt. **WARUM HIE",
+      "via": "gemini",
+      "age_min": 3
     },
     {
       "id": "chancen-lautertal",
@@ -939,27 +939,27 @@
       "name": "Handwerk-Sichtbarkeit — Lautertal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Sanitär- und Heizungsbetrieb **Ansprache-Idee:** „Hallo Herr [Name], wenn Eigenheimbesitzer in Lautertal online nach einer neuen Heizung oder Badsanierung suchen, landen sie aktuell bei Betrieben aus der",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "direkt-lautertal",
       "name": "Direktvermarktung — Lautertal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Lautertaler Feierabend-Kischd“ – eine wöchentliche Abokiste vollgepackt mit frischem Bauernbrot, Odenwälder Käse, Hausmacher Wurst, Apfelwein und Saison-Gemüse direkt von den Höfen aus dem Tal. **fuer WEN:*",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "tourismus-lautertal",
       "name": "Vulkanregion-Tourismus — Lautertal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Das Erlebnispaket „Basalt-Geflüster“ kombiniert eine geführte Dämmerungswanderung zu den geheimnisvollen Lautertaler Vulkanformationen mit einer urigen Vulkan-Vesper am Lagerfeuer. **FÜR WEN:** Perfekt geeignet ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-lautertal",
@@ -984,9 +984,9 @@
       "name": "Direktvermarktung — Fulda",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Eine wöchentliche Abo-Box mit frischem Rhöner Saison-Gemüse, ehrlicher Ahle Wurscht, Hof-Käse und Bauernbrot, die flexibel an gekühlten SB-Stationen (z. B. am Bahnhof Fulda) abgeholt werden kann. **fuer WEN:** F",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-fulda",
@@ -1503,57 +1503,49 @@
     }
   ],
   "budget": {
-    "used": 6,
+    "used": 11,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "tourismus-grebenau",
+      "agent": "direkt-fulda",
       "via": "gemini",
-      "text": "**WAS:** Bei der „Gründchen-Auszeit“ erleben Sie ein dreistündiges, geführtes Waldbaden in den unberührten Wäldern rund um Grebenau mit anschließendem Picknick aus regionalen Vogelsberger Bio-Spezialitäten. **fuer WEN:** Das Angebot richtet sich an ruhesuchende Paare und gestresste Naturgenießer, die eine nachhaltige Entschleunigung im Grünen suchen. **ERSTE",
-      "ts": "2026-12-08 00:18",
+      "text": "**WAS:** Eine wöchentliche Abo-Box mit frischem Rhöner Saison-Gemüse, ehrlicher Ahle Wurscht, Hof-Käse und Bauernbrot, die flexibel an gekühlten SB-Stationen (z. B. am Bahnhof Fulda) abgeholt werden kann. **fuer WEN:** Für Pendler und Vielbeschäftigte aus Fulda und Umgebung, die trotz vollem Alltag bodenständig und regional einkaufen wollen. **ERSTER SCHRITT",
+      "ts": "2026-12-08 11:09",
       "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-lautertal",
+      "via": "gemini",
+      "text": "**WAS:** Das Erlebnispaket „Basalt-Geflüster“ kombiniert eine geführte Dämmerungswanderung zu den geheimnisvollen Lautertaler Vulkanformationen mit einer urigen Vulkan-Vesper am Lagerfeuer. **FÜR WEN:** Perfekt geeignet für Naturbegeisterte, Paare und kleine Gruppen, die Geologie, lokale Sagen und regionale Leckerbissen in stimmungsvoller Atmosphäre erleben ",
+      "ts": "2026-12-08 11:09",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-lautertal",
+      "via": "gemini",
+      "text": "**WAS:** Die „Lautertaler Feierabend-Kischd“ – eine wöchentliche Abokiste vollgepackt mit frischem Bauernbrot, Odenwälder Käse, Hausmacher Wurst, Apfelwein und Saison-Gemüse direkt von den Höfen aus dem Tal. **fuer WEN:** Für Pendler, beschäftigte Familien und Anwohner im Lautertal, die nach der Arbeit ohne Supermarkt-Stress ehrlich und regional vespern woll",
+      "ts": "2026-12-08 11:08",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-lautertal",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb **Ansprache-Idee:** „Hallo Herr [Name], wenn Eigenheimbesitzer in Lautertal online nach einer neuen Heizung oder Badsanierung suchen, landen sie aktuell bei Betrieben aus der Nachbarstadt – wollen wir dafür sorgen, dass diese lukrativen Aufträge direkt bei Ihnen im Ort bleiben?“",
+      "ts": "2026-12-08 11:07",
+      "age_min": 1
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-antrifttal",
+      "agent": "senioren-grebenau",
       "via": "gemini",
-      "text": "**WAS** Ein mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen auf Augenhöhe bei alltäglichen Fahrten zum Arzt, zum Einkaufen oder zu sozialen Treffpunkten unterstützt. **WARUM HIER** Da die fünf Ortsteile von Antrifttal sehr weitläufig liegen und kaum noch eigene Nahversorgung bieten, ist verlässliche Mobilität die Grundvoraussetzung für ein wür",
-      "ts": "2026-12-08 00:17",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-grebenau",
-      "via": "gemini",
-      "text": "**WAS:** Die „Gründchen-Vesperkiste“ – ein monatliches Abo-Paket vollgepackt mit regionalen Klassikern wie Vogelsberger Ahler Wurscht, Bauernkäse, frischem Landbrot und Saison-Gemüse direkt von Erzeugern aus Grebenau und den Nachbardörfern. **FÜR WEN:** Für berufstätige Familien, Pendler und heimatverbundene Genießer aus der Region, die ohne Markt-Stress ehr",
-      "ts": "2026-12-08 00:17",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-grebenau",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (z. B. für Badsanierung, Heizungstausch und Notdienste in der Region). **Ansprache-Idee:** „Wenn bei den Leuten im Vogelsberg die Heizung streikt oder das Bad neu gemacht werden soll, suchen sie auf dem Smartphone – sorgen wir dafür, dass sie direkt Ihren Handwerksbetrieb aus Grebenau anrufen und nicht die teure ",
-      "ts": "2026-12-08 00:17",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-antrifttal",
-      "via": "gemini",
-      "text": "**WAS:** Das Paket „Vulkan-Picknick & See-Auszeit“ umfasst zwei Leih-E-Bikes für einen Tag, eine geführte digitale Erlebnisroute rund um den Antriftstausee und einen prall gefüllten Picknickkorb mit regionalen Vogelsberger Spezialitäten. **für WEN:** Dieses Angebot richtet sich an Paare und Naturliebhaber, die eine entspannte Aktiv-Auszeit am Wasser mit regi",
-      "ts": "2026-12-08 00:17",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-antrifttal",
-      "via": "gemini",
-      "text": "**WAS:** Die „Antrifttaler Feierabend-Kiste“: Ein wöchentliches Frische-Abo mit Brot, Eiern, Hausmacher-Wurst und Saison-Gemüse direkt von Höfen aus der Gemeinde, flexibel abholbar an einer gekühlten 24/7-Abholstation in Ruhlkirchen. **fuer WEN:** Für beschäftigte Familien und Pendler im Antrifttal, die ehrliche Lebensmittel aus der Nachbarschaft wollen, es ",
-      "ts": "2026-12-08 00:17",
-      "age_min": 1
+      "text": "**WAS:** Ein nachbarschaftlicher Fahr- und Begleitdienst („Gründchen-Mobil“), der ältere Menschen würdevoll und ohne Zeitdruck aus ihren Ortsteilen zu Arztterminen, Einkäufen oder Gemeinschaftstreffen bringt. **WARUM HIER:** In den sieben weit verstreuten Ortsteilen von Grebenau ist das Versorgungsangebot dünn und der ÖPNV spärlich, sodass mobile Begleitung ",
+      "ts": "2026-12-08 11:06",
+      "age_min": 3
     }
   ]
 }
