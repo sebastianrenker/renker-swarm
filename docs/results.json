@@ -1,52 +1,61 @@
 {
-  "updated": "2026-12-08 11:09 UTC",
-  "total_results": 5,
+  "updated": "2026-12-08 22:22 UTC",
+  "total_results": 6,
   "total_depts": 2,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "direkt-fulda",
-      "title": "Direktvermarktung — Fulda  ·  Chancen",
+      "agent": "chancen-petersberg",
+      "title": "Chancen-Scout — Petersberg  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nEine wöchentliche Abo-Box mit frischem Rhöner Saison-Gemüse, ehrlicher Ahle Wurscht, Hof-Käse und Bauernbrot, die flexibel an gekühlten SB-Stationen (z. B. am Bahnhof Fulda) abgeholt werden kann.\n\n**fuer WEN:** \nFür Pendler und Vielbeschäftigte aus Fulda und Umgebung, die trotz vollem Alltag bodenständig und regional einkaufen wollen.\n\n**ERSTER SCHRITT:** \nZwei bis drei Erzeugerhöfe aus der Rhön für eine feste Liefergemeinschaft gewinnen und die Nachfrage über eine einfache Online-Umfrage in der Region testen.",
-      "ts": "2026-12-08 11:09",
+      "text": "**WAS:** Mobiler Reinigungs- und Pflegeservice speziell für Photovoltaik-Anlagen auf privaten Einfamilienhäusern und kleineren Gewerbedächern.\n\n**WARUM HIER:** Petersberg besitzt eine extrem hohe Dichte an Eigenheimen mit ertragreichen Südhang-Lagen (z. B. am Rauschenberg), deren Bestands-Solaranlagen nach den letzten Jahren oft verschmutzt sind, während lokale Elektrobetriebe keine Kapazitäten für reine Wartungsarbeiten haben.\n\n**ERSTER SCHRITT:** Ein professionelles Reinstwasser-Teleskopstangen-Set anschaffen und über gezielte Nachbarschafts-Flyer in den Petersberger Wohngebieten die ersten drei Referenzkunden zum Festpreis akquirieren.",
+      "ts": "2026-12-08 22:22",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-lautertal",
-      "title": "Vulkanregion-Tourismus — Lautertal  ·  Chancen",
+      "agent": "handwerk-fulda",
+      "title": "Handwerk-Sichtbarkeit — Fulda  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** Das Erlebnispaket „Basalt-Geflüster“ kombiniert eine geführte Dämmerungswanderung zu den geheimnisvollen Lautertaler Vulkanformationen mit einer urigen Vulkan-Vesper am Lagerfeuer.\n\n**FÜR WEN:** Perfekt geeignet für Naturbegeisterte, Paare und kleine Gruppen, die Geologie, lokale Sagen und regionale Leckerbissen in stimmungsvoller Atmosphäre erleben möchten.\n\n**ERSTER SCHRITT:** Besuche unsere Buchungsseite, wähle deinen Wunschtermin im Online-Kalender aus und sichere dir dein Ticket inklusive Picknickkorb mit wenigen Klicks.",
-      "ts": "2026-12-08 11:09",
+      "text": "**Betriebstyp:** \nEin **Badsanierungs- und Fliesenlegerbetrieb in Fulda** (3–10 Mitarbeiter), der Komplettbäder aus einer Hand anbietet – ein margenstarkes Geschäft, bei dem Kundschaft vor der Kontaktaufnahme extrem stark auf Google-Bewertungen und Vorher-Nachher-Fotos achtet.\n\n**Ansprache-Idee (1 Satz):**\n*„Hallo Herr [Name], wenn Hausbesitzer in Fulda nach einer Badsanierung googeln, landen sie aktuell bei Ihren Mitbewerbern – wollen wir dafür sorgen, dass die Anfragen für die wirklich lukrativen Projekte ab nächstem Monat direkt auf Ihrem Tisch landen?“*",
+      "ts": "2026-12-08 22:22",
       "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-lautertal",
-      "title": "Direktvermarktung — Lautertal  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Die „Lautertaler Feierabend-Kischd“ – eine wöchentliche Abokiste vollgepackt mit frischem Bauernbrot, Odenwälder Käse, Hausmacher Wurst, Apfelwein und Saison-Gemüse direkt von den Höfen aus dem Tal.\n\n**fuer WEN:** Für Pendler, beschäftigte Familien und Anwohner im Lautertal, die nach der Arbeit ohne Supermarkt-Stress ehrlich und regional vespern wollen.\n\n**ERSTER SCHRITT:** Drei lokale Erzeuger und den Dorf-Bäcker an einen Tisch holen, um den Inhalt und eine zentrale Abholstation für einen vierwöchigen Testlauf mit 20 Kunden festzuzurren.",
-      "ts": "2026-12-08 11:08",
-      "age_min": 1
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-lautertal",
-      "title": "Handwerk-Sichtbarkeit — Lautertal  ·  Chancen",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb\n\n**Ansprache-Idee:** \n„Hallo Herr [Name], wenn Eigenheimbesitzer in Lautertal online nach einer neuen Heizung oder Badsanierung suchen, landen sie aktuell bei Betrieben aus der Nachbarstadt – wollen wir dafür sorgen, dass diese lukrativen Aufträge direkt bei Ihnen im Ort bleiben?“",
-      "ts": "2026-12-08 11:07",
-      "age_min": 1
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-grebenau",
-      "title": "Senioren-Alltagsdienste — Grebenau  ·  Kunden",
+      "agent": "senioren-lautertal",
+      "title": "Senioren-Alltagsdienste — Lautertal  ·  Kunden",
       "via": "gemini",
-      "text": "**WAS:** Ein nachbarschaftlicher Fahr- und Begleitdienst („Gründchen-Mobil“), der ältere Menschen würdevoll und ohne Zeitdruck aus ihren Ortsteilen zu Arztterminen, Einkäufen oder Gemeinschaftstreffen bringt.\n\n**WARUM HIER:** In den sieben weit verstreuten Ortsteilen von Grebenau ist das Versorgungsangebot dünn und der ÖPNV spärlich, sodass mobile Begleitung der Schlüssel für ein selbstbestimmtes Leben im eigenen Zuhause ist.\n\n**ERSTER SCHRITT:** Gemeinsam mit der Stadtverwaltung und den Ortsbeiräten starten wir eine Bedarfsabfrage in allen Ortsteilen und laden zu einem Informationsabend ein, um ehrenamtliche Fahrerinnen und Fahrer aus der Region zu gewinnen.",
-      "ts": "2026-12-08 11:06",
-      "age_min": 3
+      "text": "**WAS:**  \nEin mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen direkt an der Haustür abholt, sie würdevoll bei Einkäufen sowie Arztbesuchen unterstützt und wieder sicher nach Hause bringt.\n\n**WARUM HIER:**  \nIn den topografisch steilen und weit verstreuten Ortsteilen des Lautertals ist die Nahversorgung oft eingeschränkt, was selbstständige Besorgungen ohne eigenes Auto für Seniorinnen und Senioren zu einer großen Hürde macht.\n\n**ERSTER SCHRITT:**  \nGemeinsam mit der Gemeinde Lautertal und örtlichen Vereinen wird ein Runder Tisch gestartet, um den konkreten Bedarf in den einzelnen Dörfern zu ermitteln und ehrenamtliche Fahrerinnen sowie Fahrer zu gewinnen.",
+      "ts": "2026-12-08 22:22",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-fulda",
+      "title": "Senioren-Alltagsdienste — Fulda  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS:** \nDer „Rhön-Dorf-Begleiter“ ist ein verlässlicher, mobiler Fahrdienst, der ältere Menschen aus den umliegenden Ortschaften nicht nur zum Wochenmarkt oder Arzt nach Fulda bringt, sondern sie vor Ort geduldig und auf Augenhöhe begleitet.\n\n**WARUM HIER:** \nRund um Fulda leben viele Senioren in stark verstreuten Dörfern ohne eigene Nahversorgung, für die die regelmäßige und würdevolle Anbindung an das Oberzentrum der Schlüssel für ein selbstbestimmtes Leben im eigenen Zuhause ist.\n\n**ERSTER SCHRITT:** \nIn Zusammenarbeit mit zwei ausgewählten Ortsbeiräten wird eine einfache Bedarfsabfrage durchgeführt, um die ersten festen Wochentags-Routen gemeinsam mit den älteren Mitbürgern zu planen.",
+      "ts": "2026-12-08 22:22",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-fulda",
+      "title": "Vulkanregion-Tourismus — Fulda  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** „Barock & Bio-Genuss“: Eine geführte E-Bike-Tour vom Fuldaer Barockviertel in die Ausläufer der Rhön mit einem exklusiven Picknick voll regionaler Biosphären-Schmankerl.\n\n**fuer WEN:** Das Erlebnis ist perfekt für aktive Genussmenschen, Paare und kleine Gruppen, die Kultur und Natur entspannt miteinander verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle auf unserer Buchungsseite deinen Wunschtermin aus und reserviere das Paket inklusive E-Bike-Verleih direkt online.",
+      "ts": "2026-12-08 22:22",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-lautertal",
+      "title": "Chancen-Scout — Lautertal  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler E-Bike-Service, der Wartung, kleine Reparaturen und Akku-Notladungen direkt vor Ort bei Anwohnern und Ausflüglern durchführt.\n\n**WARUM HIER:** Lautertal liegt ideal an stark frequentierten Vogelsberg-Radrouten mit hoher E-Bike-Dichte, verfügt aber über keine eigene Fahrradwerkstatt im Gemeindegebiet.\n\n**ERSTER SCHRITT:** Grundwerkzeug und gängige Ersatzteile in ein Bestandsfahrzeug packen und Kooperationsflyer bei den örtlichen Ferienhausvermietern und Gastronomen auslegen.",
+      "ts": "2026-12-08 22:22",
+      "age_min": 0
     }
   ],
   "departments": [
@@ -56,54 +65,63 @@
       "items": [
         {
           "dept": "Chancen",
-          "agent": "direkt-fulda",
-          "title": "Direktvermarktung — Fulda  ·  Chancen",
+          "agent": "chancen-petersberg",
+          "title": "Chancen-Scout — Petersberg  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nEine wöchentliche Abo-Box mit frischem Rhöner Saison-Gemüse, ehrlicher Ahle Wurscht, Hof-Käse und Bauernbrot, die flexibel an gekühlten SB-Stationen (z. B. am Bahnhof Fulda) abgeholt werden kann.\n\n**fuer WEN:** \nFür Pendler und Vielbeschäftigte aus Fulda und Umgebung, die trotz vollem Alltag bodenständig und regional einkaufen wollen.\n\n**ERSTER SCHRITT:** \nZwei bis drei Erzeugerhöfe aus der Rhön für eine feste Liefergemeinschaft gewinnen und die Nachfrage über eine einfache Online-Umfrage in der Region testen.",
-          "ts": "2026-12-08 11:09",
+          "text": "**WAS:** Mobiler Reinigungs- und Pflegeservice speziell für Photovoltaik-Anlagen auf privaten Einfamilienhäusern und kleineren Gewerbedächern.\n\n**WARUM HIER:** Petersberg besitzt eine extrem hohe Dichte an Eigenheimen mit ertragreichen Südhang-Lagen (z. B. am Rauschenberg), deren Bestands-Solaranlagen nach den letzten Jahren oft verschmutzt sind, während lokale Elektrobetriebe keine Kapazitäten für reine Wartungsarbeiten haben.\n\n**ERSTER SCHRITT:** Ein professionelles Reinstwasser-Teleskopstangen-Set anschaffen und über gezielte Nachbarschafts-Flyer in den Petersberger Wohngebieten die ersten drei Referenzkunden zum Festpreis akquirieren.",
+          "ts": "2026-12-08 22:22",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "tourismus-lautertal",
-          "title": "Vulkanregion-Tourismus — Lautertal  ·  Chancen",
+          "agent": "handwerk-fulda",
+          "title": "Handwerk-Sichtbarkeit — Fulda  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Das Erlebnispaket „Basalt-Geflüster“ kombiniert eine geführte Dämmerungswanderung zu den geheimnisvollen Lautertaler Vulkanformationen mit einer urigen Vulkan-Vesper am Lagerfeuer.\n\n**FÜR WEN:** Perfekt geeignet für Naturbegeisterte, Paare und kleine Gruppen, die Geologie, lokale Sagen und regionale Leckerbissen in stimmungsvoller Atmosphäre erleben möchten.\n\n**ERSTER SCHRITT:** Besuche unsere Buchungsseite, wähle deinen Wunschtermin im Online-Kalender aus und sichere dir dein Ticket inklusive Picknickkorb mit wenigen Klicks.",
-          "ts": "2026-12-08 11:09",
+          "text": "**Betriebstyp:** \nEin **Badsanierungs- und Fliesenlegerbetrieb in Fulda** (3–10 Mitarbeiter), der Komplettbäder aus einer Hand anbietet – ein margenstarkes Geschäft, bei dem Kundschaft vor der Kontaktaufnahme extrem stark auf Google-Bewertungen und Vorher-Nachher-Fotos achtet.\n\n**Ansprache-Idee (1 Satz):**\n*„Hallo Herr [Name], wenn Hausbesitzer in Fulda nach einer Badsanierung googeln, landen sie aktuell bei Ihren Mitbewerbern – wollen wir dafür sorgen, dass die Anfragen für die wirklich lukrativen Projekte ab nächstem Monat direkt auf Ihrem Tisch landen?“*",
+          "ts": "2026-12-08 22:22",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "direkt-lautertal",
-          "title": "Direktvermarktung — Lautertal  ·  Chancen",
+          "agent": "tourismus-fulda",
+          "title": "Vulkanregion-Tourismus — Fulda  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Die „Lautertaler Feierabend-Kischd“ – eine wöchentliche Abokiste vollgepackt mit frischem Bauernbrot, Odenwälder Käse, Hausmacher Wurst, Apfelwein und Saison-Gemüse direkt von den Höfen aus dem Tal.\n\n**fuer WEN:** Für Pendler, beschäftigte Familien und Anwohner im Lautertal, die nach der Arbeit ohne Supermarkt-Stress ehrlich und regional vespern wollen.\n\n**ERSTER SCHRITT:** Drei lokale Erzeuger und den Dorf-Bäcker an einen Tisch holen, um den Inhalt und eine zentrale Abholstation für einen vierwöchigen Testlauf mit 20 Kunden festzuzurren.",
-          "ts": "2026-12-08 11:08",
-          "age_min": 1
+          "text": "**WAS:** „Barock & Bio-Genuss“: Eine geführte E-Bike-Tour vom Fuldaer Barockviertel in die Ausläufer der Rhön mit einem exklusiven Picknick voll regionaler Biosphären-Schmankerl.\n\n**fuer WEN:** Das Erlebnis ist perfekt für aktive Genussmenschen, Paare und kleine Gruppen, die Kultur und Natur entspannt miteinander verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle auf unserer Buchungsseite deinen Wunschtermin aus und reserviere das Paket inklusive E-Bike-Verleih direkt online.",
+          "ts": "2026-12-08 22:22",
+          "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "handwerk-lautertal",
-          "title": "Handwerk-Sichtbarkeit — Lautertal  ·  Chancen",
+          "agent": "chancen-lautertal",
+          "title": "Chancen-Scout — Lautertal  ·  Chancen",
           "via": "gemini",
-          "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb\n\n**Ansprache-Idee:** \n„Hallo Herr [Name], wenn Eigenheimbesitzer in Lautertal online nach einer neuen Heizung oder Badsanierung suchen, landen sie aktuell bei Betrieben aus der Nachbarstadt – wollen wir dafür sorgen, dass diese lukrativen Aufträge direkt bei Ihnen im Ort bleiben?“",
-          "ts": "2026-12-08 11:07",
-          "age_min": 1
+          "text": "**WAS:** Ein mobiler E-Bike-Service, der Wartung, kleine Reparaturen und Akku-Notladungen direkt vor Ort bei Anwohnern und Ausflüglern durchführt.\n\n**WARUM HIER:** Lautertal liegt ideal an stark frequentierten Vogelsberg-Radrouten mit hoher E-Bike-Dichte, verfügt aber über keine eigene Fahrradwerkstatt im Gemeindegebiet.\n\n**ERSTER SCHRITT:** Grundwerkzeug und gängige Ersatzteile in ein Bestandsfahrzeug packen und Kooperationsflyer bei den örtlichen Ferienhausvermietern und Gastronomen auslegen.",
+          "ts": "2026-12-08 22:22",
+          "age_min": 0
         }
       ]
     },
     {
       "id": "Kunden",
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "dept": "Kunden",
-          "agent": "senioren-grebenau",
-          "title": "Senioren-Alltagsdienste — Grebenau  ·  Kunden",
+          "agent": "senioren-lautertal",
+          "title": "Senioren-Alltagsdienste — Lautertal  ·  Kunden",
           "via": "gemini",
-          "text": "**WAS:** Ein nachbarschaftlicher Fahr- und Begleitdienst („Gründchen-Mobil“), der ältere Menschen würdevoll und ohne Zeitdruck aus ihren Ortsteilen zu Arztterminen, Einkäufen oder Gemeinschaftstreffen bringt.\n\n**WARUM HIER:** In den sieben weit verstreuten Ortsteilen von Grebenau ist das Versorgungsangebot dünn und der ÖPNV spärlich, sodass mobile Begleitung der Schlüssel für ein selbstbestimmtes Leben im eigenen Zuhause ist.\n\n**ERSTER SCHRITT:** Gemeinsam mit der Stadtverwaltung und den Ortsbeiräten starten wir eine Bedarfsabfrage in allen Ortsteilen und laden zu einem Informationsabend ein, um ehrenamtliche Fahrerinnen und Fahrer aus der Region zu gewinnen.",
-          "ts": "2026-12-08 11:06",
-          "age_min": 3
+          "text": "**WAS:**  \nEin mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen direkt an der Haustür abholt, sie würdevoll bei Einkäufen sowie Arztbesuchen unterstützt und wieder sicher nach Hause bringt.\n\n**WARUM HIER:**  \nIn den topografisch steilen und weit verstreuten Ortsteilen des Lautertals ist die Nahversorgung oft eingeschränkt, was selbstständige Besorgungen ohne eigenes Auto für Seniorinnen und Senioren zu einer großen Hürde macht.\n\n**ERSTER SCHRITT:**  \nGemeinsam mit der Gemeinde Lautertal und örtlichen Vereinen wird ein Runder Tisch gestartet, um den konkreten Bedarf in den einzelnen Dörfern zu ermitteln und ehrenamtliche Fahrerinnen sowie Fahrer zu gewinnen.",
+          "ts": "2026-12-08 22:22",
+          "age_min": 0
+        },
+        {
+          "dept": "Kunden",
+          "agent": "senioren-fulda",
+          "title": "Senioren-Alltagsdienste — Fulda  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:** \nDer „Rhön-Dorf-Begleiter“ ist ein verlässlicher, mobiler Fahrdienst, der ältere Menschen aus den umliegenden Ortschaften nicht nur zum Wochenmarkt oder Arzt nach Fulda bringt, sondern sie vor Ort geduldig und auf Augenhöhe begleitet.\n\n**WARUM HIER:** \nRund um Fulda leben viele Senioren in stark verstreuten Dörfern ohne eigene Nahversorgung, für die die regelmäßige und würdevolle Anbindung an das Oberzentrum der Schlüssel für ein selbstbestimmtes Leben im eigenen Zuhause ist.\n\n**ERSTER SCHRITT:** \nIn Zusammenarbeit mit zwei ausgewählten Ortsbeiräten wird eine einfache Bedarfsabfrage durchgeführt, um die ersten festen Wochentags-Routen gemeinsam mit den älteren Mitbürgern zu planen.",
+          "ts": "2026-12-08 22:22",
+          "age_min": 0
         }
       ]
     }
