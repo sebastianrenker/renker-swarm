@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T22:22Z",
+  "updated": "2026-12-09T06:56Z",
   "agents_total": 162,
   "worked": 6,
   "departments": [
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Mobiler Reinigungs- und Pflegeservice speziell für Photovoltaik-Anlagen auf privaten Einfamilienhäusern und kleineren Gewerbedächern. **WARUM HIER:** Petersberg besitzt eine extrem hohe Dichte an Eigenheimen mit ertragreichen Südhang-Lagen (z. B. am Rauschenberg), deren Bestands-Solaranlagen nach den letzten Jahren oft verschmutzt sind, während loka",
+        "text": "**Betriebstyp:** Ein lokal ansässiger **Sanitär- und Heizungsinstallateur** in Künzell (mit Fokus auf Wärmepumpen-Umstellung und Badrenovierungen). **Ansprache-Idee (1 Satz):** *„Hallo [Name], wenn Hausbesitzer in Künzell aktuell nach einer neuen Wärmepumpe googeln, landen sie meist bei den großen Betrieben aus Fulda – lassen Sie uns dafür sorgen, dass die l",
         "age_min": 0
       }
     },
@@ -32,7 +32,7 @@
       "count": 32,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Ein mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen direkt an der Haustür abholt, sie würdevoll bei Einkäufen sowie Arztbesuchen unterstützt und wieder sicher nach Hause bringt. **WARUM HIER:** In den topografisch steilen und weit verstreuten Ortsteilen des Lautertals ist die Nahversorgung oft eingeschränkt, was selbstständige Besorgu",
+        "text": "**WAS:** Ein mobiler Nachbarschafts- und Begleitservice, der ältere Menschen direkt an der Haustür abholt, sicher zu Besorgungen oder Ärztinnen und Ärzten begleitet und Zeit für persönliche Gespräche bietet. **WARUM HIER:** Da die einzelnen Ortsteile von Petersberg verstreut liegen und der öffentliche Nahverkehr für gehbeeinträchtigte Menschen oft beschwerli",
         "age_min": 0
       }
     },
@@ -930,9 +930,9 @@
       "name": "Chancen-Scout — Lautertal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler E-Bike-Service, der Wartung, kleine Reparaturen und Akku-Notladungen direkt vor Ort bei Anwohnern und Ausflüglern durchführt. **WARUM HIER:** Lautertal liegt ideal an stark frequentierten Vogelsberg-",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-lautertal",
@@ -966,18 +966,18 @@
       "name": "Senioren-Alltagsdienste — Lautertal",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen direkt an der Haustür abholt, sie würdevoll bei Einkäufen sowie Arztbesuchen unterstützt und wieder sicher nach Hause bringt. **WARUM HIER:** In",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-fulda",
       "name": "Handwerk-Sichtbarkeit — Fulda",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Ein **Badsanierungs- und Fliesenlegerbetrieb in Fulda** (3–10 Mitarbeiter), der Komplettbäder aus einer Hand anbietet – ein margenstarkes Geschäft, bei dem Kundschaft vor der Kontaktaufnahme extrem stark",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-fulda",
@@ -993,63 +993,63 @@
       "name": "Vulkanregion-Tourismus — Fulda",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** „Barock & Bio-Genuss“: Eine geführte E-Bike-Tour vom Fuldaer Barockviertel in die Ausläufer der Rhön mit einem exklusiven Picknick voll regionaler Biosphären-Schmankerl. **fuer WEN:** Das Erlebnis ist perfekt fü",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-fulda",
       "name": "Senioren-Alltagsdienste — Fulda",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Der „Rhön-Dorf-Begleiter“ ist ein verlässlicher, mobiler Fahrdienst, der ältere Menschen aus den umliegenden Ortschaften nicht nur zum Wochenmarkt oder Arzt nach Fulda bringt, sondern sie vor Ort geduldig und au",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-petersberg",
       "name": "Chancen-Scout — Petersberg",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Mobiler Reinigungs- und Pflegeservice speziell für Photovoltaik-Anlagen auf privaten Einfamilienhäusern und kleineren Gewerbedächern. **WARUM HIER:** Petersberg besitzt eine extrem hohe Dichte an Eigenheimen mit",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-petersberg",
       "name": "Handwerk-Sichtbarkeit — Petersberg",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Dachdeckerbetrieb **Ansprache-Idee:** „Wenn Hausbesitzer in Petersberg nach einer Dachsanierung oder einer schnellen Sturmschaden-Reparatur googeln, landen sie aktuell noch bei Ihrer Konkurrenz – wollen ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-petersberg",
       "name": "Direktvermarktung — Petersberg",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Petersberger Feierabend-Kiste“ als wöchentliches Abo mit frischem Saison-Gemüse, Rhöner Käse, Hausmacher Wurst und Landbrot von Höfen aus der direkten Umgebung, flexibel abholbar an einer gekühlten 24/7-Sta",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-petersberg",
       "name": "Vulkanregion-Tourismus — Petersberg",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein exklusives Abend-Paket aus einer geführten Dämmerungswanderung auf den Rauschenberg bei Petersberg, einem gefüllten Rhöner Picknickkorb und anschließender Sternenbeobachtung im UNESCO-Biosphärenreservat. **f",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-petersberg",
       "name": "Senioren-Alltagsdienste — Petersberg",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Nachbarschafts- und Begleitservice, der ältere Menschen direkt an der Haustür abholt, sicher zu Besorgungen oder Ärztinnen und Ärzten begleitet und Zeit für persönliche Gespräche bietet. **WARUM HIER",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-kuenzell",
@@ -1065,9 +1065,9 @@
       "name": "Handwerk-Sichtbarkeit — Kuenzell",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein lokal ansässiger **Sanitär- und Heizungsinstallateur** in Künzell (mit Fokus auf Wärmepumpen-Umstellung und Badrenovierungen). **Ansprache-Idee (1 Satz):** *„Hallo [Name], wenn Hausbesitzer in Künzel",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-kuenzell",
@@ -1092,9 +1092,9 @@
       "name": "Senioren-Alltagsdienste — Kuenzell",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein nachbarschaftlicher Begleit- und Fahrdienst, der Seniorinnen und Senioren direkt an ihrer Haustür abholt, bei Besorgungen oder Arztbesuchen auf Augenhöhe unterstützt und wieder sicher nach Hause bringt. **WA",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-neuhof",
@@ -1503,56 +1503,56 @@
     }
   ],
   "budget": {
-    "used": 17,
+    "used": 6,
     "cap": 600
   },
   "recent": [
     {
-      "dept": "Chancen",
-      "agent": "chancen-petersberg",
+      "dept": "Kunden",
+      "agent": "senioren-petersberg",
       "via": "gemini",
-      "text": "**WAS:** Mobiler Reinigungs- und Pflegeservice speziell für Photovoltaik-Anlagen auf privaten Einfamilienhäusern und kleineren Gewerbedächern. **WARUM HIER:** Petersberg besitzt eine extrem hohe Dichte an Eigenheimen mit ertragreichen Südhang-Lagen (z. B. am Rauschenberg), deren Bestands-Solaranlagen nach den letzten Jahren oft verschmutzt sind, während loka",
-      "ts": "2026-12-08 22:22",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-fulda",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Ein **Badsanierungs- und Fliesenlegerbetrieb in Fulda** (3–10 Mitarbeiter), der Komplettbäder aus einer Hand anbietet – ein margenstarkes Geschäft, bei dem Kundschaft vor der Kontaktaufnahme extrem stark auf Google-Bewertungen und Vorher-Nachher-Fotos achtet. **Ansprache-Idee (1 Satz):** *„Hallo Herr [Name], wenn Hausbesitzer in Fulda nach e",
-      "ts": "2026-12-08 22:22",
+      "text": "**WAS:** Ein mobiler Nachbarschafts- und Begleitservice, der ältere Menschen direkt an der Haustür abholt, sicher zu Besorgungen oder Ärztinnen und Ärzten begleitet und Zeit für persönliche Gespräche bietet. **WARUM HIER:** Da die einzelnen Ortsteile von Petersberg verstreut liegen und der öffentliche Nahverkehr für gehbeeinträchtigte Menschen oft beschwerli",
+      "ts": "2026-12-09 06:56",
       "age_min": 0
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-lautertal",
+      "agent": "senioren-kuenzell",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler Nachbarschafts- und Begleitdienst, der ältere Menschen direkt an der Haustür abholt, sie würdevoll bei Einkäufen sowie Arztbesuchen unterstützt und wieder sicher nach Hause bringt. **WARUM HIER:** In den topografisch steilen und weit verstreuten Ortsteilen des Lautertals ist die Nahversorgung oft eingeschränkt, was selbstständige Besorgu",
-      "ts": "2026-12-08 22:22",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-fulda",
-      "via": "gemini",
-      "text": "**WAS:** Der „Rhön-Dorf-Begleiter“ ist ein verlässlicher, mobiler Fahrdienst, der ältere Menschen aus den umliegenden Ortschaften nicht nur zum Wochenmarkt oder Arzt nach Fulda bringt, sondern sie vor Ort geduldig und auf Augenhöhe begleitet. **WARUM HIER:** Rund um Fulda leben viele Senioren in stark verstreuten Dörfern ohne eigene Nahversorgung, für die di",
-      "ts": "2026-12-08 22:22",
+      "text": "**WAS:** Ein nachbarschaftlicher Begleit- und Fahrdienst, der Seniorinnen und Senioren direkt an ihrer Haustür abholt, bei Besorgungen oder Arztbesuchen auf Augenhöhe unterstützt und wieder sicher nach Hause bringt. **WARUM HIER:** Da Künzell aus mehreren weit verteilten Ortsteilen besteht und die Wege zu Lebensmittelmärkten oder Praxen ohne eigenes Auto oft",
+      "ts": "2026-12-09 06:55",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-fulda",
+      "agent": "handwerk-kuenzell",
       "via": "gemini",
-      "text": "**WAS:** „Barock & Bio-Genuss“: Eine geführte E-Bike-Tour vom Fuldaer Barockviertel in die Ausläufer der Rhön mit einem exklusiven Picknick voll regionaler Biosphären-Schmankerl. **fuer WEN:** Das Erlebnis ist perfekt für aktive Genussmenschen, Paare und kleine Gruppen, die Kultur und Natur entspannt miteinander verbinden möchten. **ERSTER SCHRITT:** Wähle a",
-      "ts": "2026-12-08 22:22",
+      "text": "**Betriebstyp:** Ein lokal ansässiger **Sanitär- und Heizungsinstallateur** in Künzell (mit Fokus auf Wärmepumpen-Umstellung und Badrenovierungen). **Ansprache-Idee (1 Satz):** *„Hallo [Name], wenn Hausbesitzer in Künzell aktuell nach einer neuen Wärmepumpe googeln, landen sie meist bei den großen Betrieben aus Fulda – lassen Sie uns dafür sorgen, dass die l",
+      "ts": "2026-12-09 06:55",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-lautertal",
+      "agent": "tourismus-petersberg",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike-Service, der Wartung, kleine Reparaturen und Akku-Notladungen direkt vor Ort bei Anwohnern und Ausflüglern durchführt. **WARUM HIER:** Lautertal liegt ideal an stark frequentierten Vogelsberg-Radrouten mit hoher E-Bike-Dichte, verfügt aber über keine eigene Fahrradwerkstatt im Gemeindegebiet. **ERSTER SCHRITT:** Grundwerkzeug und ",
-      "ts": "2026-12-08 22:22",
+      "text": "**WAS:** Ein exklusives Abend-Paket aus einer geführten Dämmerungswanderung auf den Rauschenberg bei Petersberg, einem gefüllten Rhöner Picknickkorb und anschließender Sternenbeobachtung im UNESCO-Biosphärenreservat. **für WEN:** Das Angebot richtet sich an Paare und Genießer, die eine romantische Auszeit mit beeindruckendem Panoramablick über das Fuldaer La",
+      "ts": "2026-12-09 06:55",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-petersberg",
+      "via": "gemini",
+      "text": "**WAS:** Die „Petersberger Feierabend-Kiste“ als wöchentliches Abo mit frischem Saison-Gemüse, Rhöner Käse, Hausmacher Wurst und Landbrot von Höfen aus der direkten Umgebung, flexibel abholbar an einer gekühlten 24/7-Station im Ort. **für WEN:** Für berufstätige Pendler und Familien aus Petersberg und Fulda, die Wert auf ehrliche, regionale Lebensmittel lege",
+      "ts": "2026-12-09 06:55",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-petersberg",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Dachdeckerbetrieb **Ansprache-Idee:** „Wenn Hausbesitzer in Petersberg nach einer Dachsanierung oder einer schnellen Sturmschaden-Reparatur googeln, landen sie aktuell noch bei Ihrer Konkurrenz – wollen wir dafür sorgen, dass bei den lukrativen Aufträgen aus der Region in Zukunft Ihr Telefon zuerst klingelt?“",
+      "ts": "2026-12-09 06:55",
       "age_min": 0
     }
   ]
