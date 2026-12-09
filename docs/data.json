@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-09T06:56Z",
+  "updated": "2026-12-09T21:58Z",
   "agents_total": 162,
-  "worked": 6,
+  "worked": 0,
   "departments": [
     {
       "id": "Kommando",
@@ -11,11 +11,7 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": {
-        "via": "gemini",
-        "text": "**Betriebstyp:** Ein lokal ansässiger **Sanitär- und Heizungsinstallateur** in Künzell (mit Fokus auf Wärmepumpen-Umstellung und Badrenovierungen). **Ansprache-Idee (1 Satz):** *„Hallo [Name], wenn Hausbesitzer in Künzell aktuell nach einer neuen Wärmepumpe googeln, landen sie meist bei den großen Betrieben aus Fulda – lassen Sie uns dafür sorgen, dass die l",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Recherche",
@@ -30,11 +26,7 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS:** Ein mobiler Nachbarschafts- und Begleitservice, der ältere Menschen direkt an der Haustür abholt, sicher zu Besorgungen oder Ärztinnen und Ärzten begleitet und Zeit für persönliche Gespräche bietet. **WARUM HIER:** Da die einzelnen Ortsteile von Petersberg verstreut liegen und der öffentliche Nahverkehr für gehbeeinträchtigte Menschen oft beschwerli",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Finanzen",
@@ -1020,36 +1012,36 @@
       "name": "Handwerk-Sichtbarkeit — Petersberg",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Dachdeckerbetrieb **Ansprache-Idee:** „Wenn Hausbesitzer in Petersberg nach einer Dachsanierung oder einer schnellen Sturmschaden-Reparatur googeln, landen sie aktuell noch bei Ihrer Konkurrenz – wollen ",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-petersberg",
       "name": "Direktvermarktung — Petersberg",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Petersberger Feierabend-Kiste“ als wöchentliches Abo mit frischem Saison-Gemüse, Rhöner Käse, Hausmacher Wurst und Landbrot von Höfen aus der direkten Umgebung, flexibel abholbar an einer gekühlten 24/7-Sta",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-petersberg",
       "name": "Vulkanregion-Tourismus — Petersberg",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Ein exklusives Abend-Paket aus einer geführten Dämmerungswanderung auf den Rauschenberg bei Petersberg, einem gefüllten Rhöner Picknickkorb und anschließender Sternenbeobachtung im UNESCO-Biosphärenreservat. **f",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-petersberg",
       "name": "Senioren-Alltagsdienste — Petersberg",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein mobiler Nachbarschafts- und Begleitservice, der ältere Menschen direkt an der Haustür abholt, sicher zu Besorgungen oder Ärztinnen und Ärzten begleitet und Zeit für persönliche Gespräche bietet. **WARUM HIER",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-kuenzell",
@@ -1065,9 +1057,9 @@
       "name": "Handwerk-Sichtbarkeit — Kuenzell",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Ein lokal ansässiger **Sanitär- und Heizungsinstallateur** in Künzell (mit Fokus auf Wärmepumpen-Umstellung und Badrenovierungen). **Ansprache-Idee (1 Satz):** *„Hallo [Name], wenn Hausbesitzer in Künzel",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-kuenzell",
@@ -1092,9 +1084,9 @@
       "name": "Senioren-Alltagsdienste — Kuenzell",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein nachbarschaftlicher Begleit- und Fahrdienst, der Seniorinnen und Senioren direkt an ihrer Haustür abholt, bei Besorgungen oder Arztbesuchen auf Augenhöhe unterstützt und wieder sicher nach Hause bringt. **WA",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-neuhof",
@@ -1506,54 +1498,5 @@
     "used": 6,
     "cap": 600
   },
-  "recent": [
-    {
-      "dept": "Kunden",
-      "agent": "senioren-petersberg",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler Nachbarschafts- und Begleitservice, der ältere Menschen direkt an der Haustür abholt, sicher zu Besorgungen oder Ärztinnen und Ärzten begleitet und Zeit für persönliche Gespräche bietet. **WARUM HIER:** Da die einzelnen Ortsteile von Petersberg verstreut liegen und der öffentliche Nahverkehr für gehbeeinträchtigte Menschen oft beschwerli",
-      "ts": "2026-12-09 06:56",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-kuenzell",
-      "via": "gemini",
-      "text": "**WAS:** Ein nachbarschaftlicher Begleit- und Fahrdienst, der Seniorinnen und Senioren direkt an ihrer Haustür abholt, bei Besorgungen oder Arztbesuchen auf Augenhöhe unterstützt und wieder sicher nach Hause bringt. **WARUM HIER:** Da Künzell aus mehreren weit verteilten Ortsteilen besteht und die Wege zu Lebensmittelmärkten oder Praxen ohne eigenes Auto oft",
-      "ts": "2026-12-09 06:55",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-kuenzell",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Ein lokal ansässiger **Sanitär- und Heizungsinstallateur** in Künzell (mit Fokus auf Wärmepumpen-Umstellung und Badrenovierungen). **Ansprache-Idee (1 Satz):** *„Hallo [Name], wenn Hausbesitzer in Künzell aktuell nach einer neuen Wärmepumpe googeln, landen sie meist bei den großen Betrieben aus Fulda – lassen Sie uns dafür sorgen, dass die l",
-      "ts": "2026-12-09 06:55",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-petersberg",
-      "via": "gemini",
-      "text": "**WAS:** Ein exklusives Abend-Paket aus einer geführten Dämmerungswanderung auf den Rauschenberg bei Petersberg, einem gefüllten Rhöner Picknickkorb und anschließender Sternenbeobachtung im UNESCO-Biosphärenreservat. **für WEN:** Das Angebot richtet sich an Paare und Genießer, die eine romantische Auszeit mit beeindruckendem Panoramablick über das Fuldaer La",
-      "ts": "2026-12-09 06:55",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-petersberg",
-      "via": "gemini",
-      "text": "**WAS:** Die „Petersberger Feierabend-Kiste“ als wöchentliches Abo mit frischem Saison-Gemüse, Rhöner Käse, Hausmacher Wurst und Landbrot von Höfen aus der direkten Umgebung, flexibel abholbar an einer gekühlten 24/7-Station im Ort. **für WEN:** Für berufstätige Pendler und Familien aus Petersberg und Fulda, die Wert auf ehrliche, regionale Lebensmittel lege",
-      "ts": "2026-12-09 06:55",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-petersberg",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Dachdeckerbetrieb **Ansprache-Idee:** „Wenn Hausbesitzer in Petersberg nach einer Dachsanierung oder einer schnellen Sturmschaden-Reparatur googeln, landen sie aktuell noch bei Ihrer Konkurrenz – wollen wir dafür sorgen, dass bei den lukrativen Aufträgen aus der Region in Zukunft Ihr Telefon zuerst klingelt?“",
-      "ts": "2026-12-09 06:55",
-      "age_min": 0
-    }
-  ]
+  "recent": []
 }
