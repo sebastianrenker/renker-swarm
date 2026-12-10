@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-09T21:58Z",
+  "updated": "2026-12-10T10:16Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 6,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Die „Neuhofer Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frisch gebackenem Bauernbrot, lokaler Wurst oder Käse, frischen Eiern und knackigem Saison-Gemüse – ehrlich verpackt und ohne Schnickschnack. **FÜR WEN:** Für berufstätige Pendler und beschäftigte Familien aus Neuhof und den umliegenden Dörfern, die Wert auf bodenständige Lebensmitt",
+        "age_min": 0
+      }
     },
     {
       "id": "Recherche",
@@ -1048,9 +1052,9 @@
       "name": "Chancen-Scout — Kuenzell",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Mobiler Installations-, Wartungs- und Überwinterungs-Service für Mähroboter und smarte Gartenbewässerung. **WARUM HIER:** Künzell weist eine extrem hohe Dichte an kaufkräftigen Eigenheimbesitzern und Pendlern au",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "handwerk-kuenzell",
@@ -1066,18 +1070,18 @@
       "name": "Direktvermarktung — Kuenzell",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Künzeller Feierabend-Kiste“ ist ein praktisches Wochen-Abo mit frischem Rhöner Bauernbrot, regionaler Hausmacher Wurst, Hofkäse und saisonalem Knack-Gemüse für die ehrliche Brotzeit daheim. **für WEN:** Für",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "tourismus-kuenzell",
       "name": "Vulkanregion-Tourismus — Kuenzell",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** „Künzeller Natur-Auszeit“ – Eine geführte E-Bike-Genusstour durch die malerischen Flussauen rund um Künzell mit anschließendem regionalen Bio-Picknick am See. **FÜR WEN:** Dieses Paket richtet sich an Paare und ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-kuenzell",
@@ -1093,27 +1097,27 @@
       "name": "Chancen-Scout — Neuhof",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Auto-Aufbereitungs- und Saison-Wartungsservice (Reifenwechsel, Innenreinigung), der Fahrzeuge direkt am Bahnhof Neuhof oder auf den Parkplätzen lokaler Arbeitgeber erledigt, während die Besitzer arbe",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-neuhof",
       "name": "Handwerk-Sichtbarkeit — Neuhof",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Sanitär- und Heizungsbetrieb in Neuhof. **Ansprache-Idee:** „Hallo Herr [Name], wenn Neuhofer online nach einer neuen Heizung oder Badsanierung suchen, landen sie aktuell oft bei der Konkurrenz aus Fulda",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-neuhof",
       "name": "Direktvermarktung — Neuhof",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Neuhofer Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frisch gebackenem Bauernbrot, lokaler Wurst oder Käse, frischen Eiern und knackigem Saison-Gemüse – ehrlich verpackt und ohne Schnickschnack. *",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-neuhof",
@@ -1498,5 +1502,54 @@
     "used": 6,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Chancen",
+      "agent": "direkt-neuhof",
+      "via": "gemini",
+      "text": "**WAS:** Die „Neuhofer Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frisch gebackenem Bauernbrot, lokaler Wurst oder Käse, frischen Eiern und knackigem Saison-Gemüse – ehrlich verpackt und ohne Schnickschnack. **FÜR WEN:** Für berufstätige Pendler und beschäftigte Familien aus Neuhof und den umliegenden Dörfern, die Wert auf bodenständige Lebensmitt",
+      "ts": "2026-12-10 10:16",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-neuhof",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb in Neuhof. **Ansprache-Idee:** „Hallo Herr [Name], wenn Neuhofer online nach einer neuen Heizung oder Badsanierung suchen, landen sie aktuell oft bei der Konkurrenz aus Fulda – wollen wir gemeinsam dafür sorgen, dass Ihr Betrieb direkt auf Platz 1 bei Google gefunden wird?“",
+      "ts": "2026-12-10 10:16",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-neuhof",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler Auto-Aufbereitungs- und Saison-Wartungsservice (Reifenwechsel, Innenreinigung), der Fahrzeuge direkt am Bahnhof Neuhof oder auf den Parkplätzen lokaler Arbeitgeber erledigt, während die Besitzer arbeiten. **WARUM HIER:** Neuhof ist ein starker Pendler-Knotenpunkt an der A66 und der Bahnstrecke Fulda–Frankfurt mit hunderten Autos, die täg",
+      "ts": "2026-12-10 10:16",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-kuenzell",
+      "via": "gemini",
+      "text": "**WAS:** „Künzeller Natur-Auszeit“ – Eine geführte E-Bike-Genusstour durch die malerischen Flussauen rund um Künzell mit anschließendem regionalen Bio-Picknick am See. **FÜR WEN:** Dieses Paket richtet sich an Paare und Genussradler, die aktiven Naturgenuss in der Rhön mit regionalen Spezialitäten verbinden möchten. **ERSTER SCHRITT:** Wähle deinen Wunschter",
+      "ts": "2026-12-10 10:16",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-kuenzell",
+      "via": "gemini",
+      "text": "**WAS:** Die „Künzeller Feierabend-Kiste“ ist ein praktisches Wochen-Abo mit frischem Rhöner Bauernbrot, regionaler Hausmacher Wurst, Hofkäse und saisonalem Knack-Gemüse für die ehrliche Brotzeit daheim. **für WEN:** Für berufstätige Familien und Pendler aus Künzell und Umgebung, die bodenständige Qualität direkt von hier schätzen, aber unter der Woche keine",
+      "ts": "2026-12-10 10:15",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-kuenzell",
+      "via": "gemini",
+      "text": "**WAS:** Mobiler Installations-, Wartungs- und Überwinterungs-Service für Mähroboter und smarte Gartenbewässerung. **WARUM HIER:** Künzell weist eine extrem hohe Dichte an kaufkräftigen Eigenheimbesitzern und Pendlern auf, die Wert auf einen gepflegten Garten legen, aber die technische Einrichtung und jährliche Wartung lieber abgeben. **ERSTER SCHRITT:** Bes",
+      "ts": "2026-12-10 10:15",
+      "age_min": 1
+    }
+  ]
 }
