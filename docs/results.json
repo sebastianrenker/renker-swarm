@@ -1,121 +1,127 @@
 {
-  "updated": "2026-12-10 10:16 UTC",
+  "updated": "2026-12-11 03:36 UTC",
   "total_results": 6,
-  "total_depts": 1,
+  "total_depts": 2,
   "active": [
     {
-      "dept": "Chancen",
-      "agent": "direkt-neuhof",
-      "title": "Direktvermarktung — Neuhof  ·  Chancen",
+      "dept": "Kunden",
+      "agent": "senioren-huenfeld",
+      "title": "Senioren-Alltagsdienste — Huenfeld  ·  Kunden",
       "via": "gemini",
-      "text": "**WAS:** \nDie „Neuhofer Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frisch gebackenem Bauernbrot, lokaler Wurst oder Käse, frischen Eiern und knackigem Saison-Gemüse – ehrlich verpackt und ohne Schnickschnack.\n\n**FÜR WEN:** \nFür berufstätige Pendler und beschäftigte Familien aus Neuhof und den umliegenden Dörfern, die Wert auf bodenständige Lebensmittel aus der Heimat legen, aber unter der Woche keine Zeit für Klapperfahrten zu verschiedenen Hofläden haben.\n\n**ERSTER SCHRITT:** \nDrei bis vier verlässliche Nachbarhöfe an einen Tisch holen, ein einfaches Basissortiment festlegen und das Interesse über einen Aushang im Dorf sowie eine lokale WhatsApp-Gruppe testen.",
-      "ts": "2026-12-10 10:16",
+      "text": "**WAS:** \nEin fester, ehrenamtlich getragener Begleit- und Fahrdienst („Dorf-Mobil Hünfeld“), der ältere Menschen aus den Ortsteilen für Einkäufe, Arzttermine oder soziale Kontakte sicher und ohne Zeitdruck in die Kernstadt und zurück begleitet.\n\n**WARUM HIER:** \nDie 14 verteilten Ortsteile von Hünfeld liegen teils weit abseits des Zentrums, wodurch Senioren ohne eigenen Pkw Gefahr laufen, ihre Selbstständigkeit und den Anschluss an die Nahversorgung zu verlieren.\n\n**ERSTER SCHRITT:** \nIn Kooperation mit der Hünfelder Seniorenkommission und den lokalen Ortsvorstehern werden bei einem ersten Treffen der genaue Bedarf ermittelt und verlässliche Fahrer aus den Dörfern gewonnen.",
+      "ts": "2026-12-11 03:36",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "handwerk-neuhof",
-      "title": "Handwerk-Sichtbarkeit — Neuhof  ·  Chancen",
+      "agent": "handwerk-huenfeld",
+      "title": "Handwerk-Sichtbarkeit — Huenfeld  ·  Chancen",
       "via": "gemini",
-      "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb in Neuhof.\n\n**Ansprache-Idee:** \n„Hallo Herr [Name], wenn Neuhofer online nach einer neuen Heizung oder Badsanierung suchen, landen sie aktuell oft bei der Konkurrenz aus Fulda – wollen wir gemeinsam dafür sorgen, dass Ihr Betrieb direkt auf Platz 1 bei Google gefunden wird?“",
-      "ts": "2026-12-10 10:16",
+      "text": "**Betriebstyp:** Elektroinstallateur (mit Schwerpunkt Photovoltaik & Wallboxen) in Hünfeld.\n\n**Ansprache-Idee:**  \n„Hallo [Name], immer mehr Hausbesitzer im Hünfelder Land suchen online nach Solar und Ladestationen – sorgen wir dafür, dass sie direkt bei Ihrem Meisterbetrieb aus der Region landen, statt die teuren überregionalen Online-Vermittler zu bezahlen.“",
+      "ts": "2026-12-11 03:35",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-neuhof",
-      "title": "Chancen-Scout — Neuhof  ·  Chancen",
+      "agent": "tourismus-huenfeld",
+      "title": "Vulkanregion-Tourismus — Huenfeld  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler Auto-Aufbereitungs- und Saison-Wartungsservice (Reifenwechsel, Innenreinigung), der Fahrzeuge direkt am Bahnhof Neuhof oder auf den Parkplätzen lokaler Arbeitgeber erledigt, während die Besitzer arbeiten.\n\n**WARUM HIER:** Neuhof ist ein starker Pendler-Knotenpunkt an der A66 und der Bahnstrecke Fulda–Frankfurt mit hunderten Autos, die täglich stundenlang ungenutzt am Bahnhof stehen.\n\n**ERSTER SCHRITT:** Holen Sie eine Gewerbegenehmigung für mobile Dienstleistungen ein und testen Sie das Interesse mit 50 Flyern an den Autos auf dem Neuhofer Bahnhofsparkplatz.",
-      "ts": "2026-12-10 10:16",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-kuenzell",
-      "title": "Vulkanregion-Tourismus — Kuenzell  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** „Künzeller Natur-Auszeit“ – Eine geführte E-Bike-Genusstour durch die malerischen Flussauen rund um Künzell mit anschließendem regionalen Bio-Picknick am See.\n\n**FÜR WEN:** Dieses Paket richtet sich an Paare und Genussradler, die aktiven Naturgenuss in der Rhön mit regionalen Spezialitäten verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle deinen Wunschtermin auf unserem Online-Portal aus und buche das Komplettpaket inklusive Leih-E-Bike und gefülltem Picknickkorb mit nur wenigen Klicks.",
-      "ts": "2026-12-10 10:16",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-kuenzell",
-      "title": "Direktvermarktung — Kuenzell  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Die „Künzeller Feierabend-Kiste“ ist ein praktisches Wochen-Abo mit frischem Rhöner Bauernbrot, regionaler Hausmacher Wurst, Hofkäse und saisonalem Knack-Gemüse für die ehrliche Brotzeit daheim.\n\n**für WEN:** Für berufstätige Familien und Pendler aus Künzell und Umgebung, die bodenständige Qualität direkt von hier schätzen, aber unter der Woche keine Zeit haben, von Hof zu Hof zu fahren.\n\n**ERSTER SCHRITT:** Drei passende Partner-Höfe aus der Region an einen Tisch holen und über Mundpropaganda oder einen WhatsApp-Kanal die ersten 20 Test-Kisten an Nachbarn im Ort ausliefern.",
-      "ts": "2026-12-10 10:15",
+      "text": "**WAS:** \nDas Erlebnis-Paket „Zuse, E-Bike & Rhön-Genuss“ kombiniert eine Tour mit dem Miet-E-Bike zu den Hünfelder „Aha!-Orten“ mit einem reich gefüllten Picknick-Rucksack voller regionaler Spezialitäten für eine entspannte Rast am Haselsee.\n\n**FÜR WEN:** \nPerfekt geeignet für Paare, Genussradler und Kulturinteressierte, die Pioniergeist, Natur und regionale Kulinaria unkompliziert an einem halben Tag verbinden möchten.\n\n**ERSTER SCHRITT:** \nWählen Sie auf unserer Buchungsplattform Ihren Wunschtermin aus und schicken Sie die Reservierung für E-Bikes und Schlemmer-Rucksack mit einem Klick ab.",
+      "ts": "2026-12-11 03:35",
       "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-kuenzell",
-      "title": "Chancen-Scout — Kuenzell  ·  Chancen",
+      "agent": "direkt-huenfeld",
+      "title": "Direktvermarktung — Huenfeld  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nMobiler Installations-, Wartungs- und Überwinterungs-Service für Mähroboter und smarte Gartenbewässerung.\n\n**WARUM HIER:** \nKünzell weist eine extrem hohe Dichte an kaufkräftigen Eigenheimbesitzern und Pendlern auf, die Wert auf einen gepflegten Garten legen, aber die technische Einrichtung und jährliche Wartung lieber abgeben.\n\n**ERSTER SCHRITT:** \nBesorgen Sie das Grundwerkzeug zur Kabelverlegung und verteilen Sie 500 gezielte Flyer in den Einfamilienhaus-Siedlungen von Bachrain und Keulos.",
-      "ts": "2026-12-10 10:15",
+      "text": "**WAS:** Die „Rhön-Brotzeit-Kiste“ als wöchentliches Abo mit frischem Bauernbrot, Rhöner Ahler Wurscht, Käse, Eiern und Saison-Gemüse direkt vom Hof an die Haustür geliefert.\n\n**Für WEN:** Für berufstätige Familien und Pendler im Raum Hünfeld, die ehrliche regionale Lebensmittel schätzen, aber unter der Woche keine Zeit für die Fahrt zum Hofladen haben.\n\n**ERSTER SCHRITT:** Drei regionale Erzeuger aus dem Hünfelder Land für die Kooperation gewinnen und eine Test-Kiste an 20 Haushalte im Ort verteilen, um Feedback zu Inhalt und Preis einzuholen.",
+      "ts": "2026-12-11 03:34",
       "age_min": 1
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-neuhof",
+      "title": "Senioren-Alltagsdienste — Neuhof  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS:**  \nDer „Neuhöfer Nachbarschafts-Express“ – ein mobiler Fahrdienst und Einkaufsbegleiter, der Senioren sicher zu Arztterminen bringt, Besorgungen direkt ins Haus liefert und Zeit für einen kurzen Plausch an der Haustür mitbringt.\n\n**WARUM HIER:**  \nIn Neuhof fehlen fußläufig erreichbare Geschäfte und eine dichte Busanbindung, weshalb verlässliche Mobilität der Schlüssel ist, damit ältere Menschen weiterhin selbstbestimmt in ihrem gewohnten Zuhause leben können.\n\n**ERSTER SCHRITT:**  \nEin persönliches Gesprächscafé im Dorfgemeinschaftshaus veranstalten, um den genauen Wochentagsbedarf der Seniorinnen und Senioren abzufragen und erste Routen bedarfsgerecht zu planen.",
+      "ts": "2026-12-11 03:34",
+      "age_min": 2
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-neuhof",
+      "title": "Vulkanregion-Tourismus — Neuhof  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Erleben Sie bei der geführten E-Bike-Panorama-Tour „Monte Kali & Rhön-Blick“ den imposanten Kaliberg Neuhof hautnah, verbunden mit spannenden Einblicken in die lokale Geschichte und einem herzhaften Rhöner Rucksack-Picknick an einem exklusiven Aussichtspunkt.\n\n**fuer WEN:** Das Angebot ist ideal für Genuss-Radfahrer, Paare und kleine Gruppen, die ein aktives Naturerlebnis mit faszinierender Industriekultur und regionaler Kulinarik verbinden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie online Ihren Wunschtermin aus, geben Sie Ihre Schuh- und Körpergröße für das Miet-E-Bike an und sichern Sie sich Ihr Erlebnis-Ticket mit nur wenigen Klicks.",
+      "ts": "2026-12-11 03:34",
+      "age_min": 2
     }
   ],
   "departments": [
     {
       "id": "Chancen",
-      "count": 6,
+      "count": 4,
       "items": [
         {
           "dept": "Chancen",
-          "agent": "direkt-neuhof",
-          "title": "Direktvermarktung — Neuhof  ·  Chancen",
+          "agent": "handwerk-huenfeld",
+          "title": "Handwerk-Sichtbarkeit — Huenfeld  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nDie „Neuhofer Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frisch gebackenem Bauernbrot, lokaler Wurst oder Käse, frischen Eiern und knackigem Saison-Gemüse – ehrlich verpackt und ohne Schnickschnack.\n\n**FÜR WEN:** \nFür berufstätige Pendler und beschäftigte Familien aus Neuhof und den umliegenden Dörfern, die Wert auf bodenständige Lebensmittel aus der Heimat legen, aber unter der Woche keine Zeit für Klapperfahrten zu verschiedenen Hofläden haben.\n\n**ERSTER SCHRITT:** \nDrei bis vier verlässliche Nachbarhöfe an einen Tisch holen, ein einfaches Basissortiment festlegen und das Interesse über einen Aushang im Dorf sowie eine lokale WhatsApp-Gruppe testen.",
-          "ts": "2026-12-10 10:16",
+          "text": "**Betriebstyp:** Elektroinstallateur (mit Schwerpunkt Photovoltaik & Wallboxen) in Hünfeld.\n\n**Ansprache-Idee:**  \n„Hallo [Name], immer mehr Hausbesitzer im Hünfelder Land suchen online nach Solar und Ladestationen – sorgen wir dafür, dass sie direkt bei Ihrem Meisterbetrieb aus der Region landen, statt die teuren überregionalen Online-Vermittler zu bezahlen.“",
+          "ts": "2026-12-11 03:35",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "handwerk-neuhof",
-          "title": "Handwerk-Sichtbarkeit — Neuhof  ·  Chancen",
+          "agent": "tourismus-huenfeld",
+          "title": "Vulkanregion-Tourismus — Huenfeld  ·  Chancen",
           "via": "gemini",
-          "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb in Neuhof.\n\n**Ansprache-Idee:** \n„Hallo Herr [Name], wenn Neuhofer online nach einer neuen Heizung oder Badsanierung suchen, landen sie aktuell oft bei der Konkurrenz aus Fulda – wollen wir gemeinsam dafür sorgen, dass Ihr Betrieb direkt auf Platz 1 bei Google gefunden wird?“",
-          "ts": "2026-12-10 10:16",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "chancen-neuhof",
-          "title": "Chancen-Scout — Neuhof  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Ein mobiler Auto-Aufbereitungs- und Saison-Wartungsservice (Reifenwechsel, Innenreinigung), der Fahrzeuge direkt am Bahnhof Neuhof oder auf den Parkplätzen lokaler Arbeitgeber erledigt, während die Besitzer arbeiten.\n\n**WARUM HIER:** Neuhof ist ein starker Pendler-Knotenpunkt an der A66 und der Bahnstrecke Fulda–Frankfurt mit hunderten Autos, die täglich stundenlang ungenutzt am Bahnhof stehen.\n\n**ERSTER SCHRITT:** Holen Sie eine Gewerbegenehmigung für mobile Dienstleistungen ein und testen Sie das Interesse mit 50 Flyern an den Autos auf dem Neuhofer Bahnhofsparkplatz.",
-          "ts": "2026-12-10 10:16",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "tourismus-kuenzell",
-          "title": "Vulkanregion-Tourismus — Kuenzell  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** „Künzeller Natur-Auszeit“ – Eine geführte E-Bike-Genusstour durch die malerischen Flussauen rund um Künzell mit anschließendem regionalen Bio-Picknick am See.\n\n**FÜR WEN:** Dieses Paket richtet sich an Paare und Genussradler, die aktiven Naturgenuss in der Rhön mit regionalen Spezialitäten verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle deinen Wunschtermin auf unserem Online-Portal aus und buche das Komplettpaket inklusive Leih-E-Bike und gefülltem Picknickkorb mit nur wenigen Klicks.",
-          "ts": "2026-12-10 10:16",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "direkt-kuenzell",
-          "title": "Direktvermarktung — Kuenzell  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Die „Künzeller Feierabend-Kiste“ ist ein praktisches Wochen-Abo mit frischem Rhöner Bauernbrot, regionaler Hausmacher Wurst, Hofkäse und saisonalem Knack-Gemüse für die ehrliche Brotzeit daheim.\n\n**für WEN:** Für berufstätige Familien und Pendler aus Künzell und Umgebung, die bodenständige Qualität direkt von hier schätzen, aber unter der Woche keine Zeit haben, von Hof zu Hof zu fahren.\n\n**ERSTER SCHRITT:** Drei passende Partner-Höfe aus der Region an einen Tisch holen und über Mundpropaganda oder einen WhatsApp-Kanal die ersten 20 Test-Kisten an Nachbarn im Ort ausliefern.",
-          "ts": "2026-12-10 10:15",
+          "text": "**WAS:** \nDas Erlebnis-Paket „Zuse, E-Bike & Rhön-Genuss“ kombiniert eine Tour mit dem Miet-E-Bike zu den Hünfelder „Aha!-Orten“ mit einem reich gefüllten Picknick-Rucksack voller regionaler Spezialitäten für eine entspannte Rast am Haselsee.\n\n**FÜR WEN:** \nPerfekt geeignet für Paare, Genussradler und Kulturinteressierte, die Pioniergeist, Natur und regionale Kulinaria unkompliziert an einem halben Tag verbinden möchten.\n\n**ERSTER SCHRITT:** \nWählen Sie auf unserer Buchungsplattform Ihren Wunschtermin aus und schicken Sie die Reservierung für E-Bikes und Schlemmer-Rucksack mit einem Klick ab.",
+          "ts": "2026-12-11 03:35",
           "age_min": 1
         },
         {
           "dept": "Chancen",
-          "agent": "chancen-kuenzell",
-          "title": "Chancen-Scout — Kuenzell  ·  Chancen",
+          "agent": "direkt-huenfeld",
+          "title": "Direktvermarktung — Huenfeld  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nMobiler Installations-, Wartungs- und Überwinterungs-Service für Mähroboter und smarte Gartenbewässerung.\n\n**WARUM HIER:** \nKünzell weist eine extrem hohe Dichte an kaufkräftigen Eigenheimbesitzern und Pendlern auf, die Wert auf einen gepflegten Garten legen, aber die technische Einrichtung und jährliche Wartung lieber abgeben.\n\n**ERSTER SCHRITT:** \nBesorgen Sie das Grundwerkzeug zur Kabelverlegung und verteilen Sie 500 gezielte Flyer in den Einfamilienhaus-Siedlungen von Bachrain und Keulos.",
-          "ts": "2026-12-10 10:15",
+          "text": "**WAS:** Die „Rhön-Brotzeit-Kiste“ als wöchentliches Abo mit frischem Bauernbrot, Rhöner Ahler Wurscht, Käse, Eiern und Saison-Gemüse direkt vom Hof an die Haustür geliefert.\n\n**Für WEN:** Für berufstätige Familien und Pendler im Raum Hünfeld, die ehrliche regionale Lebensmittel schätzen, aber unter der Woche keine Zeit für die Fahrt zum Hofladen haben.\n\n**ERSTER SCHRITT:** Drei regionale Erzeuger aus dem Hünfelder Land für die Kooperation gewinnen und eine Test-Kiste an 20 Haushalte im Ort verteilen, um Feedback zu Inhalt und Preis einzuholen.",
+          "ts": "2026-12-11 03:34",
           "age_min": 1
+        },
+        {
+          "dept": "Chancen",
+          "agent": "tourismus-neuhof",
+          "title": "Vulkanregion-Tourismus — Neuhof  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Erleben Sie bei der geführten E-Bike-Panorama-Tour „Monte Kali & Rhön-Blick“ den imposanten Kaliberg Neuhof hautnah, verbunden mit spannenden Einblicken in die lokale Geschichte und einem herzhaften Rhöner Rucksack-Picknick an einem exklusiven Aussichtspunkt.\n\n**fuer WEN:** Das Angebot ist ideal für Genuss-Radfahrer, Paare und kleine Gruppen, die ein aktives Naturerlebnis mit faszinierender Industriekultur und regionaler Kulinarik verbinden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie online Ihren Wunschtermin aus, geben Sie Ihre Schuh- und Körpergröße für das Miet-E-Bike an und sichern Sie sich Ihr Erlebnis-Ticket mit nur wenigen Klicks.",
+          "ts": "2026-12-11 03:34",
+          "age_min": 2
+        }
+      ]
+    },
+    {
+      "id": "Kunden",
+      "count": 2,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "senioren-huenfeld",
+          "title": "Senioren-Alltagsdienste — Huenfeld  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:** \nEin fester, ehrenamtlich getragener Begleit- und Fahrdienst („Dorf-Mobil Hünfeld“), der ältere Menschen aus den Ortsteilen für Einkäufe, Arzttermine oder soziale Kontakte sicher und ohne Zeitdruck in die Kernstadt und zurück begleitet.\n\n**WARUM HIER:** \nDie 14 verteilten Ortsteile von Hünfeld liegen teils weit abseits des Zentrums, wodurch Senioren ohne eigenen Pkw Gefahr laufen, ihre Selbstständigkeit und den Anschluss an die Nahversorgung zu verlieren.\n\n**ERSTER SCHRITT:** \nIn Kooperation mit der Hünfelder Seniorenkommission und den lokalen Ortsvorstehern werden bei einem ersten Treffen der genaue Bedarf ermittelt und verlässliche Fahrer aus den Dörfern gewonnen.",
+          "ts": "2026-12-11 03:36",
+          "age_min": 0
+        },
+        {
+          "dept": "Kunden",
+          "agent": "senioren-neuhof",
+          "title": "Senioren-Alltagsdienste — Neuhof  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:**  \nDer „Neuhöfer Nachbarschafts-Express“ – ein mobiler Fahrdienst und Einkaufsbegleiter, der Senioren sicher zu Arztterminen bringt, Besorgungen direkt ins Haus liefert und Zeit für einen kurzen Plausch an der Haustür mitbringt.\n\n**WARUM HIER:**  \nIn Neuhof fehlen fußläufig erreichbare Geschäfte und eine dichte Busanbindung, weshalb verlässliche Mobilität der Schlüssel ist, damit ältere Menschen weiterhin selbstbestimmt in ihrem gewohnten Zuhause leben können.\n\n**ERSTER SCHRITT:**  \nEin persönliches Gesprächscafé im Dorfgemeinschaftshaus veranstalten, um den genauen Wochentagsbedarf der Seniorinnen und Senioren abzufragen und erste Routen bedarfsgerecht zu planen.",
+          "ts": "2026-12-11 03:34",
+          "age_min": 2
         }
       ]
     }
