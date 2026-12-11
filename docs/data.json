@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T03:36Z",
+  "updated": "2026-12-11T20:07Z",
   "agents_total": 162,
   "worked": 6,
   "departments": [
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**Betriebstyp:** Elektroinstallateur (mit Schwerpunkt Photovoltaik & Wallboxen) in Hünfeld. **Ansprache-Idee:** „Hallo [Name], immer mehr Hausbesitzer im Hünfelder Land suchen online nach Solar und Ladestationen – sorgen wir dafür, dass sie direkt bei Ihrem Meisterbetrieb aus der Region landen, statt die teuren überregionalen Online-Vermittler zu bezahlen.“",
+        "text": "**WAS:** Ein mobiler, auf Vorbestellung basierender B2B-Mittagstisch-Lieferservice („Office-Lunch-Express“), der frische regionale Gerichte ohne eigene Großküche direkt an die Schreibtische und Werkstätten liefert. **WARUM HIER:** Der Industriepark Rhön in Eichenzell bietet eine extrem hohe Dichte an Logistikern und KMU mit tausenden Beschäftigten, hat aber ",
         "age_min": 0
       }
     },
@@ -32,7 +32,7 @@
       "count": 32,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Ein fester, ehrenamtlich getragener Begleit- und Fahrdienst („Dorf-Mobil Hünfeld“), der ältere Menschen aus den Ortsteilen für Einkäufe, Arzttermine oder soziale Kontakte sicher und ohne Zeitdruck in die Kernstadt und zurück begleitet. **WARUM HIER:** Die 14 verteilten Ortsteile von Hünfeld liegen teils weit abseits des Zentrums, wodurch Senioren oh",
+        "text": "**WAS** Ein mobiler Dorf-Begleitdienst, der Senioren nicht nur sicher zwischen den Ortsteilen befördert, sondern sie auf Wunsch auch persönlich beim Einkauf, Apotheken- oder Arztbesuch begleitet. **WARUM HIER** Da Großenlüder aus sieben verstreuten Ortsteilen besteht, bewahrt dieser Dienst die Eigenständigkeit der Älteren im gewohnten Dorfumfeld, selbst wenn",
         "age_min": 0
       }
     },
@@ -1128,18 +1128,18 @@
       "name": "Vulkanregion-Tourismus — Neuhof",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Erleben Sie bei der geführten E-Bike-Panorama-Tour „Monte Kali & Rhön-Blick“ den imposanten Kaliberg Neuhof hautnah, verbunden mit spannenden Einblicken in die lokale Geschichte und einem herzhaften Rhöner Rucks",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-neuhof",
       "name": "Senioren-Alltagsdienste — Neuhof",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Der „Neuhöfer Nachbarschafts-Express“ – ein mobiler Fahrdienst und Einkaufsbegleiter, der Senioren sicher zu Arztterminen bringt, Besorgungen direkt ins Haus liefert und Zeit für einen kurzen Plausch an der Haus",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-huenfeld",
@@ -1155,90 +1155,90 @@
       "name": "Handwerk-Sichtbarkeit — Huenfeld",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Elektroinstallateur (mit Schwerpunkt Photovoltaik & Wallboxen) in Hünfeld. **Ansprache-Idee:** „Hallo [Name], immer mehr Hausbesitzer im Hünfelder Land suchen online nach Solar und Ladestationen – sorgen",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-huenfeld",
       "name": "Direktvermarktung — Huenfeld",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Rhön-Brotzeit-Kiste“ als wöchentliches Abo mit frischem Bauernbrot, Rhöner Ahler Wurscht, Käse, Eiern und Saison-Gemüse direkt vom Hof an die Haustür geliefert. **Für WEN:** Für berufstätige Familien und Pe",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-huenfeld",
       "name": "Vulkanregion-Tourismus — Huenfeld",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Das Erlebnis-Paket „Zuse, E-Bike & Rhön-Genuss“ kombiniert eine Tour mit dem Miet-E-Bike zu den Hünfelder „Aha!-Orten“ mit einem reich gefüllten Picknick-Rucksack voller regionaler Spezialitäten für eine entspan",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-huenfeld",
       "name": "Senioren-Alltagsdienste — Huenfeld",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein fester, ehrenamtlich getragener Begleit- und Fahrdienst („Dorf-Mobil Hünfeld“), der ältere Menschen aus den Ortsteilen für Einkäufe, Arzttermine oder soziale Kontakte sicher und ohne Zeitdruck in die Kernsta",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-grossenlueder",
       "name": "Chancen-Scout — Grossenlueder",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Mobiler Büro- und Digitalisierungsservice, der lokalen Handwerks- und Kleinbetrieben in Großenlüder Zettelwirtschaft, Rechnungsstellung und digitale Kundenkommunikation abnimmt. **WARUM HIER:** Großenlüder und s",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-grossenlueder",
       "name": "Handwerk-Sichtbarkeit — Grossenlueder",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein lokaler **Sanitär- und Heizungsbau-Meisterbetrieb** in Großenlüder. **Ansprache-Idee:** „Viele Hausbesitzer in Großenlüder suchen bei einem Heizungsausfall oder der Badrenovierung schnell auf dem Sma",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-grossenlueder",
       "name": "Direktvermarktung — Grossenlueder",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "Hier ist eine bodenständige Idee für die Region Großenlüder: **WAS** Die „Lüdertal-Feierabendkiste“ ist ein wöchentliches Abo mit allen Zutaten für ein ehrliches, regionales Abendessen – von frischem Holzofenbrot über Ha",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-grossenlueder",
       "name": "Vulkanregion-Tourismus — Grossenlueder",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Bei der „Lüder-Kräuterzeit“ erkunden Sie mit einer zertifizierten Naturführerin die Flussauen rund um Großenlüder, sammeln heimische Wildkräuter und genießen diese anschließend bei einem frischen Outdoor-Picknic",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-grossenlueder",
       "name": "Senioren-Alltagsdienste — Grossenlueder",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS** Ein mobiler Dorf-Begleitdienst, der Senioren nicht nur sicher zwischen den Ortsteilen befördert, sondern sie auf Wunsch auch persönlich beim Einkauf, Apotheken- oder Arztbesuch begleitet. **WARUM HIER** Da Großen",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-eichenzell",
       "name": "Chancen-Scout — Eichenzell",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler, auf Vorbestellung basierender B2B-Mittagstisch-Lieferservice („Office-Lunch-Express“), der frische regionale Gerichte ohne eigene Großküche direkt an die Schreibtische und Werkstätten liefert. **WAR",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-eichenzell",
@@ -1503,57 +1503,57 @@
     }
   ],
   "budget": {
-    "used": 6,
+    "used": 12,
     "cap": 600
   },
   "recent": [
     {
-      "dept": "Kunden",
-      "agent": "senioren-huenfeld",
+      "dept": "Chancen",
+      "agent": "chancen-eichenzell",
       "via": "gemini",
-      "text": "**WAS:** Ein fester, ehrenamtlich getragener Begleit- und Fahrdienst („Dorf-Mobil Hünfeld“), der ältere Menschen aus den Ortsteilen für Einkäufe, Arzttermine oder soziale Kontakte sicher und ohne Zeitdruck in die Kernstadt und zurück begleitet. **WARUM HIER:** Die 14 verteilten Ortsteile von Hünfeld liegen teils weit abseits des Zentrums, wodurch Senioren oh",
-      "ts": "2026-12-11 03:36",
+      "text": "**WAS:** Ein mobiler, auf Vorbestellung basierender B2B-Mittagstisch-Lieferservice („Office-Lunch-Express“), der frische regionale Gerichte ohne eigene Großküche direkt an die Schreibtische und Werkstätten liefert. **WARUM HIER:** Der Industriepark Rhön in Eichenzell bietet eine extrem hohe Dichte an Logistikern und KMU mit tausenden Beschäftigten, hat aber ",
+      "ts": "2026-12-11 20:07",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "handwerk-huenfeld",
+      "agent": "chancen-grossenlueder",
       "via": "gemini",
-      "text": "**Betriebstyp:** Elektroinstallateur (mit Schwerpunkt Photovoltaik & Wallboxen) in Hünfeld. **Ansprache-Idee:** „Hallo [Name], immer mehr Hausbesitzer im Hünfelder Land suchen online nach Solar und Ladestationen – sorgen wir dafür, dass sie direkt bei Ihrem Meisterbetrieb aus der Region landen, statt die teuren überregionalen Online-Vermittler zu bezahlen.“",
-      "ts": "2026-12-11 03:35",
+      "text": "**WAS:** Mobiler Büro- und Digitalisierungsservice, der lokalen Handwerks- und Kleinbetrieben in Großenlüder Zettelwirtschaft, Rechnungsstellung und digitale Kundenkommunikation abnimmt. **WARUM HIER:** Großenlüder und seine Ortsteile haben eine sehr hohe Dichte an kleinen Handwerksbetrieben mit vollen Auftragsbüchern, die abends an der Bürokratie ersticken ",
+      "ts": "2026-12-11 20:07",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-grossenlueder",
+      "via": "gemini",
+      "text": "**WAS** Ein mobiler Dorf-Begleitdienst, der Senioren nicht nur sicher zwischen den Ortsteilen befördert, sondern sie auf Wunsch auch persönlich beim Einkauf, Apotheken- oder Arztbesuch begleitet. **WARUM HIER** Da Großenlüder aus sieben verstreuten Ortsteilen besteht, bewahrt dieser Dienst die Eigenständigkeit der Älteren im gewohnten Dorfumfeld, selbst wenn",
+      "ts": "2026-12-11 20:07",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-huenfeld",
+      "agent": "tourismus-grossenlueder",
       "via": "gemini",
-      "text": "**WAS:** Das Erlebnis-Paket „Zuse, E-Bike & Rhön-Genuss“ kombiniert eine Tour mit dem Miet-E-Bike zu den Hünfelder „Aha!-Orten“ mit einem reich gefüllten Picknick-Rucksack voller regionaler Spezialitäten für eine entspannte Rast am Haselsee. **FÜR WEN:** Perfekt geeignet für Paare, Genussradler und Kulturinteressierte, die Pioniergeist, Natur und regionale K",
-      "ts": "2026-12-11 03:35",
-      "age_min": 1
+      "text": "**WAS:** Bei der „Lüder-Kräuterzeit“ erkunden Sie mit einer zertifizierten Naturführerin die Flussauen rund um Großenlüder, sammeln heimische Wildkräuter und genießen diese anschließend bei einem frischen Outdoor-Picknick. **FÜR WEN:** Das Paket richtet sich an Naturliebhaber, Genusswanderer und Paare, die eine entschleunigende Auszeit im Grünen suchen und i",
+      "ts": "2026-12-11 20:07",
+      "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-huenfeld",
+      "agent": "direkt-grossenlueder",
       "via": "gemini",
-      "text": "**WAS:** Die „Rhön-Brotzeit-Kiste“ als wöchentliches Abo mit frischem Bauernbrot, Rhöner Ahler Wurscht, Käse, Eiern und Saison-Gemüse direkt vom Hof an die Haustür geliefert. **Für WEN:** Für berufstätige Familien und Pendler im Raum Hünfeld, die ehrliche regionale Lebensmittel schätzen, aber unter der Woche keine Zeit für die Fahrt zum Hofladen haben. **ERS",
-      "ts": "2026-12-11 03:34",
-      "age_min": 1
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-neuhof",
-      "via": "gemini",
-      "text": "**WAS:** Der „Neuhöfer Nachbarschafts-Express“ – ein mobiler Fahrdienst und Einkaufsbegleiter, der Senioren sicher zu Arztterminen bringt, Besorgungen direkt ins Haus liefert und Zeit für einen kurzen Plausch an der Haustür mitbringt. **WARUM HIER:** In Neuhof fehlen fußläufig erreichbare Geschäfte und eine dichte Busanbindung, weshalb verlässliche Mobilität",
-      "ts": "2026-12-11 03:34",
-      "age_min": 2
+      "text": "Hier ist eine bodenständige Idee für die Region Großenlüder: **WAS** Die „Lüdertal-Feierabendkiste“ ist ein wöchentliches Abo mit allen Zutaten für ein ehrliches, regionales Abendessen – von frischem Holzofenbrot über Hausmacher Wurst und Käse bis zu saisonalem Gemüse direkt von Höfen aus Großenlüder und den Nachbardörfern. **für WEN** Für berufstätige Pendl",
+      "ts": "2026-12-11 20:07",
+      "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-neuhof",
+      "agent": "handwerk-grossenlueder",
       "via": "gemini",
-      "text": "**WAS:** Erleben Sie bei der geführten E-Bike-Panorama-Tour „Monte Kali & Rhön-Blick“ den imposanten Kaliberg Neuhof hautnah, verbunden mit spannenden Einblicken in die lokale Geschichte und einem herzhaften Rhöner Rucksack-Picknick an einem exklusiven Aussichtspunkt. **fuer WEN:** Das Angebot ist ideal für Genuss-Radfahrer, Paare und kleine Gruppen, die ein",
-      "ts": "2026-12-11 03:34",
-      "age_min": 2
+      "text": "**Betriebstyp:** Ein lokaler **Sanitär- und Heizungsbau-Meisterbetrieb** in Großenlüder. **Ansprache-Idee:** „Viele Hausbesitzer in Großenlüder suchen bei einem Heizungsausfall oder der Badrenovierung schnell auf dem Smartphone – sorgen wir dafür, dass Ihre Nummer ganz oben steht, bevor die Kundschaft beim Großbetrieb aus Fulda anruft.“",
+      "ts": "2026-12-11 20:06",
+      "age_min": 0
     }
   ]
 }
