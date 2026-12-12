@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-11 20:07 UTC",
+  "updated": "2026-12-12 10:34 UTC",
   "total_results": 6,
   "total_depts": 2,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "chancen-eichenzell",
-      "title": "Chancen-Scout — Eichenzell  ·  Chancen",
+      "agent": "tourismus-hosenfeld",
+      "title": "Vulkanregion-Tourismus — Hosenfeld  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nEin mobiler, auf Vorbestellung basierender B2B-Mittagstisch-Lieferservice („Office-Lunch-Express“), der frische regionale Gerichte ohne eigene Großküche direkt an die Schreibtische und Werkstätten liefert.\n\n**WARUM HIER:** \nDer Industriepark Rhön in Eichenzell bietet eine extrem hohe Dichte an Logistikern und KMU mit tausenden Beschäftigten, hat aber kaum fußläufig erreichbare, gesunde Gastronomie-Angebote für die Mittagspause.\n\n**ERSTER SCHRITT:** \nGewinne einen lokalen Caterer aus dem Landkreis Fulda als Partner, sprich 15 Firmenleitungen im Industriepark Rhön direkt an und starte eine einwöchige Test-Lieferphase über eine einfache WhatsApp-Bestellgruppe.",
-      "ts": "2026-12-11 20:07",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-grossenlueder",
-      "title": "Chancen-Scout — Grossenlueder  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Mobiler Büro- und Digitalisierungsservice, der lokalen Handwerks- und Kleinbetrieben in Großenlüder Zettelwirtschaft, Rechnungsstellung und digitale Kundenkommunikation abnimmt.\n\n**WARUM HIER:** Großenlüder und seine Ortsteile haben eine sehr hohe Dichte an kleinen Handwerksbetrieben mit vollen Auftragsbüchern, die abends an der Bürokratie ersticken und Dienstleister direkt aus der Nachbarschaft bevorzugen.\n\n**ERSTER SCHRITT:** Fünf Handwerker vor Ort direkt ansprechen, ihre zwei größten Büro-Engpässe erfragen und ihnen dafür ein festes 5-Stunden-Testpaket pro Monat anbieten.",
-      "ts": "2026-12-11 20:07",
+      "text": "**WAS:** \nEin geführter 3-stündiger Entschleunigungs-Spaziergang durch die Hosenfelder Wälder inklusive eines vollgepackten Picknickkorbs mit regionalen Spezialitäten aus der Vulkanregion.\n\n**FÜR WEN:** \nPerfekt für Paare und naturbegeisterte Genießer, die eine kleine Auszeit suchen und regionale Leckereien mitten im Grünen schätzen.\n\n**ERSTER SCHRITT:** \nWählen Sie auf unserer Buchungsplattform Ihren Wunschtermin sowie die Picknick-Variante (klassisch oder vegetarisch) aus und sichern Sie sich Ihr Ticket direkt per Klick.",
+      "ts": "2026-12-12 10:34",
       "age_min": 0
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-grossenlueder",
-      "title": "Senioren-Alltagsdienste — Grossenlueder  ·  Kunden",
+      "agent": "senioren-eichenzell",
+      "title": "Senioren-Alltagsdienste — Eichenzell  ·  Kunden",
       "via": "gemini",
-      "text": "**WAS**\nEin mobiler Dorf-Begleitdienst, der Senioren nicht nur sicher zwischen den Ortsteilen befördert, sondern sie auf Wunsch auch persönlich beim Einkauf, Apotheken- oder Arztbesuch begleitet.\n\n**WARUM HIER**\nDa Großenlüder aus sieben verstreuten Ortsteilen besteht, bewahrt dieser Dienst die Eigenständigkeit der Älteren im gewohnten Dorfumfeld, selbst wenn kein eigenes Auto mehr vorhanden ist.\n\n**ERSTER SCHRITT**\nÜber das Gemeindeblatt wird eine feste Telefonsprechzeit angekündigt, um den genauen Bedarf der Senioren abzufragen und erste verlässliche Fahrer aus den einzelnen Ortsteilen zu gewinnen.",
-      "ts": "2026-12-11 20:07",
+      "text": "**WAS:** \nEin mobiler Dorf-Begleitdienst, der ältere Menschen aus den einzelnen Ortsteilen persönlich an der Haustür abholt, zu Besorgungen oder Arztterminen im Kernort Eichenzell begleitet und Raum für soziale Kontakte bietet.\n\n**WARUM HIER:** \nDa Eichenzell aus vielen dezentralen Dörfern besteht und wichtige Infrastruktur im Hauptort konzentriert ist, sichert dieser Dienst die alltägliche Versorgung und Eigenständigkeit im gewohnten Umfeld, ohne dass Seniorinnen und Senioren das Gefühl haben müssen, ihren Angehörigen zur Last zu fallen.\n\n**ERSTER SCHRITT:** \nIn Kooperation mit den Ortsbeiräten wird ein erster Informationsnachmittag im Bürgerhaus veranstaltet, um ehrenamtliche Nachbarschaftshelfer und interessierte Senioren in geschütztem Rahmen auf Augenhöhe zusammenzubringen.",
+      "ts": "2026-12-12 10:34",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-grossenlueder",
-      "title": "Vulkanregion-Tourismus — Grossenlueder  ·  Chancen",
+      "agent": "tourismus-eichenzell",
+      "title": "Vulkanregion-Tourismus — Eichenzell  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** Bei der „Lüder-Kräuterzeit“ erkunden Sie mit einer zertifizierten Naturführerin die Flussauen rund um Großenlüder, sammeln heimische Wildkräuter und genießen diese anschließend bei einem frischen Outdoor-Picknick.\n\n**FÜR WEN:** Das Paket richtet sich an Naturliebhaber, Genusswanderer und Paare, die eine entschleunigende Auszeit im Grünen suchen und ihr Kräuterwissen vertiefen möchten.\n\n**ERSTER SCHRITT:** Buchen Sie Ihren Wunschtermin einfach online auf unserer Website und sichern Sie sich direkt Ihren Platz inklusive Kräuter-Guide und Picknick-Set.",
-      "ts": "2026-12-11 20:07",
-      "age_min": 0
+      "text": "**WAS:** \nDas Erlebnis-Paket „Barock & Brotzeit“ kombiniert eine entspannte E-Bike-Tour durch die Schlossumgebung von Eichenzell mit einem exklusiven Picknickkorb voller regionaler Rhöner Spezialitäten im Park von Schloss Fasanerie.\n\n**fuer WEN:** \nDieses Angebot richtet sich an Genussradler und Paare, die Natur, Kultur und regionale Kulinarik entspannt miteinander verbinden möchten.\n\n**ERSTER SCHRITT:** \nWähle auf unserer Buchungsplattform deinen Wunschtermin aus und sichere dir dein Komplettpaket inklusive Miet-E-Bike und frisch gepacktem Picknickkorb mit nur wenigen Klicks.",
+      "ts": "2026-12-12 10:33",
+      "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-grossenlueder",
-      "title": "Direktvermarktung — Grossenlueder  ·  Chancen",
+      "agent": "direkt-eichenzell",
+      "title": "Direktvermarktung — Eichenzell  ·  Chancen",
       "via": "gemini",
-      "text": "Hier ist eine bodenständige Idee für die Region Großenlüder:\n\n**WAS**\nDie „Lüdertal-Feierabendkiste“ ist ein wöchentliches Abo mit allen Zutaten für ein ehrliches, regionales Abendessen – von frischem Holzofenbrot über Hausmacher Wurst und Käse bis zu saisonalem Gemüse direkt von Höfen aus Großenlüder und den Nachbardörfern.\n\n**für WEN**\nFür berufstätige Pendler Richtung Fulda und beschäftigte Familien aus der Gemeinde, die regional einkaufen wollen, aber unter der Woche keine Zeit für die Fahrt zu einzelnen Hofläden haben.\n\n**ERSTER SCHRITT**\nDrei bis vier örtliche Erzeuger (z. B. Bäcker, Metzger, Gemüsebauer) an einen Tisch holen, ein einfaches Test-Paket schnüren und über die lokalen Vereinscourier oder Facebook-Gruppen 20 Test-Haushalte für einen Probemonat suchen.",
-      "ts": "2026-12-11 20:07",
-      "age_min": 0
+      "text": "**WAS:** \nDie „Rhön-Feierabend-Box“ ist eine wöchentliche Abokiste mit ehrlichen Grundnahrungsmitteln wie frischem Brot, Käse, Ahler Wurscht und Saison-Gemüse von Eichenzeller Höfen, flexibel abholbereit in gekühlten Abholfächern zentral am Bahnhof Eichenzell.\n\n**FÜR WEN:** \nBerufspendler auf dem Heimweg aus Fulda oder Frankfurt sowie beschäftigte Familien aus der Gemeinde, die Wert auf regionale Qualität legen, aber zu den normalen Hofladen-Öffnungszeiten keine Zeit haben.\n\n**ERSTER SCHRITT:** \nDrei lokale Erzeuger (Bäcker, Metzgerei, Gemüsebauer) an einen Tisch holen und die Nachfrage über eine vierwöchige Testphase mit 20 festen Vorbestellungen per WhatsApp-Gruppe prüfen.",
+      "ts": "2026-12-12 10:32",
+      "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "handwerk-grossenlueder",
-      "title": "Handwerk-Sichtbarkeit — Grossenlueder  ·  Chancen",
+      "agent": "handwerk-eichenzell",
+      "title": "Handwerk-Sichtbarkeit — Eichenzell  ·  Chancen",
       "via": "gemini",
-      "text": "**Betriebstyp:** \nEin lokaler **Sanitär- und Heizungsbau-Meisterbetrieb** in Großenlüder.\n\n**Ansprache-Idee:**\n„Viele Hausbesitzer in Großenlüder suchen bei einem Heizungsausfall oder der Badrenovierung schnell auf dem Smartphone – sorgen wir dafür, dass Ihre Nummer ganz oben steht, bevor die Kundschaft beim Großbetrieb aus Fulda anruft.“",
-      "ts": "2026-12-11 20:06",
-      "age_min": 0
+      "text": "**Betriebstyp:** **Sanitär- und Heizungsbetrieb** (mit Fokus auf Wärmepumpen oder moderne Badsanierung).\n\n**Ansprache-Idee:**\n„Sorgen wir dafür, dass Hausbesitzer in Eichenzell bei der Suche nach einer neuen Heizung direkt Ihren Betrieb auf Google Maps finden – bevor sie beim anonymen Großanbieter aus Fulda anrufen.“",
+      "ts": "2026-12-12 10:32",
+      "age_min": 2
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-huenfeld",
+      "title": "Chancen-Scout — Huenfeld  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Mobiler Büro- und Digitalisierungsservice auf Stundenbasis, der kleinen Handwerksbetrieben im Hünfelder Land lästige Administration und die Umstellung auf digitale Prozesse abnimmt.\n\n**WARUM HIER:** Hünfeld weist eine hohe Dichte an handwerklichen Kleinbetrieben auf, deren Inhaber voll im Tagesgeschäft stecken und dringend pragmatische Entlastung ohne teure Agenturverträge suchen.\n\n**ERSTER SCHRITT:** Fünf lokale Handwerksmeister in Hünfeld direkt anrufen, ihre größten Zeitfresser im Büro erfragen und einen kostenlosen zweistündigen Testlauf zur Prozessoptimierung anbieten.",
+      "ts": "2026-12-12 10:31",
+      "age_min": 2
     }
   ],
   "departments": [
@@ -65,48 +65,48 @@
       "items": [
         {
           "dept": "Chancen",
-          "agent": "chancen-eichenzell",
-          "title": "Chancen-Scout — Eichenzell  ·  Chancen",
+          "agent": "tourismus-hosenfeld",
+          "title": "Vulkanregion-Tourismus — Hosenfeld  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nEin mobiler, auf Vorbestellung basierender B2B-Mittagstisch-Lieferservice („Office-Lunch-Express“), der frische regionale Gerichte ohne eigene Großküche direkt an die Schreibtische und Werkstätten liefert.\n\n**WARUM HIER:** \nDer Industriepark Rhön in Eichenzell bietet eine extrem hohe Dichte an Logistikern und KMU mit tausenden Beschäftigten, hat aber kaum fußläufig erreichbare, gesunde Gastronomie-Angebote für die Mittagspause.\n\n**ERSTER SCHRITT:** \nGewinne einen lokalen Caterer aus dem Landkreis Fulda als Partner, sprich 15 Firmenleitungen im Industriepark Rhön direkt an und starte eine einwöchige Test-Lieferphase über eine einfache WhatsApp-Bestellgruppe.",
-          "ts": "2026-12-11 20:07",
+          "text": "**WAS:** \nEin geführter 3-stündiger Entschleunigungs-Spaziergang durch die Hosenfelder Wälder inklusive eines vollgepackten Picknickkorbs mit regionalen Spezialitäten aus der Vulkanregion.\n\n**FÜR WEN:** \nPerfekt für Paare und naturbegeisterte Genießer, die eine kleine Auszeit suchen und regionale Leckereien mitten im Grünen schätzen.\n\n**ERSTER SCHRITT:** \nWählen Sie auf unserer Buchungsplattform Ihren Wunschtermin sowie die Picknick-Variante (klassisch oder vegetarisch) aus und sichern Sie sich Ihr Ticket direkt per Klick.",
+          "ts": "2026-12-12 10:34",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "chancen-grossenlueder",
-          "title": "Chancen-Scout — Grossenlueder  ·  Chancen",
+          "agent": "tourismus-eichenzell",
+          "title": "Vulkanregion-Tourismus — Eichenzell  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Mobiler Büro- und Digitalisierungsservice, der lokalen Handwerks- und Kleinbetrieben in Großenlüder Zettelwirtschaft, Rechnungsstellung und digitale Kundenkommunikation abnimmt.\n\n**WARUM HIER:** Großenlüder und seine Ortsteile haben eine sehr hohe Dichte an kleinen Handwerksbetrieben mit vollen Auftragsbüchern, die abends an der Bürokratie ersticken und Dienstleister direkt aus der Nachbarschaft bevorzugen.\n\n**ERSTER SCHRITT:** Fünf Handwerker vor Ort direkt ansprechen, ihre zwei größten Büro-Engpässe erfragen und ihnen dafür ein festes 5-Stunden-Testpaket pro Monat anbieten.",
-          "ts": "2026-12-11 20:07",
-          "age_min": 0
+          "text": "**WAS:** \nDas Erlebnis-Paket „Barock & Brotzeit“ kombiniert eine entspannte E-Bike-Tour durch die Schlossumgebung von Eichenzell mit einem exklusiven Picknickkorb voller regionaler Rhöner Spezialitäten im Park von Schloss Fasanerie.\n\n**fuer WEN:** \nDieses Angebot richtet sich an Genussradler und Paare, die Natur, Kultur und regionale Kulinarik entspannt miteinander verbinden möchten.\n\n**ERSTER SCHRITT:** \nWähle auf unserer Buchungsplattform deinen Wunschtermin aus und sichere dir dein Komplettpaket inklusive Miet-E-Bike und frisch gepacktem Picknickkorb mit nur wenigen Klicks.",
+          "ts": "2026-12-12 10:33",
+          "age_min": 1
         },
         {
           "dept": "Chancen",
-          "agent": "tourismus-grossenlueder",
-          "title": "Vulkanregion-Tourismus — Grossenlueder  ·  Chancen",
+          "agent": "direkt-eichenzell",
+          "title": "Direktvermarktung — Eichenzell  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Bei der „Lüder-Kräuterzeit“ erkunden Sie mit einer zertifizierten Naturführerin die Flussauen rund um Großenlüder, sammeln heimische Wildkräuter und genießen diese anschließend bei einem frischen Outdoor-Picknick.\n\n**FÜR WEN:** Das Paket richtet sich an Naturliebhaber, Genusswanderer und Paare, die eine entschleunigende Auszeit im Grünen suchen und ihr Kräuterwissen vertiefen möchten.\n\n**ERSTER SCHRITT:** Buchen Sie Ihren Wunschtermin einfach online auf unserer Website und sichern Sie sich direkt Ihren Platz inklusive Kräuter-Guide und Picknick-Set.",
-          "ts": "2026-12-11 20:07",
-          "age_min": 0
+          "text": "**WAS:** \nDie „Rhön-Feierabend-Box“ ist eine wöchentliche Abokiste mit ehrlichen Grundnahrungsmitteln wie frischem Brot, Käse, Ahler Wurscht und Saison-Gemüse von Eichenzeller Höfen, flexibel abholbereit in gekühlten Abholfächern zentral am Bahnhof Eichenzell.\n\n**FÜR WEN:** \nBerufspendler auf dem Heimweg aus Fulda oder Frankfurt sowie beschäftigte Familien aus der Gemeinde, die Wert auf regionale Qualität legen, aber zu den normalen Hofladen-Öffnungszeiten keine Zeit haben.\n\n**ERSTER SCHRITT:** \nDrei lokale Erzeuger (Bäcker, Metzgerei, Gemüsebauer) an einen Tisch holen und die Nachfrage über eine vierwöchige Testphase mit 20 festen Vorbestellungen per WhatsApp-Gruppe prüfen.",
+          "ts": "2026-12-12 10:32",
+          "age_min": 1
         },
         {
           "dept": "Chancen",
-          "agent": "direkt-grossenlueder",
-          "title": "Direktvermarktung — Grossenlueder  ·  Chancen",
+          "agent": "handwerk-eichenzell",
+          "title": "Handwerk-Sichtbarkeit — Eichenzell  ·  Chancen",
           "via": "gemini",
-          "text": "Hier ist eine bodenständige Idee für die Region Großenlüder:\n\n**WAS**\nDie „Lüdertal-Feierabendkiste“ ist ein wöchentliches Abo mit allen Zutaten für ein ehrliches, regionales Abendessen – von frischem Holzofenbrot über Hausmacher Wurst und Käse bis zu saisonalem Gemüse direkt von Höfen aus Großenlüder und den Nachbardörfern.\n\n**für WEN**\nFür berufstätige Pendler Richtung Fulda und beschäftigte Familien aus der Gemeinde, die regional einkaufen wollen, aber unter der Woche keine Zeit für die Fahrt zu einzelnen Hofläden haben.\n\n**ERSTER SCHRITT**\nDrei bis vier örtliche Erzeuger (z. B. Bäcker, Metzger, Gemüsebauer) an einen Tisch holen, ein einfaches Test-Paket schnüren und über die lokalen Vereinscourier oder Facebook-Gruppen 20 Test-Haushalte für einen Probemonat suchen.",
-          "ts": "2026-12-11 20:07",
-          "age_min": 0
+          "text": "**Betriebstyp:** **Sanitär- und Heizungsbetrieb** (mit Fokus auf Wärmepumpen oder moderne Badsanierung).\n\n**Ansprache-Idee:**\n„Sorgen wir dafür, dass Hausbesitzer in Eichenzell bei der Suche nach einer neuen Heizung direkt Ihren Betrieb auf Google Maps finden – bevor sie beim anonymen Großanbieter aus Fulda anrufen.“",
+          "ts": "2026-12-12 10:32",
+          "age_min": 2
         },
         {
           "dept": "Chancen",
-          "agent": "handwerk-grossenlueder",
-          "title": "Handwerk-Sichtbarkeit — Grossenlueder  ·  Chancen",
+          "agent": "chancen-huenfeld",
+          "title": "Chancen-Scout — Huenfeld  ·  Chancen",
           "via": "gemini",
-          "text": "**Betriebstyp:** \nEin lokaler **Sanitär- und Heizungsbau-Meisterbetrieb** in Großenlüder.\n\n**Ansprache-Idee:**\n„Viele Hausbesitzer in Großenlüder suchen bei einem Heizungsausfall oder der Badrenovierung schnell auf dem Smartphone – sorgen wir dafür, dass Ihre Nummer ganz oben steht, bevor die Kundschaft beim Großbetrieb aus Fulda anruft.“",
-          "ts": "2026-12-11 20:06",
-          "age_min": 0
+          "text": "**WAS:** Mobiler Büro- und Digitalisierungsservice auf Stundenbasis, der kleinen Handwerksbetrieben im Hünfelder Land lästige Administration und die Umstellung auf digitale Prozesse abnimmt.\n\n**WARUM HIER:** Hünfeld weist eine hohe Dichte an handwerklichen Kleinbetrieben auf, deren Inhaber voll im Tagesgeschäft stecken und dringend pragmatische Entlastung ohne teure Agenturverträge suchen.\n\n**ERSTER SCHRITT:** Fünf lokale Handwerksmeister in Hünfeld direkt anrufen, ihre größten Zeitfresser im Büro erfragen und einen kostenlosen zweistündigen Testlauf zur Prozessoptimierung anbieten.",
+          "ts": "2026-12-12 10:31",
+          "age_min": 2
         }
       ]
     },
@@ -116,11 +116,11 @@
       "items": [
         {
           "dept": "Kunden",
-          "agent": "senioren-grossenlueder",
-          "title": "Senioren-Alltagsdienste — Grossenlueder  ·  Kunden",
+          "agent": "senioren-eichenzell",
+          "title": "Senioren-Alltagsdienste — Eichenzell  ·  Kunden",
           "via": "gemini",
-          "text": "**WAS**\nEin mobiler Dorf-Begleitdienst, der Senioren nicht nur sicher zwischen den Ortsteilen befördert, sondern sie auf Wunsch auch persönlich beim Einkauf, Apotheken- oder Arztbesuch begleitet.\n\n**WARUM HIER**\nDa Großenlüder aus sieben verstreuten Ortsteilen besteht, bewahrt dieser Dienst die Eigenständigkeit der Älteren im gewohnten Dorfumfeld, selbst wenn kein eigenes Auto mehr vorhanden ist.\n\n**ERSTER SCHRITT**\nÜber das Gemeindeblatt wird eine feste Telefonsprechzeit angekündigt, um den genauen Bedarf der Senioren abzufragen und erste verlässliche Fahrer aus den einzelnen Ortsteilen zu gewinnen.",
-          "ts": "2026-12-11 20:07",
+          "text": "**WAS:** \nEin mobiler Dorf-Begleitdienst, der ältere Menschen aus den einzelnen Ortsteilen persönlich an der Haustür abholt, zu Besorgungen oder Arztterminen im Kernort Eichenzell begleitet und Raum für soziale Kontakte bietet.\n\n**WARUM HIER:** \nDa Eichenzell aus vielen dezentralen Dörfern besteht und wichtige Infrastruktur im Hauptort konzentriert ist, sichert dieser Dienst die alltägliche Versorgung und Eigenständigkeit im gewohnten Umfeld, ohne dass Seniorinnen und Senioren das Gefühl haben müssen, ihren Angehörigen zur Last zu fallen.\n\n**ERSTER SCHRITT:** \nIn Kooperation mit den Ortsbeiräten wird ein erster Informationsnachmittag im Bürgerhaus veranstaltet, um ehrenamtliche Nachbarschaftshelfer und interessierte Senioren in geschütztem Rahmen auf Augenhöhe zusammenzubringen.",
+          "ts": "2026-12-12 10:34",
           "age_min": 0
         }
       ]
