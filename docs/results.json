@@ -1,61 +1,52 @@
 {
-  "updated": "2026-12-12 10:34 UTC",
-  "total_results": 6,
-  "total_depts": 2,
+  "updated": "2026-12-13 02:21 UTC",
+  "total_results": 5,
+  "total_depts": 1,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "tourismus-hosenfeld",
-      "title": "Vulkanregion-Tourismus — Hosenfeld  ·  Chancen",
+      "agent": "tourismus-flieden",
+      "title": "Vulkanregion-Tourismus — Flieden  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nEin geführter 3-stündiger Entschleunigungs-Spaziergang durch die Hosenfelder Wälder inklusive eines vollgepackten Picknickkorbs mit regionalen Spezialitäten aus der Vulkanregion.\n\n**FÜR WEN:** \nPerfekt für Paare und naturbegeisterte Genießer, die eine kleine Auszeit suchen und regionale Leckereien mitten im Grünen schätzen.\n\n**ERSTER SCHRITT:** \nWählen Sie auf unserer Buchungsplattform Ihren Wunschtermin sowie die Picknick-Variante (klassisch oder vegetarisch) aus und sichern Sie sich Ihr Ticket direkt per Klick.",
-      "ts": "2026-12-12 10:34",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-eichenzell",
-      "title": "Senioren-Alltagsdienste — Eichenzell  ·  Kunden",
-      "via": "gemini",
-      "text": "**WAS:** \nEin mobiler Dorf-Begleitdienst, der ältere Menschen aus den einzelnen Ortsteilen persönlich an der Haustür abholt, zu Besorgungen oder Arztterminen im Kernort Eichenzell begleitet und Raum für soziale Kontakte bietet.\n\n**WARUM HIER:** \nDa Eichenzell aus vielen dezentralen Dörfern besteht und wichtige Infrastruktur im Hauptort konzentriert ist, sichert dieser Dienst die alltägliche Versorgung und Eigenständigkeit im gewohnten Umfeld, ohne dass Seniorinnen und Senioren das Gefühl haben müssen, ihren Angehörigen zur Last zu fallen.\n\n**ERSTER SCHRITT:** \nIn Kooperation mit den Ortsbeiräten wird ein erster Informationsnachmittag im Bürgerhaus veranstaltet, um ehrenamtliche Nachbarschaftshelfer und interessierte Senioren in geschütztem Rahmen auf Augenhöhe zusammenzubringen.",
-      "ts": "2026-12-12 10:34",
+      "text": "**WAS:** „Königreich-Entschleunigung“: Eine zweistündige Alpaka-Wanderung über den malerischen Fliedener Landrücken mit anschließendem Picknick aus regionalen Rhöner Bio-Spezialitäten auf einer Panoramawiese.\n\n**fuer WEN:** Das Paket eignet sich perfekt für Paare, Familien und naturliebende Genießer, die eine kleine, entspannte Auszeit vom Alltag suchen.\n\n**ERSTER SCHRITT:** Wähle deinen Wunschtermin im Online-Buchungskalender aus und reserviere dein All-inclusive-Erlebnisticket direkt mit wenigen Klicks.",
+      "ts": "2026-12-13 02:21",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-eichenzell",
-      "title": "Vulkanregion-Tourismus — Eichenzell  ·  Chancen",
+      "agent": "chancen-flieden",
+      "title": "Chancen-Scout — Flieden  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nDas Erlebnis-Paket „Barock & Brotzeit“ kombiniert eine entspannte E-Bike-Tour durch die Schlossumgebung von Eichenzell mit einem exklusiven Picknickkorb voller regionaler Rhöner Spezialitäten im Park von Schloss Fasanerie.\n\n**fuer WEN:** \nDieses Angebot richtet sich an Genussradler und Paare, die Natur, Kultur und regionale Kulinarik entspannt miteinander verbinden möchten.\n\n**ERSTER SCHRITT:** \nWähle auf unserer Buchungsplattform deinen Wunschtermin aus und sichere dir dein Komplettpaket inklusive Miet-E-Bike und frisch gepacktem Picknickkorb mit nur wenigen Klicks.",
-      "ts": "2026-12-12 10:33",
+      "text": "**WAS:** \nEin digital vorgebuchter „Feierabend-Abholservice“ für frische, regionale Mahlzeiten und Backwaren direkt am Bahnhof Flieden.\n\n**WARUM HIER:** \nFlieden ist ein stark frequenzierter Pendler-Knotenpunkt an der Bahnstrecke Frankfurt–Fulda mit vielen heimkehrenden Berufstätigen, aber ohne schnelles Gastronomie-Angebot zur Feierabendzeit direkt an den Gleisen.\n\n**ERSTER SCHRITT:** \nStarte eine WhatsApp-Bestellgruppe mit 20 Test-Pendlern und kooperiere für das Essen risikofrei auf Provisionsbasis mit einer etablierten Fliedener Metzgerei oder Bäckerei.",
+      "ts": "2026-12-13 02:21",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-hosenfeld",
+      "title": "Direktvermarktung — Hosenfeld  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Die „Hosenfelder Feierabend-Box“ ist ein flexibles Wochen-Abo mit frischem Landbrot, Hausmacher Wurst, Eiern und Saison-Gemüse von Höfen rund um den Vogelsberg, abholbereit in einer gekühlten 24/7-Station an der Hauptstraße.\n\n**FÜR WEN:** Für Berufspendler auf dem Heimweg aus Fulda und vielbeschäftigte Familien aus der Gemeinde, die Wert auf ehrliche Landprodukte legen, aber unter der Woche keine Zeit für mehrere Hofladen-Stopps haben.\n\n**ERSTER SCHRITT:** Drei bis vier Erzeuger aus Hosenfeld und den Nachbardörfern an einen Tisch holen, um den Inhalt einer gemeinsamen Probier-Kiste festzulegen und im Bekanntenkreis die ersten 20 Test-Abos zu vergeben.",
+      "ts": "2026-12-13 02:20",
       "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-eichenzell",
-      "title": "Direktvermarktung — Eichenzell  ·  Chancen",
+      "agent": "handwerk-hosenfeld",
+      "title": "Handwerk-Sichtbarkeit — Hosenfeld  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nDie „Rhön-Feierabend-Box“ ist eine wöchentliche Abokiste mit ehrlichen Grundnahrungsmitteln wie frischem Brot, Käse, Ahler Wurscht und Saison-Gemüse von Eichenzeller Höfen, flexibel abholbereit in gekühlten Abholfächern zentral am Bahnhof Eichenzell.\n\n**FÜR WEN:** \nBerufspendler auf dem Heimweg aus Fulda oder Frankfurt sowie beschäftigte Familien aus der Gemeinde, die Wert auf regionale Qualität legen, aber zu den normalen Hofladen-Öffnungszeiten keine Zeit haben.\n\n**ERSTER SCHRITT:** \nDrei lokale Erzeuger (Bäcker, Metzgerei, Gemüsebauer) an einen Tisch holen und die Nachfrage über eine vierwöchige Testphase mit 20 festen Vorbestellungen per WhatsApp-Gruppe prüfen.",
-      "ts": "2026-12-12 10:32",
+      "text": "**Betriebstyp:** \nHeizungs- und Sanitärbetrieb (SHK)\n\n**Ansprache-Idee:** \n„Damit die Hosenfelder bei einer anstehenden Badrenovierung oder neuen Wärmepumpe direkt Ihre Nummer auf dem Smartphone haben – und nicht die Konkurrenz aus Fulda buchen – machen wir Ihren Betrieb bei Google lokal unübersehbar.“",
+      "ts": "2026-12-13 02:19",
       "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "handwerk-eichenzell",
-      "title": "Handwerk-Sichtbarkeit — Eichenzell  ·  Chancen",
+      "agent": "chancen-hosenfeld",
+      "title": "Chancen-Scout — Hosenfeld  ·  Chancen",
       "via": "gemini",
-      "text": "**Betriebstyp:** **Sanitär- und Heizungsbetrieb** (mit Fokus auf Wärmepumpen oder moderne Badsanierung).\n\n**Ansprache-Idee:**\n„Sorgen wir dafür, dass Hausbesitzer in Eichenzell bei der Suche nach einer neuen Heizung direkt Ihren Betrieb auf Google Maps finden – bevor sie beim anonymen Großanbieter aus Fulda anrufen.“",
-      "ts": "2026-12-12 10:32",
-      "age_min": 2
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-huenfeld",
-      "title": "Chancen-Scout — Huenfeld  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Mobiler Büro- und Digitalisierungsservice auf Stundenbasis, der kleinen Handwerksbetrieben im Hünfelder Land lästige Administration und die Umstellung auf digitale Prozesse abnimmt.\n\n**WARUM HIER:** Hünfeld weist eine hohe Dichte an handwerklichen Kleinbetrieben auf, deren Inhaber voll im Tagesgeschäft stecken und dringend pragmatische Entlastung ohne teure Agenturverträge suchen.\n\n**ERSTER SCHRITT:** Fünf lokale Handwerksmeister in Hünfeld direkt anrufen, ihre größten Zeitfresser im Büro erfragen und einen kostenlosen zweistündigen Testlauf zur Prozessoptimierung anbieten.",
-      "ts": "2026-12-12 10:31",
-      "age_min": 2
+      "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Servicedienst, der Wartungen und Kleinreparaturen direkt an der Haustür der Kunden in allen acht Hosenfelder Ortsteilen erledigt.\n\n**WARUM HIER:** Durch die gebietstypisch hohe E-Bike-Dichte (Pendler Richtung Fulda, hügelige Vogelsberg-Lage) fehlt vor Ort eine schnelle Werkstatt-Alternative, die den Einwohnern den zeitaufwendigen Rad-Transport in die Stadt erspart.\n\n**ERSTER SCHRITT:** Rüstest du einen vorhandenen Kombi oder Anhänger mit Basiswerkzeug aus und bietest über die lokalen WhatsApp-Dorfgruppen sowie Flyer bei den Bäckern im Gemeindegebiet die ersten zehn Frühjahrs-Inspektionen zum Festpreis an.",
+      "ts": "2026-12-13 02:19",
+      "age_min": 1
     }
   ],
   "departments": [
@@ -65,63 +56,48 @@
       "items": [
         {
           "dept": "Chancen",
-          "agent": "tourismus-hosenfeld",
-          "title": "Vulkanregion-Tourismus — Hosenfeld  ·  Chancen",
+          "agent": "tourismus-flieden",
+          "title": "Vulkanregion-Tourismus — Flieden  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nEin geführter 3-stündiger Entschleunigungs-Spaziergang durch die Hosenfelder Wälder inklusive eines vollgepackten Picknickkorbs mit regionalen Spezialitäten aus der Vulkanregion.\n\n**FÜR WEN:** \nPerfekt für Paare und naturbegeisterte Genießer, die eine kleine Auszeit suchen und regionale Leckereien mitten im Grünen schätzen.\n\n**ERSTER SCHRITT:** \nWählen Sie auf unserer Buchungsplattform Ihren Wunschtermin sowie die Picknick-Variante (klassisch oder vegetarisch) aus und sichern Sie sich Ihr Ticket direkt per Klick.",
-          "ts": "2026-12-12 10:34",
+          "text": "**WAS:** „Königreich-Entschleunigung“: Eine zweistündige Alpaka-Wanderung über den malerischen Fliedener Landrücken mit anschließendem Picknick aus regionalen Rhöner Bio-Spezialitäten auf einer Panoramawiese.\n\n**fuer WEN:** Das Paket eignet sich perfekt für Paare, Familien und naturliebende Genießer, die eine kleine, entspannte Auszeit vom Alltag suchen.\n\n**ERSTER SCHRITT:** Wähle deinen Wunschtermin im Online-Buchungskalender aus und reserviere dein All-inclusive-Erlebnisticket direkt mit wenigen Klicks.",
+          "ts": "2026-12-13 02:21",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "tourismus-eichenzell",
-          "title": "Vulkanregion-Tourismus — Eichenzell  ·  Chancen",
+          "agent": "chancen-flieden",
+          "title": "Chancen-Scout — Flieden  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nDas Erlebnis-Paket „Barock & Brotzeit“ kombiniert eine entspannte E-Bike-Tour durch die Schlossumgebung von Eichenzell mit einem exklusiven Picknickkorb voller regionaler Rhöner Spezialitäten im Park von Schloss Fasanerie.\n\n**fuer WEN:** \nDieses Angebot richtet sich an Genussradler und Paare, die Natur, Kultur und regionale Kulinarik entspannt miteinander verbinden möchten.\n\n**ERSTER SCHRITT:** \nWähle auf unserer Buchungsplattform deinen Wunschtermin aus und sichere dir dein Komplettpaket inklusive Miet-E-Bike und frisch gepacktem Picknickkorb mit nur wenigen Klicks.",
-          "ts": "2026-12-12 10:33",
-          "age_min": 1
-        },
-        {
-          "dept": "Chancen",
-          "agent": "direkt-eichenzell",
-          "title": "Direktvermarktung — Eichenzell  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** \nDie „Rhön-Feierabend-Box“ ist eine wöchentliche Abokiste mit ehrlichen Grundnahrungsmitteln wie frischem Brot, Käse, Ahler Wurscht und Saison-Gemüse von Eichenzeller Höfen, flexibel abholbereit in gekühlten Abholfächern zentral am Bahnhof Eichenzell.\n\n**FÜR WEN:** \nBerufspendler auf dem Heimweg aus Fulda oder Frankfurt sowie beschäftigte Familien aus der Gemeinde, die Wert auf regionale Qualität legen, aber zu den normalen Hofladen-Öffnungszeiten keine Zeit haben.\n\n**ERSTER SCHRITT:** \nDrei lokale Erzeuger (Bäcker, Metzgerei, Gemüsebauer) an einen Tisch holen und die Nachfrage über eine vierwöchige Testphase mit 20 festen Vorbestellungen per WhatsApp-Gruppe prüfen.",
-          "ts": "2026-12-12 10:32",
-          "age_min": 1
-        },
-        {
-          "dept": "Chancen",
-          "agent": "handwerk-eichenzell",
-          "title": "Handwerk-Sichtbarkeit — Eichenzell  ·  Chancen",
-          "via": "gemini",
-          "text": "**Betriebstyp:** **Sanitär- und Heizungsbetrieb** (mit Fokus auf Wärmepumpen oder moderne Badsanierung).\n\n**Ansprache-Idee:**\n„Sorgen wir dafür, dass Hausbesitzer in Eichenzell bei der Suche nach einer neuen Heizung direkt Ihren Betrieb auf Google Maps finden – bevor sie beim anonymen Großanbieter aus Fulda anrufen.“",
-          "ts": "2026-12-12 10:32",
-          "age_min": 2
-        },
-        {
-          "dept": "Chancen",
-          "agent": "chancen-huenfeld",
-          "title": "Chancen-Scout — Huenfeld  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Mobiler Büro- und Digitalisierungsservice auf Stundenbasis, der kleinen Handwerksbetrieben im Hünfelder Land lästige Administration und die Umstellung auf digitale Prozesse abnimmt.\n\n**WARUM HIER:** Hünfeld weist eine hohe Dichte an handwerklichen Kleinbetrieben auf, deren Inhaber voll im Tagesgeschäft stecken und dringend pragmatische Entlastung ohne teure Agenturverträge suchen.\n\n**ERSTER SCHRITT:** Fünf lokale Handwerksmeister in Hünfeld direkt anrufen, ihre größten Zeitfresser im Büro erfragen und einen kostenlosen zweistündigen Testlauf zur Prozessoptimierung anbieten.",
-          "ts": "2026-12-12 10:31",
-          "age_min": 2
-        }
-      ]
-    },
-    {
-      "id": "Kunden",
-      "count": 1,
-      "items": [
-        {
-          "dept": "Kunden",
-          "agent": "senioren-eichenzell",
-          "title": "Senioren-Alltagsdienste — Eichenzell  ·  Kunden",
-          "via": "gemini",
-          "text": "**WAS:** \nEin mobiler Dorf-Begleitdienst, der ältere Menschen aus den einzelnen Ortsteilen persönlich an der Haustür abholt, zu Besorgungen oder Arztterminen im Kernort Eichenzell begleitet und Raum für soziale Kontakte bietet.\n\n**WARUM HIER:** \nDa Eichenzell aus vielen dezentralen Dörfern besteht und wichtige Infrastruktur im Hauptort konzentriert ist, sichert dieser Dienst die alltägliche Versorgung und Eigenständigkeit im gewohnten Umfeld, ohne dass Seniorinnen und Senioren das Gefühl haben müssen, ihren Angehörigen zur Last zu fallen.\n\n**ERSTER SCHRITT:** \nIn Kooperation mit den Ortsbeiräten wird ein erster Informationsnachmittag im Bürgerhaus veranstaltet, um ehrenamtliche Nachbarschaftshelfer und interessierte Senioren in geschütztem Rahmen auf Augenhöhe zusammenzubringen.",
-          "ts": "2026-12-12 10:34",
+          "text": "**WAS:** \nEin digital vorgebuchter „Feierabend-Abholservice“ für frische, regionale Mahlzeiten und Backwaren direkt am Bahnhof Flieden.\n\n**WARUM HIER:** \nFlieden ist ein stark frequenzierter Pendler-Knotenpunkt an der Bahnstrecke Frankfurt–Fulda mit vielen heimkehrenden Berufstätigen, aber ohne schnelles Gastronomie-Angebot zur Feierabendzeit direkt an den Gleisen.\n\n**ERSTER SCHRITT:** \nStarte eine WhatsApp-Bestellgruppe mit 20 Test-Pendlern und kooperiere für das Essen risikofrei auf Provisionsbasis mit einer etablierten Fliedener Metzgerei oder Bäckerei.",
+          "ts": "2026-12-13 02:21",
           "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "direkt-hosenfeld",
+          "title": "Direktvermarktung — Hosenfeld  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Die „Hosenfelder Feierabend-Box“ ist ein flexibles Wochen-Abo mit frischem Landbrot, Hausmacher Wurst, Eiern und Saison-Gemüse von Höfen rund um den Vogelsberg, abholbereit in einer gekühlten 24/7-Station an der Hauptstraße.\n\n**FÜR WEN:** Für Berufspendler auf dem Heimweg aus Fulda und vielbeschäftigte Familien aus der Gemeinde, die Wert auf ehrliche Landprodukte legen, aber unter der Woche keine Zeit für mehrere Hofladen-Stopps haben.\n\n**ERSTER SCHRITT:** Drei bis vier Erzeuger aus Hosenfeld und den Nachbardörfern an einen Tisch holen, um den Inhalt einer gemeinsamen Probier-Kiste festzulegen und im Bekanntenkreis die ersten 20 Test-Abos zu vergeben.",
+          "ts": "2026-12-13 02:20",
+          "age_min": 1
+        },
+        {
+          "dept": "Chancen",
+          "agent": "handwerk-hosenfeld",
+          "title": "Handwerk-Sichtbarkeit — Hosenfeld  ·  Chancen",
+          "via": "gemini",
+          "text": "**Betriebstyp:** \nHeizungs- und Sanitärbetrieb (SHK)\n\n**Ansprache-Idee:** \n„Damit die Hosenfelder bei einer anstehenden Badrenovierung oder neuen Wärmepumpe direkt Ihre Nummer auf dem Smartphone haben – und nicht die Konkurrenz aus Fulda buchen – machen wir Ihren Betrieb bei Google lokal unübersehbar.“",
+          "ts": "2026-12-13 02:19",
+          "age_min": 1
+        },
+        {
+          "dept": "Chancen",
+          "agent": "chancen-hosenfeld",
+          "title": "Chancen-Scout — Hosenfeld  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Servicedienst, der Wartungen und Kleinreparaturen direkt an der Haustür der Kunden in allen acht Hosenfelder Ortsteilen erledigt.\n\n**WARUM HIER:** Durch die gebietstypisch hohe E-Bike-Dichte (Pendler Richtung Fulda, hügelige Vogelsberg-Lage) fehlt vor Ort eine schnelle Werkstatt-Alternative, die den Einwohnern den zeitaufwendigen Rad-Transport in die Stadt erspart.\n\n**ERSTER SCHRITT:** Rüstest du einen vorhandenen Kombi oder Anhänger mit Basiswerkzeug aus und bietest über die lokalen WhatsApp-Dorfgruppen sowie Flyer bei den Bäckern im Gemeindegebiet die ersten zehn Frühjahrs-Inspektionen zum Festpreis an.",
+          "ts": "2026-12-13 02:19",
+          "age_min": 1
         }
       ]
     }
