@@ -1,7 +1,111 @@
 {
-  "updated": "2026-12-13 16:22 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-12-14 06:40 UTC",
+  "total_results": 5,
+  "total_depts": 2,
+  "active": [
+    {
+      "dept": "Chancen",
+      "agent": "direkt-flieden",
+      "title": "Direktvermarktung — Flieden  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:**  \nDie „Landrücken-Vesperbox“ – ein wöchentliches Abokiste-Paket mit frischem Bauernbrot, Wurst und Käse von lokalen Erzeugern sowie saisonalem Gemüse direkt aus dem Fliedener Umland.\n\n**für WEN:**  \nFür Pendler, Familien und ältere Dorfbewohner in Flieden und Umgebung, die Wert auf bodenständige, regionale Lebensmittel legen, aber unter der Woche wenig Zeit für den Weg zu einzelnen Höfen haben.\n\n**ERSTER SCHRITT:**  \nMit zwei lokalen Landwirten und einer Handwerksbäckerei vor Ort sprechen, um aus deren vorhandenen Produkten eine erste Test-Box für 20 Haushalte zusammenzustellen.",
+      "ts": "2026-12-14 06:40",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-tann",
+      "title": "Handwerk-Sichtbarkeit — Tann  ·  Chancen",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Zimmerei & Dachdeckerbetrieb (in einer ländlichen Region wie Tann extrem gefragt für Altbausanierung, Sturmschäden und Holzbau).\n\n**Ansprache-Idee:** \n„Herr [Name], wenn Tanner Häuslebauer auf Google nach einem Zimmermann suchen, finden sie aktuell die Konkurrenz aus Fulda – lassen Sie uns dafür sorgen, dass die guten Aufträge aus der Rhön wieder direkt bei Ihnen im Ort landen.“",
+      "ts": "2026-12-14 06:40",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-flieden",
+      "title": "Senioren-Alltagsdienste — Flieden  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS:** \nDer „Fliedener Dorf-Begleiter“ ist ein würdevoller Fahr- und Besorgungsdienst, der ältere Menschen aus den kleineren Ortsteilen direkt an der Haustür abholt, sie geduldig zu Einkäufen, Apotheken oder Arztterminen im Kernort begleitet und wieder sicher nach Hause bringt.\n\n**WARUM HIER:** \nDa in weit verstreuten Fliedener Ortsteilen wie Magdlos, Buchenrod oder Rückers die Geschäfte vor Ort fehlen und der öffentliche Nahverkehr für gehbeeinträchtigte Menschen oft zu beschwerlich ist, bewahrt dieser Dienst die selbstbestimmte Teilhabe im gewohnten Dorfleben.\n\n**ERSTER SCHRITT:** \nIn Zusammenarbeit mit der Gemeinde Flieden und den lokalen Ortsbeiräten wird ein Runder Tisch einberufen, um den genauen Bedarf abzufragen, vorhandene Vereinsbusse für feste Wochentage zu nutzen und erste ehrenamtliche Fahrerinnen und Fahrer aus den Dörfern zu gewinnen.",
+      "ts": "2026-12-14 06:38",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-flieden",
+      "title": "Handwerk-Sichtbarkeit — Flieden  ·  Chancen",
+      "via": "gemini",
+      "text": "**Betriebstyp:** **Sanitär- und Heizungsbauer** (besonders mit Fokus auf Wärmepumpen oder Badsanierung).\n\n**Ansprache-Idee:**\n„Hallo [Name], wenn Hausbesitzer aus Flieden und den Ortsteilen nach einem Experten für den Heizungstausch googeln, landen sie aktuell meist bei der Konkurrenz aus Fulda – lass uns dafür sorgen, dass dein Betrieb die lukrativen Aufträge direkt vor der eigenen Haustür bekommt.“",
+      "ts": "2026-12-14 06:38",
+      "age_min": 2
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-hosenfeld",
+      "title": "Senioren-Alltagsdienste — Hosenfeld  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS:** Ein persönlicher Begleit- und Erledigungsdienst („Hosenfelder Dorf-Gefährten“), der ältere Menschen behutsam von der Haustür aus zu Arztterminen, Besorgungen oder Gemeinschaftstreffen begleitet und sie im Alltag praktisch unterstützt.\n\n**WARUM HIER:** Die weitläufige Lage der acht Ortsteile von Hosenfeld und die lückenhafte Nahversorgung vor Ort machen eigenständige Wege ohne eigenes Auto für hochaltrige Bewohner zu einer großen Hürde.\n\n**ERSTER SCHRITT:** Ein Abstimmungsgespräch mit der Gemeinde Hosenfeld und den lokalen Vereinen führen, um bestehende Strukturen zu nutzen und erste ehrenamtliche Nachbarschaftshelfer gezielt anzusprechen.",
+      "ts": "2026-12-14 06:37",
+      "age_min": 2
+    }
+  ],
+  "departments": [
+    {
+      "id": "Chancen",
+      "count": 3,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "direkt-flieden",
+          "title": "Direktvermarktung — Flieden  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:**  \nDie „Landrücken-Vesperbox“ – ein wöchentliches Abokiste-Paket mit frischem Bauernbrot, Wurst und Käse von lokalen Erzeugern sowie saisonalem Gemüse direkt aus dem Fliedener Umland.\n\n**für WEN:**  \nFür Pendler, Familien und ältere Dorfbewohner in Flieden und Umgebung, die Wert auf bodenständige, regionale Lebensmittel legen, aber unter der Woche wenig Zeit für den Weg zu einzelnen Höfen haben.\n\n**ERSTER SCHRITT:**  \nMit zwei lokalen Landwirten und einer Handwerksbäckerei vor Ort sprechen, um aus deren vorhandenen Produkten eine erste Test-Box für 20 Haushalte zusammenzustellen.",
+          "ts": "2026-12-14 06:40",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "handwerk-tann",
+          "title": "Handwerk-Sichtbarkeit — Tann  ·  Chancen",
+          "via": "gemini",
+          "text": "**Betriebstyp:** Zimmerei & Dachdeckerbetrieb (in einer ländlichen Region wie Tann extrem gefragt für Altbausanierung, Sturmschäden und Holzbau).\n\n**Ansprache-Idee:** \n„Herr [Name], wenn Tanner Häuslebauer auf Google nach einem Zimmermann suchen, finden sie aktuell die Konkurrenz aus Fulda – lassen Sie uns dafür sorgen, dass die guten Aufträge aus der Rhön wieder direkt bei Ihnen im Ort landen.“",
+          "ts": "2026-12-14 06:40",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "handwerk-flieden",
+          "title": "Handwerk-Sichtbarkeit — Flieden  ·  Chancen",
+          "via": "gemini",
+          "text": "**Betriebstyp:** **Sanitär- und Heizungsbauer** (besonders mit Fokus auf Wärmepumpen oder Badsanierung).\n\n**Ansprache-Idee:**\n„Hallo [Name], wenn Hausbesitzer aus Flieden und den Ortsteilen nach einem Experten für den Heizungstausch googeln, landen sie aktuell meist bei der Konkurrenz aus Fulda – lass uns dafür sorgen, dass dein Betrieb die lukrativen Aufträge direkt vor der eigenen Haustür bekommt.“",
+          "ts": "2026-12-14 06:38",
+          "age_min": 2
+        }
+      ]
+    },
+    {
+      "id": "Kunden",
+      "count": 2,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "senioren-flieden",
+          "title": "Senioren-Alltagsdienste — Flieden  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:** \nDer „Fliedener Dorf-Begleiter“ ist ein würdevoller Fahr- und Besorgungsdienst, der ältere Menschen aus den kleineren Ortsteilen direkt an der Haustür abholt, sie geduldig zu Einkäufen, Apotheken oder Arztterminen im Kernort begleitet und wieder sicher nach Hause bringt.\n\n**WARUM HIER:** \nDa in weit verstreuten Fliedener Ortsteilen wie Magdlos, Buchenrod oder Rückers die Geschäfte vor Ort fehlen und der öffentliche Nahverkehr für gehbeeinträchtigte Menschen oft zu beschwerlich ist, bewahrt dieser Dienst die selbstbestimmte Teilhabe im gewohnten Dorfleben.\n\n**ERSTER SCHRITT:** \nIn Zusammenarbeit mit der Gemeinde Flieden und den lokalen Ortsbeiräten wird ein Runder Tisch einberufen, um den genauen Bedarf abzufragen, vorhandene Vereinsbusse für feste Wochentage zu nutzen und erste ehrenamtliche Fahrerinnen und Fahrer aus den Dörfern zu gewinnen.",
+          "ts": "2026-12-14 06:38",
+          "age_min": 1
+        },
+        {
+          "dept": "Kunden",
+          "agent": "senioren-hosenfeld",
+          "title": "Senioren-Alltagsdienste — Hosenfeld  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:** Ein persönlicher Begleit- und Erledigungsdienst („Hosenfelder Dorf-Gefährten“), der ältere Menschen behutsam von der Haustür aus zu Arztterminen, Besorgungen oder Gemeinschaftstreffen begleitet und sie im Alltag praktisch unterstützt.\n\n**WARUM HIER:** Die weitläufige Lage der acht Ortsteile von Hosenfeld und die lückenhafte Nahversorgung vor Ort machen eigenständige Wege ohne eigenes Auto für hochaltrige Bewohner zu einer großen Hürde.\n\n**ERSTER SCHRITT:** Ein Abstimmungsgespräch mit der Gemeinde Hosenfeld und den lokalen Vereinen führen, um bestehende Strukturen zu nutzen und erste ehrenamtliche Nachbarschaftshelfer gezielt anzusprechen.",
+          "ts": "2026-12-14 06:37",
+          "age_min": 2
+        }
+      ]
+    }
+  ]
 }

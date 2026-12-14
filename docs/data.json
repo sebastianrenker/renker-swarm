@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-13T16:22Z",
+  "updated": "2026-12-14T06:40Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 5,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Die „Landrücken-Vesperbox“ – ein wöchentliches Abokiste-Paket mit frischem Bauernbrot, Wurst und Käse von lokalen Erzeugern sowie saisonalem Gemüse direkt aus dem Fliedener Umland. **für WEN:** Für Pendler, Familien und ältere Dorfbewohner in Flieden und Umgebung, die Wert auf bodenständige, regionale Lebensmittel legen, aber unter der Woche wenig Z",
+        "age_min": 0
+      }
     },
     {
       "id": "Recherche",
@@ -26,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Der „Fliedener Dorf-Begleiter“ ist ein würdevoller Fahr- und Besorgungsdienst, der ältere Menschen aus den kleineren Ortsteilen direkt an der Haustür abholt, sie geduldig zu Einkäufen, Apotheken oder Arztterminen im Kernort begleitet und wieder sicher nach Hause bringt. **WARUM HIER:** Da in weit verstreuten Fliedener Ortsteilen wie Magdlos, Buchenr",
+        "age_min": 1
+      }
     },
     {
       "id": "Finanzen",
@@ -1309,9 +1317,9 @@
       "name": "Senioren-Alltagsdienste — Hosenfeld",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein persönlicher Begleit- und Erledigungsdienst („Hosenfelder Dorf-Gefährten“), der ältere Menschen behutsam von der Haustür aus zu Arztterminen, Besorgungen oder Gemeinschaftstreffen begleitet und sie im Alltag",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "chancen-flieden",
@@ -1327,18 +1335,18 @@
       "name": "Handwerk-Sichtbarkeit — Flieden",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** **Sanitär- und Heizungsbauer** (besonders mit Fokus auf Wärmepumpen oder Badsanierung). **Ansprache-Idee:** „Hallo [Name], wenn Hausbesitzer aus Flieden und den Ortsteilen nach einem Experten für den Hei",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "direkt-flieden",
       "name": "Direktvermarktung — Flieden",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Landrücken-Vesperbox“ – ein wöchentliches Abokiste-Paket mit frischem Bauernbrot, Wurst und Käse von lokalen Erzeugern sowie saisonalem Gemüse direkt aus dem Fliedener Umland. **für WEN:** Für Pendler, Fami",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-flieden",
@@ -1354,9 +1362,9 @@
       "name": "Senioren-Alltagsdienste — Flieden",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Der „Fliedener Dorf-Begleiter“ ist ein würdevoller Fahr- und Besorgungsdienst, der ältere Menschen aus den kleineren Ortsteilen direkt an der Haustür abholt, sie geduldig zu Einkäufen, Apotheken oder Arzttermine",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "chancen-tann",
@@ -1372,9 +1380,9 @@
       "name": "Handwerk-Sichtbarkeit — Tann",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Zimmerei & Dachdeckerbetrieb (in einer ländlichen Region wie Tann extrem gefragt für Altbausanierung, Sturmschäden und Holzbau). **Ansprache-Idee:** „Herr [Name], wenn Tanner Häuslebauer auf Google nach ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-tann",
@@ -1498,5 +1506,46 @@
     "used": 5,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Chancen",
+      "agent": "direkt-flieden",
+      "via": "gemini",
+      "text": "**WAS:** Die „Landrücken-Vesperbox“ – ein wöchentliches Abokiste-Paket mit frischem Bauernbrot, Wurst und Käse von lokalen Erzeugern sowie saisonalem Gemüse direkt aus dem Fliedener Umland. **für WEN:** Für Pendler, Familien und ältere Dorfbewohner in Flieden und Umgebung, die Wert auf bodenständige, regionale Lebensmittel legen, aber unter der Woche wenig Z",
+      "ts": "2026-12-14 06:40",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-tann",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Zimmerei & Dachdeckerbetrieb (in einer ländlichen Region wie Tann extrem gefragt für Altbausanierung, Sturmschäden und Holzbau). **Ansprache-Idee:** „Herr [Name], wenn Tanner Häuslebauer auf Google nach einem Zimmermann suchen, finden sie aktuell die Konkurrenz aus Fulda – lassen Sie uns dafür sorgen, dass die guten Aufträge aus der Rhön wie",
+      "ts": "2026-12-14 06:40",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-flieden",
+      "via": "gemini",
+      "text": "**WAS:** Der „Fliedener Dorf-Begleiter“ ist ein würdevoller Fahr- und Besorgungsdienst, der ältere Menschen aus den kleineren Ortsteilen direkt an der Haustür abholt, sie geduldig zu Einkäufen, Apotheken oder Arztterminen im Kernort begleitet und wieder sicher nach Hause bringt. **WARUM HIER:** Da in weit verstreuten Fliedener Ortsteilen wie Magdlos, Buchenr",
+      "ts": "2026-12-14 06:38",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-flieden",
+      "via": "gemini",
+      "text": "**Betriebstyp:** **Sanitär- und Heizungsbauer** (besonders mit Fokus auf Wärmepumpen oder Badsanierung). **Ansprache-Idee:** „Hallo [Name], wenn Hausbesitzer aus Flieden und den Ortsteilen nach einem Experten für den Heizungstausch googeln, landen sie aktuell meist bei der Konkurrenz aus Fulda – lass uns dafür sorgen, dass dein Betrieb die lukrativen Aufträg",
+      "ts": "2026-12-14 06:38",
+      "age_min": 2
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-hosenfeld",
+      "via": "gemini",
+      "text": "**WAS:** Ein persönlicher Begleit- und Erledigungsdienst („Hosenfelder Dorf-Gefährten“), der ältere Menschen behutsam von der Haustür aus zu Arztterminen, Besorgungen oder Gemeinschaftstreffen begleitet und sie im Alltag praktisch unterstützt. **WARUM HIER:** Die weitläufige Lage der acht Ortsteile von Hosenfeld und die lückenhafte Nahversorgung vor Ort mach",
+      "ts": "2026-12-14 06:37",
+      "age_min": 2
+    }
+  ]
 }
