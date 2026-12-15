@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-15 02:44 UTC",
+  "updated": "2026-12-15 22:14 UTC",
   "total_results": 6,
   "total_depts": 2,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "handwerk-gersfeld",
-      "title": "Handwerk-Sichtbarkeit — Gersfeld  ·  Chancen",
+      "agent": "direkt-hilders",
+      "title": "Direktvermarktung — Hilders  ·  Chancen",
       "via": "gemini",
-      "text": "**Betriebstyp:** Sanitär- und Heizungsbauer (SHK) in Gersfeld.\n\n**Ansprache-Idee:**  \n„Hallo [Name], wenn Einheimische oder Ferienhausbesitzer in Gersfeld auf dem Handy nach einer neuen Heizung oder schneller Hilfe suchen, landen sie aktuell meist bei Betrieben aus Fulda – wollen wir dafür sorgen, dass Ihr Betrieb hier vor Ort als Erstes angerufen wird?“",
-      "ts": "2026-12-15 02:44",
+      "text": "**WAS:** Die „Rhöner Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frischem Bauernbrot, Rhönschaf-Käse, Hausmacher Wurst und Saison-Gemüse direkt von Erzeugern rund um Hilders.\n\n**für WEN:** Für beschäftigte Familien und Pendler aus dem Ulstertal sowie Urlaubsgäste, die echten regionalen Geschmack ohne Aufwand genießen wollen.\n\n**ERSTER SCHRITT:** Drei regionale Höfe an einen Tisch holen, ein einfaches Sortiment absprechen und mit 15 Test-Haushalten aus Hilders vier Wochen lang den Ablauf probelaufen lassen.",
+      "ts": "2026-12-15 22:14",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-gersfeld",
-      "title": "Chancen-Scout — Gersfeld  ·  Chancen",
+      "agent": "handwerk-hilders",
+      "title": "Handwerk-Sichtbarkeit — Hilders  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nEin mobiler Bestelldienst für regional gefüllte „Rhön-Brotzeitrucksäcke“, die auf Bestellung morgens direkt an Ferienwohnungen in Gersfeld oder an den Bahnhof geliefert werden.\n\n**WARUM HIER:** \nGersfeld ist der zentrale Wander-Hotspot der Rhön mit extrem hoher FeWo-Dichte und ÖPNV-Anbindung (Bahnhof), wo Urlauber hochwertige regionale Verpflegung suchen, aber vor Ort am Wochenende oft vor verschlossenen Ladentüren stehen.\n\n**ERSTER SCHRITT:** \nPartnerschaften mit je einem lokalen Bäcker und Metzgerei/Hofladen schließen, 5 Test-Rucksäcke packen und Flyer mit QR-Code-Bestellformular in den 10 größten Gersfelder Ferienunterkünften auslegen.",
-      "ts": "2026-12-15 02:44",
+      "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb** (mit Fokus auf moderne Heizsysteme/Wärmepumpen und Badsanierung) in Hilders.\n\n**Ansprache-Idee (1 Satz):**\n„Hallo [Name], wenn Hausbesitzer hier in der Rhön nach einer neuen Heizung oder Badsanierung googeln, landen sie aktuell meist bei Firmen aus Fulda – wollen wir dafür sorgen, dass diese lukrativen Aufträge direkt bei Ihnen in Hilders bleiben?“",
+      "ts": "2026-12-15 22:14",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-hilders",
+      "title": "Chancen-Scout — Hilders  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler E-Bike-Pannendienst mit Hol- und Bringservice für Radtouristen entlang des Ulstertal- und Milseburgradwegs.\n\n**WARUM HIER:** Hilders ist der zentrale Knotenpunkt für den Rhöner Radtourismus, weist an Wochenenden aber eine E-Bike-Versorgungslücke bei spontanen Defekten oder leeren Akkus auf.\n\n**ERSTER SCHRITT:** Einen vorhandenen Kombi oder Anhänger mit Grundwerkzeug sowie gängigen Ersatzteilen ausrüsten und die Notfall-Nummer direkt bei den Hilderser Gastgebern und der Tourist-Info hinterlegen.",
+      "ts": "2026-12-15 22:13",
       "age_min": 0
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-tann",
-      "title": "Senioren-Alltagsdienste — Tann  ·  Kunden",
+      "agent": "senioren-gersfeld",
+      "title": "Senioren-Alltagsdienste — Gersfeld  ·  Kunden",
       "via": "gemini",
-      "text": "**WAS:** \nEin verlässlicher, nachbarschaftlicher Fahr- und Begleitdienst, der ältere Menschen aus den verstreuten Ortsteilen sicher für Einkäufe, Arztbesuche oder Gesprächskreise in die Kernstadt Tann und wieder nach Hause bringt.\n\n**WARUM HIER:** \nIn den hügeligen und weit auseinanderliegenden Dörfern rund um Tann ist der öffentliche Nahverkehr spärlich, weshalb Mobilität vor Ort der entscheidende Schlüssel für ein würdevolles, selbstbestimmtes Leben im vertrauten Zuhause ist.\n\n**ERSTER SCHRITT:** \nEin runder Tisch mit dem Seniorenbeirat der Stadt Tann und den jeweiligen Ortsvorstehern, um den genauen Bedarf der Dörfer zu erheben und erste freiwillige Fahrerinnen und Fahrer aus der Gemeinschaft zu gewinnen.",
-      "ts": "2026-12-15 02:44",
-      "age_min": 0
+      "text": "**WAS:** Ein verlässlicher dörflicher Begleit- und Mobilitätsdienst, der ältere Menschen aus den umliegenden Ortsteilen für Einkäufe, Arztbesuche und soziale Kontakte sicher in den Gersfelder Ortskern und wieder nach Hause bringt.\n\n**WARUM HIER:** Die weit verstreuten Ortsteile in der bergigen Rhön mit ihren steilen Wegen und schneereichen Wintern machen die eigenständige Versorgung für Senioren ohne Auto besonders herausfordernd.\n\n**ERSTER SCHRITT:** Gemeinsam mit den lokalen Ortsvorstehern wird der genaue Bedarf in den Dörfern erfasst, um erste ehrenamtliche Fahrerinnen und Fahrer aus der Nachbarschaft gezielt zusammenzubringen.",
+      "ts": "2026-12-15 22:13",
+      "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-tann",
-      "title": "Vulkanregion-Tourismus — Tann  ·  Chancen",
+      "agent": "tourismus-gersfeld",
+      "title": "Vulkanregion-Tourismus — Gersfeld  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nEine geführte Lama- und Alpaka-Trekkingtour durch das Tannatal mit anschließendem Picknick aus regionalen Rhöner Spezialitäten auf einer Panorama-Wiese.\n\n**FÜR WEN:** \nFür Paare, Familien und Naturgenießer, die eine entschleunigende Tier-Begegnung im UNESCO-Biosphärenreservat Rhön suchen.\n\n**ERSTER SCHRITT:** \nWähle auf unserer Buchungsplattform deinen Wunschtermin aus und sichere dir dein Ticket direkt per Online-Zahlung.",
-      "ts": "2026-12-15 02:44",
-      "age_min": 0
+      "text": "**WAS:** Ein geführter Abendspaziergang durch den Sternenpark Rhön nahe Gersfeld mit anschließender regionaler Bio-Brotzeit unter dem Sternenhimmel.\n\n**fuer WEN:** Das Angebot richtet sich an Paare, Naturverliebte und Erholungssuchende, die eine magische und entschleunigende Auszeit im UNESCO-Biosphärenreservat suchen.\n\n**ERSTER SCHRITT:** Wähle auf unserer Buchungsseite deinen Wunschtermin aus und reserviere dein Erlebnis-Paket inklusive Leih-Stirnlampe und befülltem Picknickkorb mit nur einem Klick.",
+      "ts": "2026-12-15 22:12",
+      "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-tann",
-      "title": "Direktvermarktung — Tann  ·  Chancen",
+      "agent": "direkt-gersfeld",
+      "title": "Direktvermarktung — Gersfeld  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** Eine wöchentliche „Tanner Rhön-Kiste“ im Abo mit frischem Hausbrot, Eiern, Saison-Gemüse und Wurst spezialitäten direkt von Höfen aus der Umgebung.\n\n**für WEN:** Für beschäftigte Familien und Pendler aus Tann und den umliegenden Dörfern, die ehrlich erzeugte Lebensmittel schätzen, aber unter der Woche keine Zeit für die Fahrt zu verschiedenen Hofläden haben.\n\n**ERSTER SCHRITT:** Das Gespräch mit zwei Nachbarlandwirten und einem lokalen Bäcker suchen, um ein einfaches Start-Sortiment und einen zentralen Abholort (z. B. auf einem Hof) zu vereinbaren.",
-      "ts": "2026-12-15 02:43",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-tann",
-      "title": "Chancen-Scout — Tann  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler All-in-One-Service für Ferienwohnungsbetreiber in Tann, der Reinigung, Wäscheservice und das Bestücken der Unterkünfte mit regionalen Rhöner Willkommens-Paketen übernimmt.\n\n**WARUM HIER:** Als anerkannter Luftkurort besitzt Tann eine hohe Dichte an privaten Ferienwohnungen, deren teils auswärtige oder ältere Besitzer händeringend nach verlässlicher, lokaler Unterstützung für den Gästewechsel suchen.\n\n**ERSTER SCHRITT:** Erstelle ein einfaches Leistungsblatt mit transparenten Pauschalpreisen und stelle dich damit persönlich bei den Vermietern vor Ort sowie in der Tourist-Information Tann vor.",
-      "ts": "2026-12-15 02:43",
-      "age_min": 0
+      "text": "**WAS:** Eine handfeste „Rhöner Vesper-Kiste“ gefüllt mit frischem Bauernbrot, Hausmacher Wurst, Rhönkäse und Apfelsaft, die direkt in die Unterkünfte geliefert wird.\n\n**fuer WEN:** Für Urlaubsgäste und Wanderer in und um Gersfeld, die nach der Anreise ohne Einkaufsstress sofort regional und ehrlich brotzeiten wollen.\n\n**ERSTER SCHRITT:** Mit zwei bis drei Erzeugern aus der Nachbarschaft das Sortiment festlegen und fünf örtliche Ferienwohnungsvermieter für eine erste Testphase gewinnen.",
+      "ts": "2026-12-15 22:12",
+      "age_min": 1
     }
   ],
   "departments": [
@@ -65,48 +65,48 @@
       "items": [
         {
           "dept": "Chancen",
-          "agent": "handwerk-gersfeld",
-          "title": "Handwerk-Sichtbarkeit — Gersfeld  ·  Chancen",
+          "agent": "direkt-hilders",
+          "title": "Direktvermarktung — Hilders  ·  Chancen",
           "via": "gemini",
-          "text": "**Betriebstyp:** Sanitär- und Heizungsbauer (SHK) in Gersfeld.\n\n**Ansprache-Idee:**  \n„Hallo [Name], wenn Einheimische oder Ferienhausbesitzer in Gersfeld auf dem Handy nach einer neuen Heizung oder schneller Hilfe suchen, landen sie aktuell meist bei Betrieben aus Fulda – wollen wir dafür sorgen, dass Ihr Betrieb hier vor Ort als Erstes angerufen wird?“",
-          "ts": "2026-12-15 02:44",
+          "text": "**WAS:** Die „Rhöner Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frischem Bauernbrot, Rhönschaf-Käse, Hausmacher Wurst und Saison-Gemüse direkt von Erzeugern rund um Hilders.\n\n**für WEN:** Für beschäftigte Familien und Pendler aus dem Ulstertal sowie Urlaubsgäste, die echten regionalen Geschmack ohne Aufwand genießen wollen.\n\n**ERSTER SCHRITT:** Drei regionale Höfe an einen Tisch holen, ein einfaches Sortiment absprechen und mit 15 Test-Haushalten aus Hilders vier Wochen lang den Ablauf probelaufen lassen.",
+          "ts": "2026-12-15 22:14",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "chancen-gersfeld",
-          "title": "Chancen-Scout — Gersfeld  ·  Chancen",
+          "agent": "handwerk-hilders",
+          "title": "Handwerk-Sichtbarkeit — Hilders  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nEin mobiler Bestelldienst für regional gefüllte „Rhön-Brotzeitrucksäcke“, die auf Bestellung morgens direkt an Ferienwohnungen in Gersfeld oder an den Bahnhof geliefert werden.\n\n**WARUM HIER:** \nGersfeld ist der zentrale Wander-Hotspot der Rhön mit extrem hoher FeWo-Dichte und ÖPNV-Anbindung (Bahnhof), wo Urlauber hochwertige regionale Verpflegung suchen, aber vor Ort am Wochenende oft vor verschlossenen Ladentüren stehen.\n\n**ERSTER SCHRITT:** \nPartnerschaften mit je einem lokalen Bäcker und Metzgerei/Hofladen schließen, 5 Test-Rucksäcke packen und Flyer mit QR-Code-Bestellformular in den 10 größten Gersfelder Ferienunterkünften auslegen.",
-          "ts": "2026-12-15 02:44",
+          "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb** (mit Fokus auf moderne Heizsysteme/Wärmepumpen und Badsanierung) in Hilders.\n\n**Ansprache-Idee (1 Satz):**\n„Hallo [Name], wenn Hausbesitzer hier in der Rhön nach einer neuen Heizung oder Badsanierung googeln, landen sie aktuell meist bei Firmen aus Fulda – wollen wir dafür sorgen, dass diese lukrativen Aufträge direkt bei Ihnen in Hilders bleiben?“",
+          "ts": "2026-12-15 22:14",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "tourismus-tann",
-          "title": "Vulkanregion-Tourismus — Tann  ·  Chancen",
+          "agent": "chancen-hilders",
+          "title": "Chancen-Scout — Hilders  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nEine geführte Lama- und Alpaka-Trekkingtour durch das Tannatal mit anschließendem Picknick aus regionalen Rhöner Spezialitäten auf einer Panorama-Wiese.\n\n**FÜR WEN:** \nFür Paare, Familien und Naturgenießer, die eine entschleunigende Tier-Begegnung im UNESCO-Biosphärenreservat Rhön suchen.\n\n**ERSTER SCHRITT:** \nWähle auf unserer Buchungsplattform deinen Wunschtermin aus und sichere dir dein Ticket direkt per Online-Zahlung.",
-          "ts": "2026-12-15 02:44",
+          "text": "**WAS:** Ein mobiler E-Bike-Pannendienst mit Hol- und Bringservice für Radtouristen entlang des Ulstertal- und Milseburgradwegs.\n\n**WARUM HIER:** Hilders ist der zentrale Knotenpunkt für den Rhöner Radtourismus, weist an Wochenenden aber eine E-Bike-Versorgungslücke bei spontanen Defekten oder leeren Akkus auf.\n\n**ERSTER SCHRITT:** Einen vorhandenen Kombi oder Anhänger mit Grundwerkzeug sowie gängigen Ersatzteilen ausrüsten und die Notfall-Nummer direkt bei den Hilderser Gastgebern und der Tourist-Info hinterlegen.",
+          "ts": "2026-12-15 22:13",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "direkt-tann",
-          "title": "Direktvermarktung — Tann  ·  Chancen",
+          "agent": "tourismus-gersfeld",
+          "title": "Vulkanregion-Tourismus — Gersfeld  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Eine wöchentliche „Tanner Rhön-Kiste“ im Abo mit frischem Hausbrot, Eiern, Saison-Gemüse und Wurst spezialitäten direkt von Höfen aus der Umgebung.\n\n**für WEN:** Für beschäftigte Familien und Pendler aus Tann und den umliegenden Dörfern, die ehrlich erzeugte Lebensmittel schätzen, aber unter der Woche keine Zeit für die Fahrt zu verschiedenen Hofläden haben.\n\n**ERSTER SCHRITT:** Das Gespräch mit zwei Nachbarlandwirten und einem lokalen Bäcker suchen, um ein einfaches Start-Sortiment und einen zentralen Abholort (z. B. auf einem Hof) zu vereinbaren.",
-          "ts": "2026-12-15 02:43",
-          "age_min": 0
+          "text": "**WAS:** Ein geführter Abendspaziergang durch den Sternenpark Rhön nahe Gersfeld mit anschließender regionaler Bio-Brotzeit unter dem Sternenhimmel.\n\n**fuer WEN:** Das Angebot richtet sich an Paare, Naturverliebte und Erholungssuchende, die eine magische und entschleunigende Auszeit im UNESCO-Biosphärenreservat suchen.\n\n**ERSTER SCHRITT:** Wähle auf unserer Buchungsseite deinen Wunschtermin aus und reserviere dein Erlebnis-Paket inklusive Leih-Stirnlampe und befülltem Picknickkorb mit nur einem Klick.",
+          "ts": "2026-12-15 22:12",
+          "age_min": 1
         },
         {
           "dept": "Chancen",
-          "agent": "chancen-tann",
-          "title": "Chancen-Scout — Tann  ·  Chancen",
+          "agent": "direkt-gersfeld",
+          "title": "Direktvermarktung — Gersfeld  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Ein mobiler All-in-One-Service für Ferienwohnungsbetreiber in Tann, der Reinigung, Wäscheservice und das Bestücken der Unterkünfte mit regionalen Rhöner Willkommens-Paketen übernimmt.\n\n**WARUM HIER:** Als anerkannter Luftkurort besitzt Tann eine hohe Dichte an privaten Ferienwohnungen, deren teils auswärtige oder ältere Besitzer händeringend nach verlässlicher, lokaler Unterstützung für den Gästewechsel suchen.\n\n**ERSTER SCHRITT:** Erstelle ein einfaches Leistungsblatt mit transparenten Pauschalpreisen und stelle dich damit persönlich bei den Vermietern vor Ort sowie in der Tourist-Information Tann vor.",
-          "ts": "2026-12-15 02:43",
-          "age_min": 0
+          "text": "**WAS:** Eine handfeste „Rhöner Vesper-Kiste“ gefüllt mit frischem Bauernbrot, Hausmacher Wurst, Rhönkäse und Apfelsaft, die direkt in die Unterkünfte geliefert wird.\n\n**fuer WEN:** Für Urlaubsgäste und Wanderer in und um Gersfeld, die nach der Anreise ohne Einkaufsstress sofort regional und ehrlich brotzeiten wollen.\n\n**ERSTER SCHRITT:** Mit zwei bis drei Erzeugern aus der Nachbarschaft das Sortiment festlegen und fünf örtliche Ferienwohnungsvermieter für eine erste Testphase gewinnen.",
+          "ts": "2026-12-15 22:12",
+          "age_min": 1
         }
       ]
     },
@@ -116,12 +116,12 @@
       "items": [
         {
           "dept": "Kunden",
-          "agent": "senioren-tann",
-          "title": "Senioren-Alltagsdienste — Tann  ·  Kunden",
+          "agent": "senioren-gersfeld",
+          "title": "Senioren-Alltagsdienste — Gersfeld  ·  Kunden",
           "via": "gemini",
-          "text": "**WAS:** \nEin verlässlicher, nachbarschaftlicher Fahr- und Begleitdienst, der ältere Menschen aus den verstreuten Ortsteilen sicher für Einkäufe, Arztbesuche oder Gesprächskreise in die Kernstadt Tann und wieder nach Hause bringt.\n\n**WARUM HIER:** \nIn den hügeligen und weit auseinanderliegenden Dörfern rund um Tann ist der öffentliche Nahverkehr spärlich, weshalb Mobilität vor Ort der entscheidende Schlüssel für ein würdevolles, selbstbestimmtes Leben im vertrauten Zuhause ist.\n\n**ERSTER SCHRITT:** \nEin runder Tisch mit dem Seniorenbeirat der Stadt Tann und den jeweiligen Ortsvorstehern, um den genauen Bedarf der Dörfer zu erheben und erste freiwillige Fahrerinnen und Fahrer aus der Gemeinschaft zu gewinnen.",
-          "ts": "2026-12-15 02:44",
-          "age_min": 0
+          "text": "**WAS:** Ein verlässlicher dörflicher Begleit- und Mobilitätsdienst, der ältere Menschen aus den umliegenden Ortsteilen für Einkäufe, Arztbesuche und soziale Kontakte sicher in den Gersfelder Ortskern und wieder nach Hause bringt.\n\n**WARUM HIER:** Die weit verstreuten Ortsteile in der bergigen Rhön mit ihren steilen Wegen und schneereichen Wintern machen die eigenständige Versorgung für Senioren ohne Auto besonders herausfordernd.\n\n**ERSTER SCHRITT:** Gemeinsam mit den lokalen Ortsvorstehern wird der genaue Bedarf in den Dörfern erfasst, um erste ehrenamtliche Fahrerinnen und Fahrer aus der Nachbarschaft gezielt zusammenzubringen.",
+          "ts": "2026-12-15 22:13",
+          "age_min": 1
         }
       ]
     }

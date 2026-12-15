@@ -1,6 +1,6 @@
 {
   "day": "2026-12-15",
-  "calls_today": 6,
+  "calls_today": 12,
   "last_run": {
     "kommando-digest": 1795822043.3639493,
     "chancen-vogelsberg": 1795822073.127486,
@@ -156,12 +156,12 @@
     "senioren-tann": 1797302648.745384,
     "chancen-gersfeld": 1797302656.270563,
     "handwerk-gersfeld": 1797302662.4148285,
-    "direkt-gersfeld": 1795755885.4256434,
-    "tourismus-gersfeld": 1795791713.849041,
-    "senioren-gersfeld": 1795791719.893944,
-    "chancen-hilders": 1795791727.6211238,
-    "handwerk-hilders": 1795791739.5969787,
-    "direkt-hilders": 1795791751.8279288,
+    "direkt-gersfeld": 1797372727.2680216,
+    "tourismus-gersfeld": 1797372744.7982435,
+    "senioren-gersfeld": 1797372784.017217,
+    "chancen-hilders": 1797372831.644239,
+    "handwerk-hilders": 1797372840.4776075,
+    "direkt-hilders": 1797372845.9788232,
     "tourismus-hilders": 1795791760.4183793,
     "senioren-hilders": 1795822018.9639919
   }
