@@ -1,20 +1,24 @@
 {
-  "updated": "2026-12-15T22:14Z",
+  "updated": "2026-12-16T09:53Z",
   "agents_total": 162,
-  "worked": 6,
+  "worked": 3,
   "departments": [
     {
       "id": "Kommando",
       "count": 2,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "Commander, der Tages-Fokus für heute: 1. **Offerta:** Die 3 wertvollsten offenen Angebote nachfassen und die Entscheidung bis 16:00 Uhr einfordern. 2. **Handwerk-Sichtbar:** 5 ausgewählte Betriebe im Kreis Fulda direkt anrufen und Erstgespräch zur Sichtbarkeit terminieren. 3. **Vogelsberg-Chancen:** Das finale Paket an den nächsten Anker-Arbeitgeber rausschi",
+        "age_min": 1
+      }
     },
     {
       "id": "Chancen",
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Die „Rhöner Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frischem Bauernbrot, Rhönschaf-Käse, Hausmacher Wurst und Saison-Gemüse direkt von Erzeugern rund um Hilders. **für WEN:** Für beschäftigte Familien und Pendler aus dem Ulstertal sowie Urlaubsgäste, die echten regionalen Geschmack ohne Aufwand genießen wollen. **ERSTER SCHRITT:** Drei",
-        "age_min": 0
+        "text": "**WAS:** Ein regional gefüllter Genuss-Picknick-Rucksack inklusive Wanderkarte für eine entspannte Selbstläufer-Tour auf den Aussichtsberg Buchschirm bei Hilders. **fuer WEN:** Für Paare und Genusswanderer, die Naturverbundenheit und Rhöner Spezialitäten mit einem fantastischen Panorama verbinden möchten. **ERSTER SCHRITT:** Wähle deinen Wunschtermin im Onli",
+        "age_min": 2
       }
     },
     {
@@ -32,7 +36,7 @@
       "count": 32,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Ein verlässlicher dörflicher Begleit- und Mobilitätsdienst, der ältere Menschen aus den umliegenden Ortsteilen für Einkäufe, Arztbesuche und soziale Kontakte sicher in den Gersfelder Ortskern und wieder nach Hause bringt. **WARUM HIER:** Die weit verstreuten Ortsteile in der bergigen Rhön mit ihren steilen Wegen und schneereichen Wintern machen die ",
+        "text": "**WAS:** Ein verlässlicher Begleit- und Fahrdienst auf Augenhöhe, der Senioren aus den Ortsteilen direkt von der Haustür zu Arztterminen, Besorgungen oder Begegnungen im Kernort Hilders bringt. **WARUM HIER:** In den hügeligen und weit verstreuten Rhön-Dörfern von Hilders sichert diese Hilfe die selbstbestimmte Lebensführung, wenn Busverbindungen dünn sind u",
         "age_min": 1
       }
     },
@@ -48,9 +52,9 @@
       "name": "Chief of Staff — Tages-Digest",
       "dept": "Kommando",
       "iv": 720,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "Commander, der Tages-Fokus für heute: 1. **Offerta:** Die 3 wertvollsten offenen Angebote nachfassen und die Entscheidung bis 16:00 Uhr einfordern. 2. **Handwerk-Sichtbar:** 5 ausgewählte Betriebe im Kreis Fulda direkt a",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "chancen-vogelsberg",
@@ -1434,126 +1438,102 @@
       "name": "Direktvermarktung — Gersfeld",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Eine handfeste „Rhöner Vesper-Kiste“ gefüllt mit frischem Bauernbrot, Hausmacher Wurst, Rhönkäse und Apfelsaft, die direkt in die Unterkünfte geliefert wird. **fuer WEN:** Für Urlaubsgäste und Wanderer in und um",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-gersfeld",
       "name": "Vulkanregion-Tourismus — Gersfeld",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Ein geführter Abendspaziergang durch den Sternenpark Rhön nahe Gersfeld mit anschließender regionaler Bio-Brotzeit unter dem Sternenhimmel. **fuer WEN:** Das Angebot richtet sich an Paare, Naturverliebte und Erh",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-gersfeld",
       "name": "Senioren-Alltagsdienste — Gersfeld",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein verlässlicher dörflicher Begleit- und Mobilitätsdienst, der ältere Menschen aus den umliegenden Ortsteilen für Einkäufe, Arztbesuche und soziale Kontakte sicher in den Gersfelder Ortskern und wieder nach Hau",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-hilders",
       "name": "Chancen-Scout — Hilders",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler E-Bike-Pannendienst mit Hol- und Bringservice für Radtouristen entlang des Ulstertal- und Milseburgradwegs. **WARUM HIER:** Hilders ist der zentrale Knotenpunkt für den Rhöner Radtourismus, weist an ",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-hilders",
       "name": "Handwerk-Sichtbarkeit — Hilders",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb** (mit Fokus auf moderne Heizsysteme/Wärmepumpen und Badsanierung) in Hilders. **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Hausbesitzer hier in der Rhön nach einer neu",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-hilders",
       "name": "Direktvermarktung — Hilders",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Rhöner Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frischem Bauernbrot, Rhönschaf-Käse, Hausmacher Wurst und Saison-Gemüse direkt von Erzeugern rund um Hilders. **für WEN:** Für beschäftigte Famil",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-hilders",
       "name": "Vulkanregion-Tourismus — Hilders",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein regional gefüllter Genuss-Picknick-Rucksack inklusive Wanderkarte für eine entspannte Selbstläufer-Tour auf den Aussichtsberg Buchschirm bei Hilders. **fuer WEN:** Für Paare und Genusswanderer, die Naturverb",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "senioren-hilders",
       "name": "Senioren-Alltagsdienste — Hilders",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein verlässlicher Begleit- und Fahrdienst auf Augenhöhe, der Senioren aus den Ortsteilen direkt von der Haustür zu Arztterminen, Besorgungen oder Begegnungen im Kernort Hilders bringt. **WARUM HIER:** In den hüg",
+      "via": "gemini",
+      "age_min": 1
     }
   ],
   "budget": {
-    "used": 12,
+    "used": 3,
     "cap": 600
   },
   "recent": [
     {
-      "dept": "Chancen",
-      "agent": "direkt-hilders",
+      "dept": "Kommando",
+      "agent": "kommando-digest",
       "via": "gemini",
-      "text": "**WAS:** Die „Rhöner Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frischem Bauernbrot, Rhönschaf-Käse, Hausmacher Wurst und Saison-Gemüse direkt von Erzeugern rund um Hilders. **für WEN:** Für beschäftigte Familien und Pendler aus dem Ulstertal sowie Urlaubsgäste, die echten regionalen Geschmack ohne Aufwand genießen wollen. **ERSTER SCHRITT:** Drei",
-      "ts": "2026-12-15 22:14",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-hilders",
-      "via": "gemini",
-      "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb** (mit Fokus auf moderne Heizsysteme/Wärmepumpen und Badsanierung) in Hilders. **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Hausbesitzer hier in der Rhön nach einer neuen Heizung oder Badsanierung googeln, landen sie aktuell meist bei Firmen aus Fulda – wollen wir dafür sorgen, dass diese lukrativen Aufträg",
-      "ts": "2026-12-15 22:14",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-hilders",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike-Pannendienst mit Hol- und Bringservice für Radtouristen entlang des Ulstertal- und Milseburgradwegs. **WARUM HIER:** Hilders ist der zentrale Knotenpunkt für den Rhöner Radtourismus, weist an Wochenenden aber eine E-Bike-Versorgungslücke bei spontanen Defekten oder leeren Akkus auf. **ERSTER SCHRITT:** Einen vorhandenen Kombi oder",
-      "ts": "2026-12-15 22:13",
-      "age_min": 0
+      "text": "Commander, der Tages-Fokus für heute: 1. **Offerta:** Die 3 wertvollsten offenen Angebote nachfassen und die Entscheidung bis 16:00 Uhr einfordern. 2. **Handwerk-Sichtbar:** 5 ausgewählte Betriebe im Kreis Fulda direkt anrufen und Erstgespräch zur Sichtbarkeit terminieren. 3. **Vogelsberg-Chancen:** Das finale Paket an den nächsten Anker-Arbeitgeber rausschi",
+      "ts": "2026-12-16 09:52",
+      "age_min": 1
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-gersfeld",
+      "agent": "senioren-hilders",
       "via": "gemini",
-      "text": "**WAS:** Ein verlässlicher dörflicher Begleit- und Mobilitätsdienst, der ältere Menschen aus den umliegenden Ortsteilen für Einkäufe, Arztbesuche und soziale Kontakte sicher in den Gersfelder Ortskern und wieder nach Hause bringt. **WARUM HIER:** Die weit verstreuten Ortsteile in der bergigen Rhön mit ihren steilen Wegen und schneereichen Wintern machen die ",
-      "ts": "2026-12-15 22:13",
+      "text": "**WAS:** Ein verlässlicher Begleit- und Fahrdienst auf Augenhöhe, der Senioren aus den Ortsteilen direkt von der Haustür zu Arztterminen, Besorgungen oder Begegnungen im Kernort Hilders bringt. **WARUM HIER:** In den hügeligen und weit verstreuten Rhön-Dörfern von Hilders sichert diese Hilfe die selbstbestimmte Lebensführung, wenn Busverbindungen dünn sind u",
+      "ts": "2026-12-16 09:51",
       "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-gersfeld",
+      "agent": "tourismus-hilders",
       "via": "gemini",
-      "text": "**WAS:** Ein geführter Abendspaziergang durch den Sternenpark Rhön nahe Gersfeld mit anschließender regionaler Bio-Brotzeit unter dem Sternenhimmel. **fuer WEN:** Das Angebot richtet sich an Paare, Naturverliebte und Erholungssuchende, die eine magische und entschleunigende Auszeit im UNESCO-Biosphärenreservat suchen. **ERSTER SCHRITT:** Wähle auf unserer Bu",
-      "ts": "2026-12-15 22:12",
-      "age_min": 1
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-gersfeld",
-      "via": "gemini",
-      "text": "**WAS:** Eine handfeste „Rhöner Vesper-Kiste“ gefüllt mit frischem Bauernbrot, Hausmacher Wurst, Rhönkäse und Apfelsaft, die direkt in die Unterkünfte geliefert wird. **fuer WEN:** Für Urlaubsgäste und Wanderer in und um Gersfeld, die nach der Anreise ohne Einkaufsstress sofort regional und ehrlich brotzeiten wollen. **ERSTER SCHRITT:** Mit zwei bis drei Erz",
-      "ts": "2026-12-15 22:12",
-      "age_min": 1
+      "text": "**WAS:** Ein regional gefüllter Genuss-Picknick-Rucksack inklusive Wanderkarte für eine entspannte Selbstläufer-Tour auf den Aussichtsberg Buchschirm bei Hilders. **fuer WEN:** Für Paare und Genusswanderer, die Naturverbundenheit und Rhöner Spezialitäten mit einem fantastischen Panorama verbinden möchten. **ERSTER SCHRITT:** Wähle deinen Wunschtermin im Onli",
+      "ts": "2026-12-16 09:51",
+      "age_min": 2
     }
   ]
 }

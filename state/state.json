@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-15",
-  "calls_today": 12,
+  "day": "2026-12-16",
+  "calls_today": 3,
   "last_run": {
-    "kommando-digest": 1795822043.3639493,
+    "kommando-digest": 1797414723.0460477,
     "chancen-vogelsberg": 1795822073.127486,
     "chancen-fulda": 1795822090.2239425,
     "recherche-wettbewerb": 1795822126.3901424,
@@ -162,7 +162,7 @@
     "chancen-hilders": 1797372831.644239,
     "handwerk-hilders": 1797372840.4776075,
     "direkt-hilders": 1797372845.9788232,
-    "tourismus-hilders": 1795791760.4183793,
-    "senioren-hilders": 1795822018.9639919
+    "tourismus-hilders": 1797414663.0889049,
+    "senioren-hilders": 1797414692.7335248
   }
 }
