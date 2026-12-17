@@ -1,33 +1,7 @@
 {
-  "updated": "2026-12-17 14:26 UTC",
-  "total_results": 1,
-  "total_depts": 1,
-  "active": [
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-lauterbach",
-      "title": "Handwerk-Sichtbarkeit — Lauterbach  ·  Chancen",
-      "via": "gemini",
-      "text": "**Betriebstyp:** \nEin lokaler **Heizung- und Sanitärbetrieb (SHK)** in Lauterbach.\n\n**Ansprache-Idee:** \n„Hallo [Name], wer in Lauterbach sein Bad renovieren oder auf eine moderne Heizung umsteigen will, sucht heute zuerst auf dem Smartphone – lassen Sie uns dafür sorgen, dass diese lukrativen Aufträge aus der Region direkt bei Ihnen landen und nicht beim Mitbewerber.“",
-      "ts": "2026-12-17 14:26",
-      "age_min": 0
-    }
-  ],
-  "departments": [
-    {
-      "id": "Chancen",
-      "count": 1,
-      "items": [
-        {
-          "dept": "Chancen",
-          "agent": "handwerk-lauterbach",
-          "title": "Handwerk-Sichtbarkeit — Lauterbach  ·  Chancen",
-          "via": "gemini",
-          "text": "**Betriebstyp:** \nEin lokaler **Heizung- und Sanitärbetrieb (SHK)** in Lauterbach.\n\n**Ansprache-Idee:** \n„Hallo [Name], wer in Lauterbach sein Bad renovieren oder auf eine moderne Heizung umsteigen will, sucht heute zuerst auf dem Smartphone – lassen Sie uns dafür sorgen, dass diese lukrativen Aufträge aus der Region direkt bei Ihnen landen und nicht beim Mitbewerber.“",
-          "ts": "2026-12-17 14:26",
-          "age_min": 0
-        }
-      ]
-    }
-  ]
+  "updated": "2026-12-17 19:17 UTC",
+  "total_results": 0,
+  "total_depts": 0,
+  "active": [],
+  "departments": []
 }
