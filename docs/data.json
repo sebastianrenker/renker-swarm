@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T01:13Z",
+  "updated": "2026-12-17T07:17Z",
   "agents_total": 162,
-  "worked": 2,
+  "worked": 5,
   "departments": [
     {
       "id": "Kommando",
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Das Erlebnis-Paket „Lauterbacher Strolche-Genuss“ kombiniert eine digitale Altstadt-Rallye auf den Spuren des berühmten Strumpfes mit einer Verkostung regionaler Bierspezialitäten und einem Picknick-Korb voller Vogelsberger Leckereien. **fuer WEN:** Dieses Angebot richtet sich an Genusswanderer, Paare und kleine Gruppen, die die historische Kreissta",
+        "text": "**WAS:** Die „Vogelsberger Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit saisonalem Gemüse, Alsfelder Kartoffeln, Eiern und ehrlicher Hausmacher-Wurst direkt von Erzeugern aus dem Umland, flexibel abholbereit an einer zentralen Station in Alsfeld. **fuer WEN:** Für berufstätige Pendler und Familien aus der Region, die Wert auf frische, heimische Lebe",
         "age_min": 0
       }
     },
@@ -62,9 +62,9 @@
       "name": "Opportunity Finder — Fulda",
       "dept": "Chancen",
       "iv": 360,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler B2B-Wartungsservice für Dienst- und Pendler-E-Bikes, der Reparaturen und Inspektionen direkt auf den Parkplätzen lokaler Unternehmen während der Arbeitszeit durchführt. **WARUM HIER:** Fulda hat durc",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "recherche-wettbewerb",
@@ -107,9 +107,9 @@
       "name": "Growth — Offerta",
       "dept": "Chancen",
       "iv": 720,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**IDEE: Der „Layout-Klon“-Button in der Fußzeile** Statt eines passiven „Erstellt mit Offerta“-Links enthält die Fußzeile von digitalen Angeboten den Call-to-Action: *„Gefällt dir dieses saubere Angebot? Klicke hier, um ",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "biz-offerta",
@@ -161,9 +161,9 @@
       "name": "Chancen-Scout — Lauterbach",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Vor-Ort-Reinigungsservice für Photovoltaikanlagen auf landwirtschaftlichen Ställen, Scheunen und Gewerbedächern im Vogelsbergkreis. **WARUM HIER:** Lauterbach ist das administrative und geografische ",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "handwerk-lauterbach",
@@ -179,18 +179,18 @@
       "name": "Direktvermarktung — Lauterbach",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Lauterbacher Feierabend-Kiste“ ist eine wöchentliche Abo-Box vollgepackt mit bodenständigen Erzeugnissen aus dem Vogelsberg – von frischem Holzofenbrot und Eiern über saisonales Gemüsen bis hin zu Hausmache",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-lauterbach",
       "name": "Vulkanregion-Tourismus — Lauterbach",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Das Erlebnis-Paket „Lauterbacher Strolche-Genuss“ kombiniert eine digitale Altstadt-Rallye auf den Spuren des berühmten Strumpfes mit einer Verkostung regionaler Bierspezialitäten und einem Picknick-Korb voller ",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-lauterbach",
@@ -206,9 +206,9 @@
       "name": "Chancen-Scout — Alsfeld",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Micro-Handwerksservice speziell für die regelmäßige Pflege, Abdichtung und Kleinreparatur von historischen Holzfenstern und Fachwerkelementen. **WARUM HIER:** Alsfeld hat eine weltbekannte Fachwerk-A",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-alsfeld",
@@ -224,9 +224,9 @@
       "name": "Direktvermarktung — Alsfeld",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Vogelsberger Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit saisonalem Gemüse, Alsfelder Kartoffeln, Eiern und ehrlicher Hausmacher-Wurst direkt von Erzeugern aus dem Umland, flexibel abholbereit an ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-alsfeld",
@@ -1499,25 +1499,49 @@
     }
   ],
   "budget": {
-    "used": 2,
+    "used": 7,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "tourismus-lauterbach",
+      "agent": "direkt-alsfeld",
       "via": "gemini",
-      "text": "**WAS:** Das Erlebnis-Paket „Lauterbacher Strolche-Genuss“ kombiniert eine digitale Altstadt-Rallye auf den Spuren des berühmten Strumpfes mit einer Verkostung regionaler Bierspezialitäten und einem Picknick-Korb voller Vogelsberger Leckereien. **fuer WEN:** Dieses Angebot richtet sich an Genusswanderer, Paare und kleine Gruppen, die die historische Kreissta",
-      "ts": "2026-12-17 01:13",
+      "text": "**WAS:** Die „Vogelsberger Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit saisonalem Gemüse, Alsfelder Kartoffeln, Eiern und ehrlicher Hausmacher-Wurst direkt von Erzeugern aus dem Umland, flexibel abholbereit an einer zentralen Station in Alsfeld. **fuer WEN:** Für berufstätige Pendler und Familien aus der Region, die Wert auf frische, heimische Lebe",
+      "ts": "2026-12-17 07:17",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-lauterbach",
+      "agent": "chancen-alsfeld",
       "via": "gemini",
-      "text": "**WAS:** Die „Lauterbacher Feierabend-Kiste“ ist eine wöchentliche Abo-Box vollgepackt mit bodenständigen Erzeugnissen aus dem Vogelsberg – von frischem Holzofenbrot und Eiern über saisonales Gemüsen bis hin zu Hausmacher Wurst im Glas. **für WEN:** Sie richtet sich an berufstätige Familien und Pendler aus Lauterbach und den umliegenden Dörfern, die unter de",
-      "ts": "2026-12-17 01:12",
+      "text": "**WAS:** Ein mobiler Micro-Handwerksservice speziell für die regelmäßige Pflege, Abdichtung und Kleinreparatur von historischen Holzfenstern und Fachwerkelementen. **WARUM HIER:** Alsfeld hat eine weltbekannte Fachwerk-Altstadt und hunderte Altbauten im Umland, deren Besitzer für kleine Instandhaltungsarbeiten von den ausgebuchten Großbetrieben der Region me",
+      "ts": "2026-12-17 07:17",
       "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-lauterbach",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler Vor-Ort-Reinigungsservice für Photovoltaikanlagen auf landwirtschaftlichen Ställen, Scheunen und Gewerbedächern im Vogelsbergkreis. **WARUM HIER:** Lauterbach ist das administrative und geografische Zentrum einer stark landwirtschaftlich geprägten Region mit extrem hoher PV-Dichte, in der Staub, Pollen und Abluft aus Ställen regelmäßig f",
+      "ts": "2026-12-17 07:15",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "wachstum-offerta",
+      "via": "gemini",
+      "text": "**IDEE: Der „Layout-Klon“-Button in der Fußzeile** Statt eines passiven „Erstellt mit Offerta“-Links enthält die Fußzeile von digitalen Angeboten den Call-to-Action: *„Gefällt dir dieses saubere Angebot? Klicke hier, um dieses Layout als kostenlose Vorlage für dein eigenes Business zu nutzen.“* **WARUM:** B2B-Angebote gehen von Dienstleistern an andere Unter",
+      "ts": "2026-12-17 07:15",
+      "age_min": 2
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-fulda",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler B2B-Wartungsservice für Dienst- und Pendler-E-Bikes, der Reparaturen und Inspektionen direkt auf den Parkplätzen lokaler Unternehmen während der Arbeitszeit durchführt. **WARUM HIER:** Fulda hat durch den JobRad-Boom in den etablierten Gewerbeparks (z. B. Münsterfeld, West) eine extrem hohe E-Bike-Dichte bei Pendlern, kombiniert mit idea",
+      "ts": "2026-12-17 07:15",
+      "age_min": 2
     }
   ]
 }

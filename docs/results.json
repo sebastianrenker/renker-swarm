@@ -1,49 +1,103 @@
 {
-  "updated": "2026-12-17 01:13 UTC",
-  "total_results": 2,
+  "updated": "2026-12-17 07:17 UTC",
+  "total_results": 5,
   "total_depts": 1,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "tourismus-lauterbach",
-      "title": "Vulkanregion-Tourismus — Lauterbach  ·  Chancen",
+      "agent": "direkt-alsfeld",
+      "title": "Direktvermarktung — Alsfeld  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** Das Erlebnis-Paket „Lauterbacher Strolche-Genuss“ kombiniert eine digitale Altstadt-Rallye auf den Spuren des berühmten Strumpfes mit einer Verkostung regionaler Bierspezialitäten und einem Picknick-Korb voller Vogelsberger Leckereien.\n\n**fuer WEN:** Dieses Angebot richtet sich an Genusswanderer, Paare und kleine Gruppen, die die historische Kreisstadt aktiv, flexibel und kulinarisch entdecken möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Website Ihren Wunschtermin aus, buchen Sie das Paket online und erhalten Sie den Zugangscode für die App sowie Ihren Picknick-Gutschein direkt aufs Smartphone.",
-      "ts": "2026-12-17 01:13",
+      "text": "**WAS:** Die „Vogelsberger Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit saisonalem Gemüse, Alsfelder Kartoffeln, Eiern und ehrlicher Hausmacher-Wurst direkt von Erzeugern aus dem Umland, flexibel abholbereit an einer zentralen Station in Alsfeld.\n\n**fuer WEN:** Für berufstätige Pendler und Familien aus der Region, die Wert auf frische, heimische Lebensmittel legen, aber unter der Woche keine Zeit für den Hof- oder Wochenmarkt haben.\n\n**ERSTER SCHRITT:** Drei bis vier passende Erzeugerhöfe aus dem Umkreis an einen Tisch holen und 20 Test-Abonnenten für einen einmonatigen Probelauf gewinnen.",
+      "ts": "2026-12-17 07:17",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-lauterbach",
-      "title": "Direktvermarktung — Lauterbach  ·  Chancen",
+      "agent": "chancen-alsfeld",
+      "title": "Chancen-Scout — Alsfeld  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** Die „Lauterbacher Feierabend-Kiste“ ist eine wöchentliche Abo-Box vollgepackt mit bodenständigen Erzeugnissen aus dem Vogelsberg – von frischem Holzofenbrot und Eiern über saisonales Gemüsen bis hin zu Hausmacher Wurst im Glas.\n\n**für WEN:** Sie richtet sich an berufstätige Familien und Pendler aus Lauterbach und den umliegenden Dörfern, die unter der Woche wenig Zeit haben, aber Wert auf ehrliche Lebensmittel direkt vom Erzeuger legen.\n\n**ERSTER SCHRITT:** Drei regionale Betriebe (z. B. ein Gemüsebauer, ein Bäcker und ein Hofladen) an einen Tisch holen, um ein fixes Start-Sortiment und eine zentrale Abholstelle in Lauterbach zu vereinbaren.",
-      "ts": "2026-12-17 01:12",
+      "text": "**WAS:** Ein mobiler Micro-Handwerksservice speziell für die regelmäßige Pflege, Abdichtung und Kleinreparatur von historischen Holzfenstern und Fachwerkelementen.\n\n**WARUM HIER:** Alsfeld hat eine weltbekannte Fachwerk-Altstadt und hunderte Altbauten im Umland, deren Besitzer für kleine Instandhaltungsarbeiten von den ausgebuchten Großbetrieben der Region meist keine Termine bekommen.\n\n**ERSTER SCHRITT:** Das Dienstleistungsangebot mit der unteren Denkmalschutzbehörde des Vogelsbergkreises abstimmen und gezielt Erstbesitzer in der Alsfelder Innenstadt per Flyer ansprechen.",
+      "ts": "2026-12-17 07:17",
       "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-lauterbach",
+      "title": "Chancen-Scout — Lauterbach  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler Vor-Ort-Reinigungsservice für Photovoltaikanlagen auf landwirtschaftlichen Ställen, Scheunen und Gewerbedächern im Vogelsbergkreis.\n\n**WARUM HIER:** Lauterbach ist das administrative und geografische Zentrum einer stark landwirtschaftlich geprägten Region mit extrem hoher PV-Dichte, in der Staub, Pollen und Abluft aus Ställen regelmäßig für messbare Ertragsverluste sorgen.\n\n**ERSTER SCHRITT:** Besorge dir ein gebrauchtes Reinstwasser-Reinigungssystem mit Teleskopstangen und biete drei lokalen Landwirten im Umkreis eine kostenlose Testreinigung von je zwei Modulreihen zur Ertragsmessung an.",
+      "ts": "2026-12-17 07:15",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "wachstum-offerta",
+      "title": "Growth — Offerta  ·  Chancen",
+      "via": "gemini",
+      "text": "**IDEE: Der „Layout-Klon“-Button in der Fußzeile**  \nStatt eines passiven „Erstellt mit Offerta“-Links enthält die Fußzeile von digitalen Angeboten den Call-to-Action: *„Gefällt dir dieses saubere Angebot? Klicke hier, um dieses Layout als kostenlose Vorlage für dein eigenes Business zu nutzen.“*\n\n**WARUM:**  \nB2B-Angebote gehen von Dienstleistern an andere Unternehmer, Freelancer oder Entscheider – genau deine Zielgruppe. Ein generischer Branding-Link wird ignoriert. Ein direkter Nutzen („Layout klonen“) greift das akute Bedürfnis des Empfängers auf, selbst professioneller aufzutreten. Du wandelst Empfänger ohne Werbebudget direkt in neue Nutzer um.\n\n**ERSTER SCHRITT:**  \nFüge in die digitale Web-Ansicht (und das PDF) der Angebote einen dynamischen Link ein, der den Empfänger auf eine Registrierungsseite leitet, auf der das Layout des erhaltenen Angebots direkt als bearbeitbare Vorlage im Editor öffnet.",
+      "ts": "2026-12-17 07:15",
+      "age_min": 2
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-fulda",
+      "title": "Opportunity Finder — Fulda  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler B2B-Wartungsservice für Dienst- und Pendler-E-Bikes, der Reparaturen und Inspektionen direkt auf den Parkplätzen lokaler Unternehmen während der Arbeitszeit durchführt.\n\n**WARUM HIER:** Fulda hat durch den JobRad-Boom in den etablierten Gewerbeparks (z. B. Münsterfeld, West) eine extrem hohe E-Bike-Dichte bei Pendlern, kombiniert mit idealen kurzen Anfahrtswegen im Oberzentrum.\n\n**ERSTER SCHRITT diese Woche:** Drei HR-Leitungen großer Fuldaer Arbeitgeber (z. B. EDAG, Juchheim, Tegut-Zentrale) anrufen und einen kostenlosen Test-Wartungstag für Mitarbeiter als Corporate Benefit anbieten.",
+      "ts": "2026-12-17 07:15",
+      "age_min": 2
     }
   ],
   "departments": [
     {
       "id": "Chancen",
-      "count": 2,
+      "count": 5,
       "items": [
         {
           "dept": "Chancen",
-          "agent": "tourismus-lauterbach",
-          "title": "Vulkanregion-Tourismus — Lauterbach  ·  Chancen",
+          "agent": "direkt-alsfeld",
+          "title": "Direktvermarktung — Alsfeld  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Das Erlebnis-Paket „Lauterbacher Strolche-Genuss“ kombiniert eine digitale Altstadt-Rallye auf den Spuren des berühmten Strumpfes mit einer Verkostung regionaler Bierspezialitäten und einem Picknick-Korb voller Vogelsberger Leckereien.\n\n**fuer WEN:** Dieses Angebot richtet sich an Genusswanderer, Paare und kleine Gruppen, die die historische Kreisstadt aktiv, flexibel und kulinarisch entdecken möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Website Ihren Wunschtermin aus, buchen Sie das Paket online und erhalten Sie den Zugangscode für die App sowie Ihren Picknick-Gutschein direkt aufs Smartphone.",
-          "ts": "2026-12-17 01:13",
+          "text": "**WAS:** Die „Vogelsberger Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit saisonalem Gemüse, Alsfelder Kartoffeln, Eiern und ehrlicher Hausmacher-Wurst direkt von Erzeugern aus dem Umland, flexibel abholbereit an einer zentralen Station in Alsfeld.\n\n**fuer WEN:** Für berufstätige Pendler und Familien aus der Region, die Wert auf frische, heimische Lebensmittel legen, aber unter der Woche keine Zeit für den Hof- oder Wochenmarkt haben.\n\n**ERSTER SCHRITT:** Drei bis vier passende Erzeugerhöfe aus dem Umkreis an einen Tisch holen und 20 Test-Abonnenten für einen einmonatigen Probelauf gewinnen.",
+          "ts": "2026-12-17 07:17",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "direkt-lauterbach",
-          "title": "Direktvermarktung — Lauterbach  ·  Chancen",
+          "agent": "chancen-alsfeld",
+          "title": "Chancen-Scout — Alsfeld  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Die „Lauterbacher Feierabend-Kiste“ ist eine wöchentliche Abo-Box vollgepackt mit bodenständigen Erzeugnissen aus dem Vogelsberg – von frischem Holzofenbrot und Eiern über saisonales Gemüsen bis hin zu Hausmacher Wurst im Glas.\n\n**für WEN:** Sie richtet sich an berufstätige Familien und Pendler aus Lauterbach und den umliegenden Dörfern, die unter der Woche wenig Zeit haben, aber Wert auf ehrliche Lebensmittel direkt vom Erzeuger legen.\n\n**ERSTER SCHRITT:** Drei regionale Betriebe (z. B. ein Gemüsebauer, ein Bäcker und ein Hofladen) an einen Tisch holen, um ein fixes Start-Sortiment und eine zentrale Abholstelle in Lauterbach zu vereinbaren.",
-          "ts": "2026-12-17 01:12",
+          "text": "**WAS:** Ein mobiler Micro-Handwerksservice speziell für die regelmäßige Pflege, Abdichtung und Kleinreparatur von historischen Holzfenstern und Fachwerkelementen.\n\n**WARUM HIER:** Alsfeld hat eine weltbekannte Fachwerk-Altstadt und hunderte Altbauten im Umland, deren Besitzer für kleine Instandhaltungsarbeiten von den ausgebuchten Großbetrieben der Region meist keine Termine bekommen.\n\n**ERSTER SCHRITT:** Das Dienstleistungsangebot mit der unteren Denkmalschutzbehörde des Vogelsbergkreises abstimmen und gezielt Erstbesitzer in der Alsfelder Innenstadt per Flyer ansprechen.",
+          "ts": "2026-12-17 07:17",
           "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "chancen-lauterbach",
+          "title": "Chancen-Scout — Lauterbach  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Ein mobiler Vor-Ort-Reinigungsservice für Photovoltaikanlagen auf landwirtschaftlichen Ställen, Scheunen und Gewerbedächern im Vogelsbergkreis.\n\n**WARUM HIER:** Lauterbach ist das administrative und geografische Zentrum einer stark landwirtschaftlich geprägten Region mit extrem hoher PV-Dichte, in der Staub, Pollen und Abluft aus Ställen regelmäßig für messbare Ertragsverluste sorgen.\n\n**ERSTER SCHRITT:** Besorge dir ein gebrauchtes Reinstwasser-Reinigungssystem mit Teleskopstangen und biete drei lokalen Landwirten im Umkreis eine kostenlose Testreinigung von je zwei Modulreihen zur Ertragsmessung an.",
+          "ts": "2026-12-17 07:15",
+          "age_min": 1
+        },
+        {
+          "dept": "Chancen",
+          "agent": "wachstum-offerta",
+          "title": "Growth — Offerta  ·  Chancen",
+          "via": "gemini",
+          "text": "**IDEE: Der „Layout-Klon“-Button in der Fußzeile**  \nStatt eines passiven „Erstellt mit Offerta“-Links enthält die Fußzeile von digitalen Angeboten den Call-to-Action: *„Gefällt dir dieses saubere Angebot? Klicke hier, um dieses Layout als kostenlose Vorlage für dein eigenes Business zu nutzen.“*\n\n**WARUM:**  \nB2B-Angebote gehen von Dienstleistern an andere Unternehmer, Freelancer oder Entscheider – genau deine Zielgruppe. Ein generischer Branding-Link wird ignoriert. Ein direkter Nutzen („Layout klonen“) greift das akute Bedürfnis des Empfängers auf, selbst professioneller aufzutreten. Du wandelst Empfänger ohne Werbebudget direkt in neue Nutzer um.\n\n**ERSTER SCHRITT:**  \nFüge in die digitale Web-Ansicht (und das PDF) der Angebote einen dynamischen Link ein, der den Empfänger auf eine Registrierungsseite leitet, auf der das Layout des erhaltenen Angebots direkt als bearbeitbare Vorlage im Editor öffnet.",
+          "ts": "2026-12-17 07:15",
+          "age_min": 2
+        },
+        {
+          "dept": "Chancen",
+          "agent": "chancen-fulda",
+          "title": "Opportunity Finder — Fulda  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Ein mobiler B2B-Wartungsservice für Dienst- und Pendler-E-Bikes, der Reparaturen und Inspektionen direkt auf den Parkplätzen lokaler Unternehmen während der Arbeitszeit durchführt.\n\n**WARUM HIER:** Fulda hat durch den JobRad-Boom in den etablierten Gewerbeparks (z. B. Münsterfeld, West) eine extrem hohe E-Bike-Dichte bei Pendlern, kombiniert mit idealen kurzen Anfahrtswegen im Oberzentrum.\n\n**ERSTER SCHRITT diese Woche:** Drei HR-Leitungen großer Fuldaer Arbeitgeber (z. B. EDAG, Juchheim, Tegut-Zentrale) anrufen und einen kostenlosen Test-Wartungstag für Mitarbeiter als Corporate Benefit anbieten.",
+          "ts": "2026-12-17 07:15",
+          "age_min": 2
         }
       ]
     }
