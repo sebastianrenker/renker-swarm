@@ -1,7 +1,93 @@
 {
-  "updated": "2026-12-17 19:17 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-12-17 22:52 UTC",
+  "total_results": 4,
+  "total_depts": 2,
+  "active": [
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-alsfeld",
+      "title": "Vulkanregion-Tourismus — Alsfeld  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Das Erlebnis-Paket „Alsfelder Fachwerk-Zauber & Gaumenfreuden“ kombiniert eine erlebnisseiche Abendführung mit dem Alsfelder Nachtwächter und ein regionales 3-Gänge-Menü in einem historischen Fachwerk-Gasthaus.\n\n**fuer WEN:** Dieses Angebot richtet sich an Paare, Genusswanderer und Kulturinteressierte, die Geschichte hautnah erleben und mit kulinarischen Spezialitäten aus dem Vogelsberg verbinden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserem Buchungsportal Ihren Wunschtermin aus und sichern Sie sich Ihr digitales Ticket mit direkter Bestätigung.",
+      "ts": "2026-12-17 22:52",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-schotten",
+      "title": "Vulkanregion-Tourismus — Schotten  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Genieße eine entspannte Abend-Wanderung mit flauschigen Alpakas rund um den Hoherodskopf bei Schotten, gekrönt von einem regionalen Vulkan-Picknick bei Sonnenuntergang.\n\n**fuer WEN:** Perfekt für Paare, kleine Freundesgruppen und Naturliebhaber, die eine entschleunigende Auszeit und ein besonderes Naturerlebnis suchen.\n\n**ERSTER SCHRITT:** Wähle deinen Wunschtermin im Online-Kalender aus und sichere dir deinen Platz inklusive gepacktem Picknickkorb mit wenigen Klicks.",
+      "ts": "2026-12-17 22:51",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-schotten",
+      "title": "Direktvermarktung — Schotten  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Eine handfeste „Vulkan-Vesperkiste“ mit Schottener Bauernbrot, Vogelsberger Hausmacher Wurst, Hofkäse und Apfelsaft, die unkompliziert über einen gekühlten 24/7-Regio-Automaten an Ausflugs-Hotspots verkauft wird.\n\n**für WEN:** Für Tagesgäste und Wanderer aus dem Rhein-Main-Gebiet sowie Einheimische, die ehrliche, regionale Qualität ohne Supermarkt-Umweg schätzen.\n\n**ERSTER SCHRITT:** Drei lokale Betriebe aus der Umgebung (Metzger, Hofkäserei, Bäcker) an einen Tisch holen und eine Test-Kiste für das erste Ausflugs-Wochenende zusammenstellen.",
+      "ts": "2026-12-17 22:51",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-lauterbach",
+      "title": "Senioren-Alltagsdienste — Lauterbach  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS:** \nDer „Lauterbacher Dorfbegleiter“ ist ein verlässlicher, persönlicher Fahr- und Begleitdienst, der ältere Menschen aus den umliegenden Ortsteilen auf Augenhöhe zu Terminen, Einkäufen und sozialen Treffpunkten bringt.\n\n**WARUM HIER:** \nDurch die weiten Wege zwischen den verstreuten Ortsteilen Lauterbachs und die Lücken im öffentlichen Nahverkehr droht immobilen Senioren ohne eigene Fahrgelegenheit schleichend der Verlust ihrer selbstbestimmten Alltagsteilhabe.\n\n**ERSTER SCHRITT:** \nGemeinsam mit den örtlichen Ortsbeiräten und Kirchengemeinden werden die konkreten Bedarfe in den Dörfern erfasst und erste ehrenamtliche Begleitpersonen aus der Nachbarschaft gewonnen.",
+      "ts": "2026-12-17 22:48",
+      "age_min": 3
+    }
+  ],
+  "departments": [
+    {
+      "id": "Chancen",
+      "count": 3,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "tourismus-alsfeld",
+          "title": "Vulkanregion-Tourismus — Alsfeld  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Das Erlebnis-Paket „Alsfelder Fachwerk-Zauber & Gaumenfreuden“ kombiniert eine erlebnisseiche Abendführung mit dem Alsfelder Nachtwächter und ein regionales 3-Gänge-Menü in einem historischen Fachwerk-Gasthaus.\n\n**fuer WEN:** Dieses Angebot richtet sich an Paare, Genusswanderer und Kulturinteressierte, die Geschichte hautnah erleben und mit kulinarischen Spezialitäten aus dem Vogelsberg verbinden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserem Buchungsportal Ihren Wunschtermin aus und sichern Sie sich Ihr digitales Ticket mit direkter Bestätigung.",
+          "ts": "2026-12-17 22:52",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "tourismus-schotten",
+          "title": "Vulkanregion-Tourismus — Schotten  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Genieße eine entspannte Abend-Wanderung mit flauschigen Alpakas rund um den Hoherodskopf bei Schotten, gekrönt von einem regionalen Vulkan-Picknick bei Sonnenuntergang.\n\n**fuer WEN:** Perfekt für Paare, kleine Freundesgruppen und Naturliebhaber, die eine entschleunigende Auszeit und ein besonderes Naturerlebnis suchen.\n\n**ERSTER SCHRITT:** Wähle deinen Wunschtermin im Online-Kalender aus und sichere dir deinen Platz inklusive gepacktem Picknickkorb mit wenigen Klicks.",
+          "ts": "2026-12-17 22:51",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "direkt-schotten",
+          "title": "Direktvermarktung — Schotten  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Eine handfeste „Vulkan-Vesperkiste“ mit Schottener Bauernbrot, Vogelsberger Hausmacher Wurst, Hofkäse und Apfelsaft, die unkompliziert über einen gekühlten 24/7-Regio-Automaten an Ausflugs-Hotspots verkauft wird.\n\n**für WEN:** Für Tagesgäste und Wanderer aus dem Rhein-Main-Gebiet sowie Einheimische, die ehrliche, regionale Qualität ohne Supermarkt-Umweg schätzen.\n\n**ERSTER SCHRITT:** Drei lokale Betriebe aus der Umgebung (Metzger, Hofkäserei, Bäcker) an einen Tisch holen und eine Test-Kiste für das erste Ausflugs-Wochenende zusammenstellen.",
+          "ts": "2026-12-17 22:51",
+          "age_min": 0
+        }
+      ]
+    },
+    {
+      "id": "Kunden",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "senioren-lauterbach",
+          "title": "Senioren-Alltagsdienste — Lauterbach  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:** \nDer „Lauterbacher Dorfbegleiter“ ist ein verlässlicher, persönlicher Fahr- und Begleitdienst, der ältere Menschen aus den umliegenden Ortsteilen auf Augenhöhe zu Terminen, Einkäufen und sozialen Treffpunkten bringt.\n\n**WARUM HIER:** \nDurch die weiten Wege zwischen den verstreuten Ortsteilen Lauterbachs und die Lücken im öffentlichen Nahverkehr droht immobilen Senioren ohne eigene Fahrgelegenheit schleichend der Verlust ihrer selbstbestimmten Alltagsteilhabe.\n\n**ERSTER SCHRITT:** \nGemeinsam mit den örtlichen Ortsbeiräten und Kirchengemeinden werden die konkreten Bedarfe in den Dörfern erfasst und erste ehrenamtliche Begleitpersonen aus der Nachbarschaft gewonnen.",
+          "ts": "2026-12-17 22:48",
+          "age_min": 3
+        }
+      ]
+    }
+  ]
 }
