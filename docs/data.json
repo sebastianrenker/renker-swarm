@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T07:17Z",
+  "updated": "2026-12-17T14:26Z",
   "agents_total": 162,
-  "worked": 5,
+  "worked": 1,
   "departments": [
     {
       "id": "Kommando",
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Die „Vogelsberger Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit saisonalem Gemüse, Alsfelder Kartoffeln, Eiern und ehrlicher Hausmacher-Wurst direkt von Erzeugern aus dem Umland, flexibel abholbereit an einer zentralen Station in Alsfeld. **fuer WEN:** Für berufstätige Pendler und Familien aus der Region, die Wert auf frische, heimische Lebe",
+        "text": "**Betriebstyp:** Ein lokaler **Heizung- und Sanitärbetrieb (SHK)** in Lauterbach. **Ansprache-Idee:** „Hallo [Name], wer in Lauterbach sein Bad renovieren oder auf eine moderne Heizung umsteigen will, sucht heute zuerst auf dem Smartphone – lassen Sie uns dafür sorgen, dass diese lukrativen Aufträge aus der Region direkt bei Ihnen landen und nicht beim Mitbe",
         "age_min": 0
       }
     },
@@ -62,9 +62,9 @@
       "name": "Opportunity Finder — Fulda",
       "dept": "Chancen",
       "iv": 360,
-      "out": "**WAS:** Ein mobiler B2B-Wartungsservice für Dienst- und Pendler-E-Bikes, der Reparaturen und Inspektionen direkt auf den Parkplätzen lokaler Unternehmen während der Arbeitszeit durchführt. **WARUM HIER:** Fulda hat durc",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "recherche-wettbewerb",
@@ -107,9 +107,9 @@
       "name": "Growth — Offerta",
       "dept": "Chancen",
       "iv": 720,
-      "out": "**IDEE: Der „Layout-Klon“-Button in der Fußzeile** Statt eines passiven „Erstellt mit Offerta“-Links enthält die Fußzeile von digitalen Angeboten den Call-to-Action: *„Gefällt dir dieses saubere Angebot? Klicke hier, um ",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "biz-offerta",
@@ -161,18 +161,18 @@
       "name": "Chancen-Scout — Lauterbach",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler Vor-Ort-Reinigungsservice für Photovoltaikanlagen auf landwirtschaftlichen Ställen, Scheunen und Gewerbedächern im Vogelsbergkreis. **WARUM HIER:** Lauterbach ist das administrative und geografische ",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-lauterbach",
       "name": "Handwerk-Sichtbarkeit — Lauterbach",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein lokaler **Heizung- und Sanitärbetrieb (SHK)** in Lauterbach. **Ansprache-Idee:** „Hallo [Name], wer in Lauterbach sein Bad renovieren oder auf eine moderne Heizung umsteigen will, sucht heute zuerst ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-lauterbach",
@@ -206,9 +206,9 @@
       "name": "Chancen-Scout — Alsfeld",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler Micro-Handwerksservice speziell für die regelmäßige Pflege, Abdichtung und Kleinreparatur von historischen Holzfenstern und Fachwerkelementen. **WARUM HIER:** Alsfeld hat eine weltbekannte Fachwerk-A",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-alsfeld",
@@ -224,9 +224,9 @@
       "name": "Direktvermarktung — Alsfeld",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Vogelsberger Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit saisonalem Gemüse, Alsfelder Kartoffeln, Eiern und ehrlicher Hausmacher-Wurst direkt von Erzeugern aus dem Umland, flexibel abholbereit an ",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-alsfeld",
@@ -1499,49 +1499,17 @@
     }
   ],
   "budget": {
-    "used": 7,
+    "used": 8,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "direkt-alsfeld",
+      "agent": "handwerk-lauterbach",
       "via": "gemini",
-      "text": "**WAS:** Die „Vogelsberger Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit saisonalem Gemüse, Alsfelder Kartoffeln, Eiern und ehrlicher Hausmacher-Wurst direkt von Erzeugern aus dem Umland, flexibel abholbereit an einer zentralen Station in Alsfeld. **fuer WEN:** Für berufstätige Pendler und Familien aus der Region, die Wert auf frische, heimische Lebe",
-      "ts": "2026-12-17 07:17",
+      "text": "**Betriebstyp:** Ein lokaler **Heizung- und Sanitärbetrieb (SHK)** in Lauterbach. **Ansprache-Idee:** „Hallo [Name], wer in Lauterbach sein Bad renovieren oder auf eine moderne Heizung umsteigen will, sucht heute zuerst auf dem Smartphone – lassen Sie uns dafür sorgen, dass diese lukrativen Aufträge aus der Region direkt bei Ihnen landen und nicht beim Mitbe",
+      "ts": "2026-12-17 14:26",
       "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-alsfeld",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler Micro-Handwerksservice speziell für die regelmäßige Pflege, Abdichtung und Kleinreparatur von historischen Holzfenstern und Fachwerkelementen. **WARUM HIER:** Alsfeld hat eine weltbekannte Fachwerk-Altstadt und hunderte Altbauten im Umland, deren Besitzer für kleine Instandhaltungsarbeiten von den ausgebuchten Großbetrieben der Region me",
-      "ts": "2026-12-17 07:17",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-lauterbach",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler Vor-Ort-Reinigungsservice für Photovoltaikanlagen auf landwirtschaftlichen Ställen, Scheunen und Gewerbedächern im Vogelsbergkreis. **WARUM HIER:** Lauterbach ist das administrative und geografische Zentrum einer stark landwirtschaftlich geprägten Region mit extrem hoher PV-Dichte, in der Staub, Pollen und Abluft aus Ställen regelmäßig f",
-      "ts": "2026-12-17 07:15",
-      "age_min": 1
-    },
-    {
-      "dept": "Chancen",
-      "agent": "wachstum-offerta",
-      "via": "gemini",
-      "text": "**IDEE: Der „Layout-Klon“-Button in der Fußzeile** Statt eines passiven „Erstellt mit Offerta“-Links enthält die Fußzeile von digitalen Angeboten den Call-to-Action: *„Gefällt dir dieses saubere Angebot? Klicke hier, um dieses Layout als kostenlose Vorlage für dein eigenes Business zu nutzen.“* **WARUM:** B2B-Angebote gehen von Dienstleistern an andere Unter",
-      "ts": "2026-12-17 07:15",
-      "age_min": 2
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-fulda",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler B2B-Wartungsservice für Dienst- und Pendler-E-Bikes, der Reparaturen und Inspektionen direkt auf den Parkplätzen lokaler Unternehmen während der Arbeitszeit durchführt. **WARUM HIER:** Fulda hat durch den JobRad-Boom in den etablierten Gewerbeparks (z. B. Münsterfeld, West) eine extrem hohe E-Bike-Dichte bei Pendlern, kombiniert mit idea",
-      "ts": "2026-12-17 07:15",
-      "age_min": 2
     }
   ]
 }
