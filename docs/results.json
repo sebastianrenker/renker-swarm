@@ -1,126 +1,48 @@
 {
-  "updated": "2026-12-16 19:49 UTC",
-  "total_results": 5,
-  "total_depts": 5,
+  "updated": "2026-12-17 01:13 UTC",
+  "total_results": 2,
+  "total_depts": 1,
   "active": [
     {
-      "dept": "Finanzen",
-      "agent": "finanzen-check",
-      "title": "Treasurer — Zahlen-Check  ·  Finanzen",
+      "dept": "Chancen",
+      "agent": "tourismus-lauterbach",
+      "title": "Vulkanregion-Tourismus — Lauterbach  ·  Chancen",
       "via": "gemini",
-      "text": "Als vorsichtiger Treasurer empfehle ich Ihnen dringend, vor dem Verkaufsstart diese drei Punkte zu klären:\n\n1. **Gewerbeanmeldung & Umsatzsteuer (§ 19 UStG):** Sie müssen Ihr Gewerbe offiziell angemeldet haben und entscheidungssicher festlegen, ob Sie die Kleinunternehmerregelung nach § 19 UStG nutzen oder zur Regelbesteuerung optieren, damit Ihre Rechnungen vom ersten Tag an finanzamtskonform sind.\n2. **Ehrliche Preiskalkulation & Deckungsbeitrag:** Der Paketpreis muss lückenlos kalkuliert sein, um neben den reinen Material- und Arbeitskosten auch Puffer für Gewährleistung, Ihre eigene Marge und spätere Steuern sicher abzudecken.\n3. **Rechtssicherer Marktauftritt (Impressum, AGB & DSGVO):** Ihre Vertriebskanäle benötigen vor dem ersten Kundenkontakt ein vollständig konformes Impressum, AGB mit klaren Haftungsregeln sowie eine DSGVO-konforme Datenschutzerklärung, um teure Abmahnungen zu vermeiden.",
-      "ts": "2026-12-16 19:49",
+      "text": "**WAS:** Das Erlebnis-Paket „Lauterbacher Strolche-Genuss“ kombiniert eine digitale Altstadt-Rallye auf den Spuren des berühmten Strumpfes mit einer Verkostung regionaler Bierspezialitäten und einem Picknick-Korb voller Vogelsberger Leckereien.\n\n**fuer WEN:** Dieses Angebot richtet sich an Genusswanderer, Paare und kleine Gruppen, die die historische Kreisstadt aktiv, flexibel und kulinarisch entdecken möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Website Ihren Wunschtermin aus, buchen Sie das Paket online und erhalten Sie den Zugangscode für die App sowie Ihren Picknick-Gutschein direkt aufs Smartphone.",
+      "ts": "2026-12-17 01:13",
       "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "kunden-faq",
-      "title": "Support Agent — FAQ-Bausteine  ·  Kunden",
-      "via": "gemini",
-      "text": "Hier sind 3 praxisnahe FAQs für Offerta:\n\n**1. Was genau ist in der kostenlosen Version enthalten?**\nMit dem kostenlosen Paket kannst du jeden Monat bis zu 3 Angebote erstellen und als PDF herunterladen. Wenn du mehr Angebote brauchst, dein eigenes Firmenlogo einbinden oder Vorlagen nutzen möchtest, kannst du jederzeit auf den Pro-Tarif wechseln.\n\n**2. Kann ich das Design der Angebote an mein Unternehmen anpassen?**\nJa. Ab dem Pro-Tarif kannst du dein Logo hochladen und Farben sowie Schriftarten an dein Corporate Design anpassen. In der kostenlosen Version nutzt du ein klares, neutrales Standard-Layout.\n\n**3. Wie kommt das fertige Angebot zu meinem Kunden?**\nDu hast zwei Möglichkeiten: Du kannst das Angebot direkt als PDF herunterladen und selbst per E-Mail verschicken. Oder du nutzt unseren Link-Versand – damit kann dein Kunde das Angebot direkt im Browser ansehen und per Klick digital annehmen.",
-      "ts": "2026-12-16 19:48",
-      "age_min": 0
-    },
-    {
-      "dept": "Bau",
-      "agent": "bau-landing-copy",
-      "title": "Web Designer — Landing-Texte  ·  Bau",
-      "via": "gemini",
-      "text": "**Mehr Kunden aus dem Vogelsberg. Ganz ohne Werbestress.**\n\nWir machen deinen Handwerksbetrieb im Internet genau dort sichtbar, wo deine Kunden suchen. So sicherst du dir mühelos die besten Aufträge direkt aus deiner Region.\n\n[ **Jetzt Sichtbarkeit kostenlos prüfen** ]",
-      "ts": "2026-12-16 19:47",
-      "age_min": 1
-    },
-    {
-      "dept": "Recherche",
-      "agent": "recherche-wettbewerb",
-      "title": "Researcher — Wettbewerb & Preise  ·  Recherche",
-      "via": "gemini",
-      "text": "Hier ist eine strukturierte Preispositionierung für ein Digital-Sichtbarkeits-Paket im deutschsprachigen Handwerkssektor (DACH-Raum). \n\nDie Preise beziehen sich auf die **einmaligen Einrichtungskosten** (exkl. laufender Server-/Wartungsgebühren oder Werbebudget).\n\n---\n\n### Paket-Strukturierung und Preispunkte\n\n#### Paket 1: „Basis-Sichtbarkeit“ (Entry Level)\n*   **Preisspanne:** 1.500 € – 2.500 € (einmalig)\n*   **Begründung:** Dieses Paket deckt das digitale Minimum ab (One-Pager/Kompakt-Website, Google Business Profile-Einrichtung, einfaches Kontaktformular), um bei lokalen Suchanfragen überhaupt auffindbar zu sein und das finanzielle Risiko für digital-skeptische Kleinbetriebe gering zu halten.\n\n#### Paket 2: „Regionale Marktpräsenz“ (Standard / Sweet Spot)\n*   **Preisspanne:** 3.000 € – 5.000 € (einmalig)\n*   **Begründung:** Es richtet sich an etablierte Betriebe, die sich durch eine mehrseitige Website, optimiertes Local-SEO und interaktive Angebots-Funnels aktiv von der lokalen Konkurrenz abheben und qualifizierte Kundenanfragen vorfiltern wollen.\n\n#### Paket 3: „Marktführer & Recruiting“ (Premium)\n*   **Preisspanne:** 6.000 € – 9.500 € (einmalig)\n*   **Begründung:** Ausgerichtet auf wachsende Betriebe mit Zielrichtung Fachkräftegewinnung und Auslastungssteuerung, beinhaltet dieses Paket individuelle Karriereseiten, automatisierte Bewertungs-Systeme und erweiterte Funnel-Logiken zur Vorqualifizierung von Aufträgen.\n\n---\n\n### Deklarierte Annahmen (Fakt vs. Vermutung)\n\n1.  **Annahme zur Dienstleister-Struktur:** Es wird angenommen, dass der Anbietende mit standardisierten Vorlagen (Templates) und effizienten Prozessen arbeitet; bei komplett individueller Software-Entwicklung oder Agentur-Overhead lägen die Preise 50–100 % höher. *(Vermutung basiert auf Marktbeobachtung)*\n2.  **Annahme zum Content-Zulauf:** Es wird davon ausgegangen, dass Bild- und Textmaterial teilweise vom Handwerker beigestellt oder durch KI-gestützte Standard-Texte ergänzt wird. Professionelle Fotoshootings vor Ort sind in diesen Spannen **nicht** enthalten. *(Faktische Preiskomponente)*\n3.  **Annahme zu laufenden Kosten:** Es wird angenommen, dass zusätzlich monatliche Hosting- und Wartungsgebühren (ca. 50 € bis 200 €/Monat) anfallen, die hier nicht eingerechnet sind. *(Branchenüblicher Standard)*\n4.  **Marktregion:** Die Spannen orientieren sich am Preisniveau im DACH-Raum (Deutschland, Österreich, Schweiz) für das Segment kleine und mittlere Unternehmen (KMU). *(Kontext-Annahme)*",
-      "ts": "2026-12-16 19:47",
-      "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-vogelsberg",
-      "title": "Opportunity Finder — Vogelsberg  ·  Chancen",
+      "agent": "direkt-lauterbach",
+      "title": "Direktvermarktung — Lauterbach  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nEin mobiler Mikro-Handwerker- und Alltagsservice, der Kleinstreparaturen, einfache Gartenarbeiten und Technik-Einrichtungen für Senioren übernimmt sowie den Reinigungs- und Übergabeservice für lokale Ferienwohnungen abdeckt.\n\n**WARUM HIER:** \nIm Vogelsbergkreis leben viele ältere Eigenheimbesitzer in abgelegenen Orten, für die ausgebuchte Fachbetriebe wegen 30-Minuten-Jobs (wie Siphon tauschen oder Lampe anbringen) gar nicht mehr ausrücken.\n\n**ERSTER SCHRITT diese Woche:** \nEinen einfachen Aushang mit Leistungsübersicht und Telefonnummer gestalten und an den Schwarzen Brettern der Bäckereien/Supermärkte in 2–3 Nachbardörfern aufhängen sowie in lokalen Facebook-Gruppen posten.",
-      "ts": "2026-12-16 19:45",
-      "age_min": 3
+      "text": "**WAS:** Die „Lauterbacher Feierabend-Kiste“ ist eine wöchentliche Abo-Box vollgepackt mit bodenständigen Erzeugnissen aus dem Vogelsberg – von frischem Holzofenbrot und Eiern über saisonales Gemüsen bis hin zu Hausmacher Wurst im Glas.\n\n**für WEN:** Sie richtet sich an berufstätige Familien und Pendler aus Lauterbach und den umliegenden Dörfern, die unter der Woche wenig Zeit haben, aber Wert auf ehrliche Lebensmittel direkt vom Erzeuger legen.\n\n**ERSTER SCHRITT:** Drei regionale Betriebe (z. B. ein Gemüsebauer, ein Bäcker und ein Hofladen) an einen Tisch holen, um ein fixes Start-Sortiment und eine zentrale Abholstelle in Lauterbach zu vereinbaren.",
+      "ts": "2026-12-17 01:12",
+      "age_min": 0
     }
   ],
   "departments": [
     {
       "id": "Chancen",
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "dept": "Chancen",
-          "agent": "chancen-vogelsberg",
-          "title": "Opportunity Finder — Vogelsberg  ·  Chancen",
+          "agent": "tourismus-lauterbach",
+          "title": "Vulkanregion-Tourismus — Lauterbach  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nEin mobiler Mikro-Handwerker- und Alltagsservice, der Kleinstreparaturen, einfache Gartenarbeiten und Technik-Einrichtungen für Senioren übernimmt sowie den Reinigungs- und Übergabeservice für lokale Ferienwohnungen abdeckt.\n\n**WARUM HIER:** \nIm Vogelsbergkreis leben viele ältere Eigenheimbesitzer in abgelegenen Orten, für die ausgebuchte Fachbetriebe wegen 30-Minuten-Jobs (wie Siphon tauschen oder Lampe anbringen) gar nicht mehr ausrücken.\n\n**ERSTER SCHRITT diese Woche:** \nEinen einfachen Aushang mit Leistungsübersicht und Telefonnummer gestalten und an den Schwarzen Brettern der Bäckereien/Supermärkte in 2–3 Nachbardörfern aufhängen sowie in lokalen Facebook-Gruppen posten.",
-          "ts": "2026-12-16 19:45",
-          "age_min": 3
-        }
-      ]
-    },
-    {
-      "id": "Recherche",
-      "count": 1,
-      "items": [
-        {
-          "dept": "Recherche",
-          "agent": "recherche-wettbewerb",
-          "title": "Researcher — Wettbewerb & Preise  ·  Recherche",
-          "via": "gemini",
-          "text": "Hier ist eine strukturierte Preispositionierung für ein Digital-Sichtbarkeits-Paket im deutschsprachigen Handwerkssektor (DACH-Raum). \n\nDie Preise beziehen sich auf die **einmaligen Einrichtungskosten** (exkl. laufender Server-/Wartungsgebühren oder Werbebudget).\n\n---\n\n### Paket-Strukturierung und Preispunkte\n\n#### Paket 1: „Basis-Sichtbarkeit“ (Entry Level)\n*   **Preisspanne:** 1.500 € – 2.500 € (einmalig)\n*   **Begründung:** Dieses Paket deckt das digitale Minimum ab (One-Pager/Kompakt-Website, Google Business Profile-Einrichtung, einfaches Kontaktformular), um bei lokalen Suchanfragen überhaupt auffindbar zu sein und das finanzielle Risiko für digital-skeptische Kleinbetriebe gering zu halten.\n\n#### Paket 2: „Regionale Marktpräsenz“ (Standard / Sweet Spot)\n*   **Preisspanne:** 3.000 € – 5.000 € (einmalig)\n*   **Begründung:** Es richtet sich an etablierte Betriebe, die sich durch eine mehrseitige Website, optimiertes Local-SEO und interaktive Angebots-Funnels aktiv von der lokalen Konkurrenz abheben und qualifizierte Kundenanfragen vorfiltern wollen.\n\n#### Paket 3: „Marktführer & Recruiting“ (Premium)\n*   **Preisspanne:** 6.000 € – 9.500 € (einmalig)\n*   **Begründung:** Ausgerichtet auf wachsende Betriebe mit Zielrichtung Fachkräftegewinnung und Auslastungssteuerung, beinhaltet dieses Paket individuelle Karriereseiten, automatisierte Bewertungs-Systeme und erweiterte Funnel-Logiken zur Vorqualifizierung von Aufträgen.\n\n---\n\n### Deklarierte Annahmen (Fakt vs. Vermutung)\n\n1.  **Annahme zur Dienstleister-Struktur:** Es wird angenommen, dass der Anbietende mit standardisierten Vorlagen (Templates) und effizienten Prozessen arbeitet; bei komplett individueller Software-Entwicklung oder Agentur-Overhead lägen die Preise 50–100 % höher. *(Vermutung basiert auf Marktbeobachtung)*\n2.  **Annahme zum Content-Zulauf:** Es wird davon ausgegangen, dass Bild- und Textmaterial teilweise vom Handwerker beigestellt oder durch KI-gestützte Standard-Texte ergänzt wird. Professionelle Fotoshootings vor Ort sind in diesen Spannen **nicht** enthalten. *(Faktische Preiskomponente)*\n3.  **Annahme zu laufenden Kosten:** Es wird angenommen, dass zusätzlich monatliche Hosting- und Wartungsgebühren (ca. 50 € bis 200 €/Monat) anfallen, die hier nicht eingerechnet sind. *(Branchenüblicher Standard)*\n4.  **Marktregion:** Die Spannen orientieren sich am Preisniveau im DACH-Raum (Deutschland, Österreich, Schweiz) für das Segment kleine und mittlere Unternehmen (KMU). *(Kontext-Annahme)*",
-          "ts": "2026-12-16 19:47",
-          "age_min": 1
-        }
-      ]
-    },
-    {
-      "id": "Kunden",
-      "count": 1,
-      "items": [
-        {
-          "dept": "Kunden",
-          "agent": "kunden-faq",
-          "title": "Support Agent — FAQ-Bausteine  ·  Kunden",
-          "via": "gemini",
-          "text": "Hier sind 3 praxisnahe FAQs für Offerta:\n\n**1. Was genau ist in der kostenlosen Version enthalten?**\nMit dem kostenlosen Paket kannst du jeden Monat bis zu 3 Angebote erstellen und als PDF herunterladen. Wenn du mehr Angebote brauchst, dein eigenes Firmenlogo einbinden oder Vorlagen nutzen möchtest, kannst du jederzeit auf den Pro-Tarif wechseln.\n\n**2. Kann ich das Design der Angebote an mein Unternehmen anpassen?**\nJa. Ab dem Pro-Tarif kannst du dein Logo hochladen und Farben sowie Schriftarten an dein Corporate Design anpassen. In der kostenlosen Version nutzt du ein klares, neutrales Standard-Layout.\n\n**3. Wie kommt das fertige Angebot zu meinem Kunden?**\nDu hast zwei Möglichkeiten: Du kannst das Angebot direkt als PDF herunterladen und selbst per E-Mail verschicken. Oder du nutzt unseren Link-Versand – damit kann dein Kunde das Angebot direkt im Browser ansehen und per Klick digital annehmen.",
-          "ts": "2026-12-16 19:48",
+          "text": "**WAS:** Das Erlebnis-Paket „Lauterbacher Strolche-Genuss“ kombiniert eine digitale Altstadt-Rallye auf den Spuren des berühmten Strumpfes mit einer Verkostung regionaler Bierspezialitäten und einem Picknick-Korb voller Vogelsberger Leckereien.\n\n**fuer WEN:** Dieses Angebot richtet sich an Genusswanderer, Paare und kleine Gruppen, die die historische Kreisstadt aktiv, flexibel und kulinarisch entdecken möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Website Ihren Wunschtermin aus, buchen Sie das Paket online und erhalten Sie den Zugangscode für die App sowie Ihren Picknick-Gutschein direkt aufs Smartphone.",
+          "ts": "2026-12-17 01:13",
           "age_min": 0
-        }
-      ]
-    },
-    {
-      "id": "Bau",
-      "count": 1,
-      "items": [
+        },
         {
-          "dept": "Bau",
-          "agent": "bau-landing-copy",
-          "title": "Web Designer — Landing-Texte  ·  Bau",
+          "dept": "Chancen",
+          "agent": "direkt-lauterbach",
+          "title": "Direktvermarktung — Lauterbach  ·  Chancen",
           "via": "gemini",
-          "text": "**Mehr Kunden aus dem Vogelsberg. Ganz ohne Werbestress.**\n\nWir machen deinen Handwerksbetrieb im Internet genau dort sichtbar, wo deine Kunden suchen. So sicherst du dir mühelos die besten Aufträge direkt aus deiner Region.\n\n[ **Jetzt Sichtbarkeit kostenlos prüfen** ]",
-          "ts": "2026-12-16 19:47",
-          "age_min": 1
-        }
-      ]
-    },
-    {
-      "id": "Finanzen",
-      "count": 1,
-      "items": [
-        {
-          "dept": "Finanzen",
-          "agent": "finanzen-check",
-          "title": "Treasurer — Zahlen-Check  ·  Finanzen",
-          "via": "gemini",
-          "text": "Als vorsichtiger Treasurer empfehle ich Ihnen dringend, vor dem Verkaufsstart diese drei Punkte zu klären:\n\n1. **Gewerbeanmeldung & Umsatzsteuer (§ 19 UStG):** Sie müssen Ihr Gewerbe offiziell angemeldet haben und entscheidungssicher festlegen, ob Sie die Kleinunternehmerregelung nach § 19 UStG nutzen oder zur Regelbesteuerung optieren, damit Ihre Rechnungen vom ersten Tag an finanzamtskonform sind.\n2. **Ehrliche Preiskalkulation & Deckungsbeitrag:** Der Paketpreis muss lückenlos kalkuliert sein, um neben den reinen Material- und Arbeitskosten auch Puffer für Gewährleistung, Ihre eigene Marge und spätere Steuern sicher abzudecken.\n3. **Rechtssicherer Marktauftritt (Impressum, AGB & DSGVO):** Ihre Vertriebskanäle benötigen vor dem ersten Kundenkontakt ein vollständig konformes Impressum, AGB mit klaren Haftungsregeln sowie eine DSGVO-konforme Datenschutzerklärung, um teure Abmahnungen zu vermeiden.",
-          "ts": "2026-12-16 19:49",
+          "text": "**WAS:** Die „Lauterbacher Feierabend-Kiste“ ist eine wöchentliche Abo-Box vollgepackt mit bodenständigen Erzeugnissen aus dem Vogelsberg – von frischem Holzofenbrot und Eiern über saisonales Gemüsen bis hin zu Hausmacher Wurst im Glas.\n\n**für WEN:** Sie richtet sich an berufstätige Familien und Pendler aus Lauterbach und den umliegenden Dörfern, die unter der Woche wenig Zeit haben, aber Wert auf ehrliche Lebensmittel direkt vom Erzeuger legen.\n\n**ERSTER SCHRITT:** Drei regionale Betriebe (z. B. ein Gemüsebauer, ein Bäcker und ein Hofladen) an einen Tisch holen, um ein fixes Start-Sortiment und eine zentrale Abholstelle in Lauterbach zu vereinbaren.",
+          "ts": "2026-12-17 01:12",
           "age_min": 0
         }
       ]

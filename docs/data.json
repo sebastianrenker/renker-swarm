@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T19:49Z",
+  "updated": "2026-12-17T01:13Z",
   "agents_total": 162,
-  "worked": 5,
+  "worked": 2,
   "departments": [
     {
       "id": "Kommando",
@@ -13,45 +13,29 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Ein mobiler Mikro-Handwerker- und Alltagsservice, der Kleinstreparaturen, einfache Gartenarbeiten und Technik-Einrichtungen für Senioren übernimmt sowie den Reinigungs- und Übergabeservice für lokale Ferienwohnungen abdeckt. **WARUM HIER:** Im Vogelsbergkreis leben viele ältere Eigenheimbesitzer in abgelegenen Orten, für die ausgebuchte Fachbetriebe",
-        "age_min": 3
+        "text": "**WAS:** Das Erlebnis-Paket „Lauterbacher Strolche-Genuss“ kombiniert eine digitale Altstadt-Rallye auf den Spuren des berühmten Strumpfes mit einer Verkostung regionaler Bierspezialitäten und einem Picknick-Korb voller Vogelsberger Leckereien. **fuer WEN:** Dieses Angebot richtet sich an Genusswanderer, Paare und kleine Gruppen, die die historische Kreissta",
+        "age_min": 0
       }
     },
     {
       "id": "Recherche",
       "count": 1,
-      "latest": {
-        "via": "gemini",
-        "text": "Hier ist eine strukturierte Preispositionierung für ein Digital-Sichtbarkeits-Paket im deutschsprachigen Handwerkssektor (DACH-Raum). Die Preise beziehen sich auf die **einmaligen Einrichtungskosten** (exkl. laufender Server-/Wartungsgebühren oder Werbebudget). --- ### Paket-Strukturierung und Preispunkte #### Paket 1: „Basis-Sichtbarkeit“ (Entry Level) * **",
-        "age_min": 1
-      }
+      "latest": null
     },
     {
       "id": "Bau",
       "count": 1,
-      "latest": {
-        "via": "gemini",
-        "text": "**Mehr Kunden aus dem Vogelsberg. Ganz ohne Werbestress.** Wir machen deinen Handwerksbetrieb im Internet genau dort sichtbar, wo deine Kunden suchen. So sicherst du dir mühelos die besten Aufträge direkt aus deiner Region. [ **Jetzt Sichtbarkeit kostenlos prüfen** ]",
-        "age_min": 1
-      }
+      "latest": null
     },
     {
       "id": "Kunden",
       "count": 32,
-      "latest": {
-        "via": "gemini",
-        "text": "Hier sind 3 praxisnahe FAQs für Offerta: **1. Was genau ist in der kostenlosen Version enthalten?** Mit dem kostenlosen Paket kannst du jeden Monat bis zu 3 Angebote erstellen und als PDF herunterladen. Wenn du mehr Angebote brauchst, dein eigenes Firmenlogo einbinden oder Vorlagen nutzen möchtest, kannst du jederzeit auf den Pro-Tarif wechseln. **2. Kann ic",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Finanzen",
       "count": 1,
-      "latest": {
-        "via": "gemini",
-        "text": "Als vorsichtiger Treasurer empfehle ich Ihnen dringend, vor dem Verkaufsstart diese drei Punkte zu klären: 1. **Gewerbeanmeldung & Umsatzsteuer (§ 19 UStG):** Sie müssen Ihr Gewerbe offiziell angemeldet haben und entscheidungssicher festlegen, ob Sie die Kleinunternehmerregelung nach § 19 UStG nutzen oder zur Regelbesteuerung optieren, damit Ihre Rechnungen ",
-        "age_min": 0
-      }
+      "latest": null
     }
   ],
   "agents": [
@@ -69,9 +53,9 @@
       "name": "Opportunity Finder — Vogelsberg",
       "dept": "Chancen",
       "iv": 360,
-      "out": "**WAS:** Ein mobiler Mikro-Handwerker- und Alltagsservice, der Kleinstreparaturen, einfache Gartenarbeiten und Technik-Einrichtungen für Senioren übernimmt sowie den Reinigungs- und Übergabeservice für lokale Ferienwohnu",
-      "via": "gemini",
-      "age_min": 3
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-fulda",
@@ -87,36 +71,36 @@
       "name": "Researcher — Wettbewerb & Preise",
       "dept": "Recherche",
       "iv": 480,
-      "out": "Hier ist eine strukturierte Preispositionierung für ein Digital-Sichtbarkeits-Paket im deutschsprachigen Handwerkssektor (DACH-Raum). Die Preise beziehen sich auf die **einmaligen Einrichtungskosten** (exkl. laufender Se",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "bau-landing-copy",
       "name": "Web Designer — Landing-Texte",
       "dept": "Bau",
       "iv": 600,
-      "out": "**Mehr Kunden aus dem Vogelsberg. Ganz ohne Werbestress.** Wir machen deinen Handwerksbetrieb im Internet genau dort sichtbar, wo deine Kunden suchen. So sicherst du dir mühelos die besten Aufträge direkt aus deiner Regi",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "kunden-faq",
       "name": "Support Agent — FAQ-Bausteine",
       "dept": "Kunden",
       "iv": 720,
-      "out": "Hier sind 3 praxisnahe FAQs für Offerta: **1. Was genau ist in der kostenlosen Version enthalten?** Mit dem kostenlosen Paket kannst du jeden Monat bis zu 3 Angebote erstellen und als PDF herunterladen. Wenn du mehr Ange",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "finanzen-check",
       "name": "Treasurer — Zahlen-Check",
       "dept": "Finanzen",
       "iv": 1440,
-      "out": "Als vorsichtiger Treasurer empfehle ich Ihnen dringend, vor dem Verkaufsstart diese drei Punkte zu klären: 1. **Gewerbeanmeldung & Umsatzsteuer (§ 19 UStG):** Sie müssen Ihr Gewerbe offiziell angemeldet haben und entsche",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "wachstum-offerta",
@@ -195,18 +179,18 @@
       "name": "Direktvermarktung — Lauterbach",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Lauterbacher Feierabend-Kiste“ ist eine wöchentliche Abo-Box vollgepackt mit bodenständigen Erzeugnissen aus dem Vogelsberg – von frischem Holzofenbrot und Eiern über saisonales Gemüsen bis hin zu Hausmache",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-lauterbach",
       "name": "Vulkanregion-Tourismus — Lauterbach",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Das Erlebnis-Paket „Lauterbacher Strolche-Genuss“ kombiniert eine digitale Altstadt-Rallye auf den Spuren des berühmten Strumpfes mit einer Verkostung regionaler Bierspezialitäten und einem Picknick-Korb voller ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-lauterbach",
@@ -1515,49 +1499,25 @@
     }
   ],
   "budget": {
-    "used": 8,
+    "used": 2,
     "cap": 600
   },
   "recent": [
     {
-      "dept": "Finanzen",
-      "agent": "finanzen-check",
+      "dept": "Chancen",
+      "agent": "tourismus-lauterbach",
       "via": "gemini",
-      "text": "Als vorsichtiger Treasurer empfehle ich Ihnen dringend, vor dem Verkaufsstart diese drei Punkte zu klären: 1. **Gewerbeanmeldung & Umsatzsteuer (§ 19 UStG):** Sie müssen Ihr Gewerbe offiziell angemeldet haben und entscheidungssicher festlegen, ob Sie die Kleinunternehmerregelung nach § 19 UStG nutzen oder zur Regelbesteuerung optieren, damit Ihre Rechnungen ",
-      "ts": "2026-12-16 19:49",
+      "text": "**WAS:** Das Erlebnis-Paket „Lauterbacher Strolche-Genuss“ kombiniert eine digitale Altstadt-Rallye auf den Spuren des berühmten Strumpfes mit einer Verkostung regionaler Bierspezialitäten und einem Picknick-Korb voller Vogelsberger Leckereien. **fuer WEN:** Dieses Angebot richtet sich an Genusswanderer, Paare und kleine Gruppen, die die historische Kreissta",
+      "ts": "2026-12-17 01:13",
       "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "kunden-faq",
-      "via": "gemini",
-      "text": "Hier sind 3 praxisnahe FAQs für Offerta: **1. Was genau ist in der kostenlosen Version enthalten?** Mit dem kostenlosen Paket kannst du jeden Monat bis zu 3 Angebote erstellen und als PDF herunterladen. Wenn du mehr Angebote brauchst, dein eigenes Firmenlogo einbinden oder Vorlagen nutzen möchtest, kannst du jederzeit auf den Pro-Tarif wechseln. **2. Kann ic",
-      "ts": "2026-12-16 19:48",
-      "age_min": 0
-    },
-    {
-      "dept": "Bau",
-      "agent": "bau-landing-copy",
-      "via": "gemini",
-      "text": "**Mehr Kunden aus dem Vogelsberg. Ganz ohne Werbestress.** Wir machen deinen Handwerksbetrieb im Internet genau dort sichtbar, wo deine Kunden suchen. So sicherst du dir mühelos die besten Aufträge direkt aus deiner Region. [ **Jetzt Sichtbarkeit kostenlos prüfen** ]",
-      "ts": "2026-12-16 19:47",
-      "age_min": 1
-    },
-    {
-      "dept": "Recherche",
-      "agent": "recherche-wettbewerb",
-      "via": "gemini",
-      "text": "Hier ist eine strukturierte Preispositionierung für ein Digital-Sichtbarkeits-Paket im deutschsprachigen Handwerkssektor (DACH-Raum). Die Preise beziehen sich auf die **einmaligen Einrichtungskosten** (exkl. laufender Server-/Wartungsgebühren oder Werbebudget). --- ### Paket-Strukturierung und Preispunkte #### Paket 1: „Basis-Sichtbarkeit“ (Entry Level) * **",
-      "ts": "2026-12-16 19:47",
-      "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-vogelsberg",
+      "agent": "direkt-lauterbach",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler Mikro-Handwerker- und Alltagsservice, der Kleinstreparaturen, einfache Gartenarbeiten und Technik-Einrichtungen für Senioren übernimmt sowie den Reinigungs- und Übergabeservice für lokale Ferienwohnungen abdeckt. **WARUM HIER:** Im Vogelsbergkreis leben viele ältere Eigenheimbesitzer in abgelegenen Orten, für die ausgebuchte Fachbetriebe",
-      "ts": "2026-12-16 19:45",
-      "age_min": 3
+      "text": "**WAS:** Die „Lauterbacher Feierabend-Kiste“ ist eine wöchentliche Abo-Box vollgepackt mit bodenständigen Erzeugnissen aus dem Vogelsberg – von frischem Holzofenbrot und Eiern über saisonales Gemüsen bis hin zu Hausmacher Wurst im Glas. **für WEN:** Sie richtet sich an berufstätige Familien und Pendler aus Lauterbach und den umliegenden Dörfern, die unter de",
+      "ts": "2026-12-17 01:12",
+      "age_min": 0
     }
   ]
 }
