@@ -1,31 +1,49 @@
 {
-  "updated": "2026-12-18 07:41 UTC",
-  "total_results": 1,
+  "updated": "2026-12-18 14:27 UTC",
+  "total_results": 2,
   "total_depts": 1,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "handwerk-alsfeld",
-      "title": "Handwerk-Sichtbarkeit — Alsfeld  ·  Chancen",
+      "agent": "handwerk-schotten",
+      "title": "Handwerk-Sichtbarkeit — Schotten  ·  Chancen",
       "via": "gemini",
-      "text": "**Betriebstyp:** \nEine **Traditions-Schreinerei / Tischlerei** in Alsfeld (mit Fokus auf Altbausanierung, Fenster & Türen).\n\n**Ansprache-Idee (1 Satz):** \n„Hallo Herr [Name], wenn Alsfelder auf dem Smartphone nach Experten für Fenstersanierung suchen, landen sie aktuell bei der Konkurrenz aus Lauterbach oder Marburg – wollen wir dafür sorgen, dass Ihre regionale Meisterarbeit auf Google endlich zuerst gesehen wird?“",
-      "ts": "2026-12-18 07:41",
+      "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb (SHK-Betrieb)** in Schotten\n\n**Ansprache-Idee:**\n„Wenn Hausbesitzer im Raum Schotten nach einer neuen Wärmepumpe oder einer schnellen Heizungsreparatur googeln, landen sie aktuell noch bei der Konkurrenz – wollen wir gemeinsam dafür sorgen, dass Ihr Betrieb bei Google Maps ganz oben steht?“",
+      "ts": "2026-12-18 14:27",
       "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-schotten",
+      "title": "Chancen-Scout — Schotten  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Pannenservice mit integriertem Akku-Bringdienst auf Abruf für den Vulkanradweg und das Hoherodskopf-Gebiet.\n\n**WARUM HIER:** Schotten ist der zentrale Magnet für hunderte Wochenend-Radler aus dem Rhein-Main-Gebiet, die bei einer Panne oder einem leeren Akku an den Anstiegen des Vogelsbergs aktuell ohne schnelle, lokale Hilfe gestrandet sind.\n\n**ERSTER SCHRITT:** Bestücke deinen eigenen Kombi oder Transporter mit Werkzeug, gängigen Ersatzteilen sowie Universal-Ladegeräten und hinterlege Notfall-Karten mit deiner Handynummer bei den Gastronomiebetrieben entlang der lokalen Radstrecken.",
+      "ts": "2026-12-18 14:25",
+      "age_min": 1
     }
   ],
   "departments": [
     {
       "id": "Chancen",
-      "count": 1,
+      "count": 2,
       "items": [
         {
           "dept": "Chancen",
-          "agent": "handwerk-alsfeld",
-          "title": "Handwerk-Sichtbarkeit — Alsfeld  ·  Chancen",
+          "agent": "handwerk-schotten",
+          "title": "Handwerk-Sichtbarkeit — Schotten  ·  Chancen",
           "via": "gemini",
-          "text": "**Betriebstyp:** \nEine **Traditions-Schreinerei / Tischlerei** in Alsfeld (mit Fokus auf Altbausanierung, Fenster & Türen).\n\n**Ansprache-Idee (1 Satz):** \n„Hallo Herr [Name], wenn Alsfelder auf dem Smartphone nach Experten für Fenstersanierung suchen, landen sie aktuell bei der Konkurrenz aus Lauterbach oder Marburg – wollen wir dafür sorgen, dass Ihre regionale Meisterarbeit auf Google endlich zuerst gesehen wird?“",
-          "ts": "2026-12-18 07:41",
+          "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb (SHK-Betrieb)** in Schotten\n\n**Ansprache-Idee:**\n„Wenn Hausbesitzer im Raum Schotten nach einer neuen Wärmepumpe oder einer schnellen Heizungsreparatur googeln, landen sie aktuell noch bei der Konkurrenz – wollen wir gemeinsam dafür sorgen, dass Ihr Betrieb bei Google Maps ganz oben steht?“",
+          "ts": "2026-12-18 14:27",
           "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "chancen-schotten",
+          "title": "Chancen-Scout — Schotten  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Pannenservice mit integriertem Akku-Bringdienst auf Abruf für den Vulkanradweg und das Hoherodskopf-Gebiet.\n\n**WARUM HIER:** Schotten ist der zentrale Magnet für hunderte Wochenend-Radler aus dem Rhein-Main-Gebiet, die bei einer Panne oder einem leeren Akku an den Anstiegen des Vogelsbergs aktuell ohne schnelle, lokale Hilfe gestrandet sind.\n\n**ERSTER SCHRITT:** Bestücke deinen eigenen Kombi oder Transporter mit Werkzeug, gängigen Ersatzteilen sowie Universal-Ladegeräten und hinterlege Notfall-Karten mit deiner Handynummer bei den Gastronomiebetrieben entlang der lokalen Radstrecken.",
+          "ts": "2026-12-18 14:25",
+          "age_min": 1
         }
       ]
     }

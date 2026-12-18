@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T07:41Z",
+  "updated": "2026-12-18T14:27Z",
   "agents_total": 162,
-  "worked": 1,
+  "worked": 2,
   "departments": [
     {
       "id": "Kommando",
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**Betriebstyp:** Eine **Traditions-Schreinerei / Tischlerei** in Alsfeld (mit Fokus auf Altbausanierung, Fenster & Türen). **Ansprache-Idee (1 Satz):** „Hallo Herr [Name], wenn Alsfelder auf dem Smartphone nach Experten für Fenstersanierung suchen, landen sie aktuell bei der Konkurrenz aus Lauterbach oder Marburg – wollen wir dafür sorgen, dass Ihre regional",
+        "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb (SHK-Betrieb)** in Schotten **Ansprache-Idee:** „Wenn Hausbesitzer im Raum Schotten nach einer neuen Wärmepumpe oder einer schnellen Heizungsreparatur googeln, landen sie aktuell noch bei der Konkurrenz – wollen wir gemeinsam dafür sorgen, dass Ihr Betrieb bei Google Maps ganz oben steht?“",
         "age_min": 0
       }
     },
@@ -215,9 +215,9 @@
       "name": "Handwerk-Sichtbarkeit — Alsfeld",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Eine **Traditions-Schreinerei / Tischlerei** in Alsfeld (mit Fokus auf Altbausanierung, Fenster & Türen). **Ansprache-Idee (1 Satz):** „Hallo Herr [Name], wenn Alsfelder auf dem Smartphone nach Experten ",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-alsfeld",
@@ -251,18 +251,18 @@
       "name": "Chancen-Scout — Schotten",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Pannenservice mit integriertem Akku-Bringdienst auf Abruf für den Vulkanradweg und das Hoherodskopf-Gebiet. **WARUM HIER:** Schotten ist der zentrale Magnet für hunderte Wochenend",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "handwerk-schotten",
       "name": "Handwerk-Sichtbarkeit — Schotten",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb (SHK-Betrieb)** in Schotten **Ansprache-Idee:** „Wenn Hausbesitzer im Raum Schotten nach einer neuen Wärmepumpe oder einer schnellen Heizungsreparatur googeln, landen sie a",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-schotten",
@@ -1499,17 +1499,25 @@
     }
   ],
   "budget": {
-    "used": 1,
+    "used": 3,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "handwerk-alsfeld",
+      "agent": "handwerk-schotten",
       "via": "gemini",
-      "text": "**Betriebstyp:** Eine **Traditions-Schreinerei / Tischlerei** in Alsfeld (mit Fokus auf Altbausanierung, Fenster & Türen). **Ansprache-Idee (1 Satz):** „Hallo Herr [Name], wenn Alsfelder auf dem Smartphone nach Experten für Fenstersanierung suchen, landen sie aktuell bei der Konkurrenz aus Lauterbach oder Marburg – wollen wir dafür sorgen, dass Ihre regional",
-      "ts": "2026-12-18 07:41",
+      "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb (SHK-Betrieb)** in Schotten **Ansprache-Idee:** „Wenn Hausbesitzer im Raum Schotten nach einer neuen Wärmepumpe oder einer schnellen Heizungsreparatur googeln, landen sie aktuell noch bei der Konkurrenz – wollen wir gemeinsam dafür sorgen, dass Ihr Betrieb bei Google Maps ganz oben steht?“",
+      "ts": "2026-12-18 14:27",
       "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-schotten",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Pannenservice mit integriertem Akku-Bringdienst auf Abruf für den Vulkanradweg und das Hoherodskopf-Gebiet. **WARUM HIER:** Schotten ist der zentrale Magnet für hunderte Wochenend-Radler aus dem Rhein-Main-Gebiet, die bei einer Panne oder einem leeren Akku an den Anstiegen des Vogelsbergs aktuell ohne schnelle, lokale",
+      "ts": "2026-12-18 14:25",
+      "age_min": 1
     }
   ]
 }
