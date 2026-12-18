@@ -1,6 +1,6 @@
 {
   "day": "2026-12-18",
-  "calls_today": 4,
+  "calls_today": 6,
   "last_run": {
     "kommando-digest": 1797414723.0460477,
     "chancen-vogelsberg": 1797450339.24807,
@@ -19,7 +19,7 @@
     "handwerk-alsfeld": 1797579687.3814547,
     "direkt-alsfeld": 1797491867.6924398,
     "tourismus-alsfeld": 1797547931.975662,
-    "senioren-alsfeld": 1795949942.751566,
+    "senioren-alsfeld": 1797633938.338266,
     "chancen-schotten": 1797603937.1106286,
     "handwerk-schotten": 1797604040.7403834,
     "direkt-schotten": 1797547884.6501772,
@@ -27,7 +27,7 @@
     "senioren-schotten": 1795949959.371818,
     "chancen-herbstein": 1797621076.3920937,
     "handwerk-herbstein": 1795949973.527481,
-    "biz-offerta": 1795949985.1775558,
+    "biz-offerta": 1797634104.4355984,
     "biz-handwerk": 1796001542.432201,
     "biz-vogelsbergbox": 1796001549.421762,
     "biz-terminki": 1796001560.5674338,

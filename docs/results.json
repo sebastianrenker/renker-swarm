@@ -1,16 +1,25 @@
 {
-  "updated": "2026-12-18 19:11 UTC",
-  "total_results": 1,
-  "total_depts": 1,
+  "updated": "2026-12-18 22:50 UTC",
+  "total_results": 2,
+  "total_depts": 2,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "chancen-herbstein",
-      "title": "Chancen-Scout — Herbstein  ·  Chancen",
+      "agent": "biz-offerta",
+      "title": "Business — Offerta  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** Ein flexibler Fahrrad-Rückhol- und Gepäcktransfer-Service für Tourenradler und Wanderer entlang des Vulkanradwegs.\n\n**WARUM HIER:** Herbstein liegt strategisch günstig in der Mitte des stark frequentierten Vulkanradwegs, leidet aber wie die gesamte Region unter schwachen ÖPNV-Taktungen für Radfahrer auf dem Rückweg.\n\n**ERSTER SCHRITT:** Zwei lokale Pensionen als Partner gewinnen, Flyer auslegen und den Dienst an den ersten Wochenenden schlank mit dem eigenen Pkw samt Anhänger oder Fahrradträger testen.",
-      "ts": "2026-12-18 19:11",
-      "age_min": 0
+      "text": "**SCHRITT:** \n**Direkt-Distribution von 3 fertigen Branchen-Templates (Fokus: Webdesigner/IT-Freelancer) in DACH-Communities & LinkedIn.**\n\n**WARUM JETZT:** \nWir brauchen diesen Monat echte Nutzer auf dem Tool, nicht das nächste Feature. Webdesigner schreiben täglich Angebote, hassen den Admin-Kram und sind online extrem gut erreichbar. Ein vorgefertigtes, perfektes Angebot nimmt ihnen 90 % der Arbeit ab und bringt sie direkt in Offerta.\n\n**WIE IN 1 TAG MACHBAR:**\n* **Vormittag (2 Std.):** 3 professionelle Mustervorlagen direkt in Offerta anlegen (z. B. „Website-Relaunch“, „Stundenkontingent IT-Support“, „SEO-Audit“) und als öffentliche Links/Quick-Start aufbereiten.\n* **Nachmittag (3 Std.):** Einen knackigen, mehrwertgetriebenen Post verfassen (*„Hab 3 fertige Angebotstexte inkl. Kalkulation für Webdesigner gebaut. Könnt ihr kostenlos 1:1 kopieren & anpassen – kein Login nötig.“*) und auf LinkedIn sowie in 3 relevanten DACH-Freelancer-Gruppen (Facebook/Reddit) teilen.\n* **Abend (1 Std.):** 15 passende Webdesigner auf LinkedIn direkt anschreiben und ihnen das Template als kostenlosen Service droppen („Hey [Name], hab ein Template für Webdesign-Angebote gebaut, vielleicht spart’s dir beim nächsten Pitch Zeit…“).",
+      "ts": "2026-12-18 22:48",
+      "age_min": 2
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-alsfeld",
+      "title": "Senioren-Alltagsdienste — Alsfeld  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS:** \n**Das Alsfelder Dorf-Taxi mit Begleitung:** Ein verlässlicher Fahrdienst, der ältere Menschen aus den umliegenden Ortsteilen direkt an der Haustür abholt und sie auf Wunsch persönlich beim Einkauf auf dem Wochenmarkt, bei Behördengängen oder beim Arztbesuch unterstützt.\n\n**WARUM HIER:** \nIn den weit verstreuten Vogelsberg-Dörfern rund um Alsfeld schrumpft das Busangebot zusehends, während das Kopfsteinpflaster und die Steigungen in der historischen Altstadt gehbeeinträchtigte Senioren ohne Begleitung vor unüberwindbare Hürden stellen.\n\n**ERSTER SCHRITT:** \nGemeinsam mit den Ortsbeiräten der Ortsteile und dem lokalen Seniorenbeirat den genauen Fahrbedarf ermitteln, um einen ersten Testbetrieb mit einem barrierefreien Kleinbus und geschulten Begleitpersonen zu starten.",
+      "ts": "2026-12-18 22:45",
+      "age_min": 4
     }
   ],
   "departments": [
@@ -20,12 +29,27 @@
       "items": [
         {
           "dept": "Chancen",
-          "agent": "chancen-herbstein",
-          "title": "Chancen-Scout — Herbstein  ·  Chancen",
+          "agent": "biz-offerta",
+          "title": "Business — Offerta  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Ein flexibler Fahrrad-Rückhol- und Gepäcktransfer-Service für Tourenradler und Wanderer entlang des Vulkanradwegs.\n\n**WARUM HIER:** Herbstein liegt strategisch günstig in der Mitte des stark frequentierten Vulkanradwegs, leidet aber wie die gesamte Region unter schwachen ÖPNV-Taktungen für Radfahrer auf dem Rückweg.\n\n**ERSTER SCHRITT:** Zwei lokale Pensionen als Partner gewinnen, Flyer auslegen und den Dienst an den ersten Wochenenden schlank mit dem eigenen Pkw samt Anhänger oder Fahrradträger testen.",
-          "ts": "2026-12-18 19:11",
-          "age_min": 0
+          "text": "**SCHRITT:** \n**Direkt-Distribution von 3 fertigen Branchen-Templates (Fokus: Webdesigner/IT-Freelancer) in DACH-Communities & LinkedIn.**\n\n**WARUM JETZT:** \nWir brauchen diesen Monat echte Nutzer auf dem Tool, nicht das nächste Feature. Webdesigner schreiben täglich Angebote, hassen den Admin-Kram und sind online extrem gut erreichbar. Ein vorgefertigtes, perfektes Angebot nimmt ihnen 90 % der Arbeit ab und bringt sie direkt in Offerta.\n\n**WIE IN 1 TAG MACHBAR:**\n* **Vormittag (2 Std.):** 3 professionelle Mustervorlagen direkt in Offerta anlegen (z. B. „Website-Relaunch“, „Stundenkontingent IT-Support“, „SEO-Audit“) und als öffentliche Links/Quick-Start aufbereiten.\n* **Nachmittag (3 Std.):** Einen knackigen, mehrwertgetriebenen Post verfassen (*„Hab 3 fertige Angebotstexte inkl. Kalkulation für Webdesigner gebaut. Könnt ihr kostenlos 1:1 kopieren & anpassen – kein Login nötig.“*) und auf LinkedIn sowie in 3 relevanten DACH-Freelancer-Gruppen (Facebook/Reddit) teilen.\n* **Abend (1 Std.):** 15 passende Webdesigner auf LinkedIn direkt anschreiben und ihnen das Template als kostenlosen Service droppen („Hey [Name], hab ein Template für Webdesign-Angebote gebaut, vielleicht spart’s dir beim nächsten Pitch Zeit…“).",
+          "ts": "2026-12-18 22:48",
+          "age_min": 2
+        }
+      ]
+    },
+    {
+      "id": "Kunden",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "senioren-alsfeld",
+          "title": "Senioren-Alltagsdienste — Alsfeld  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:** \n**Das Alsfelder Dorf-Taxi mit Begleitung:** Ein verlässlicher Fahrdienst, der ältere Menschen aus den umliegenden Ortsteilen direkt an der Haustür abholt und sie auf Wunsch persönlich beim Einkauf auf dem Wochenmarkt, bei Behördengängen oder beim Arztbesuch unterstützt.\n\n**WARUM HIER:** \nIn den weit verstreuten Vogelsberg-Dörfern rund um Alsfeld schrumpft das Busangebot zusehends, während das Kopfsteinpflaster und die Steigungen in der historischen Altstadt gehbeeinträchtigte Senioren ohne Begleitung vor unüberwindbare Hürden stellen.\n\n**ERSTER SCHRITT:** \nGemeinsam mit den Ortsbeiräten der Ortsteile und dem lokalen Seniorenbeirat den genauen Fahrbedarf ermitteln, um einen ersten Testbetrieb mit einem barrierefreien Kleinbus und geschulten Begleitpersonen zu starten.",
+          "ts": "2026-12-18 22:45",
+          "age_min": 4
         }
       ]
     }

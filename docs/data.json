@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T19:11Z",
+  "updated": "2026-12-18T22:50Z",
   "agents_total": 162,
-  "worked": 1,
+  "worked": 2,
   "departments": [
     {
       "id": "Kommando",
@@ -13,8 +13,8 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Ein flexibler Fahrrad-Rückhol- und Gepäcktransfer-Service für Tourenradler und Wanderer entlang des Vulkanradwegs. **WARUM HIER:** Herbstein liegt strategisch günstig in der Mitte des stark frequentierten Vulkanradwegs, leidet aber wie die gesamte Region unter schwachen ÖPNV-Taktungen für Radfahrer auf dem Rückweg. **ERSTER SCHRITT:** Zwei lokale Pe",
-        "age_min": 0
+        "text": "**SCHRITT:** **Direkt-Distribution von 3 fertigen Branchen-Templates (Fokus: Webdesigner/IT-Freelancer) in DACH-Communities & LinkedIn.** **WARUM JETZT:** Wir brauchen diesen Monat echte Nutzer auf dem Tool, nicht das nächste Feature. Webdesigner schreiben täglich Angebote, hassen den Admin-Kram und sind online extrem gut erreichbar. Ein vorgefertigtes, perf",
+        "age_min": 2
       }
     },
     {
@@ -30,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** **Das Alsfelder Dorf-Taxi mit Begleitung:** Ein verlässlicher Fahrdienst, der ältere Menschen aus den umliegenden Ortsteilen direkt an der Haustür abholt und sie auf Wunsch persönlich beim Einkauf auf dem Wochenmarkt, bei Behördengängen oder beim Arztbesuch unterstützt. **WARUM HIER:** In den weit verstreuten Vogelsberg-Dörfern rund um Alsfeld schru",
+        "age_min": 4
+      }
     },
     {
       "id": "Finanzen",
@@ -116,9 +120,9 @@
       "name": "Business — Offerta",
       "dept": "Chancen",
       "iv": 360,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**SCHRITT:** **Direkt-Distribution von 3 fertigen Branchen-Templates (Fokus: Webdesigner/IT-Freelancer) in DACH-Communities & LinkedIn.** **WARUM JETZT:** Wir brauchen diesen Monat echte Nutzer auf dem Tool, nicht das nä",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "biz-handwerk",
@@ -242,9 +246,9 @@
       "name": "Senioren-Alltagsdienste — Alsfeld",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** **Das Alsfelder Dorf-Taxi mit Begleitung:** Ein verlässlicher Fahrdienst, der ältere Menschen aus den umliegenden Ortsteilen direkt an der Haustür abholt und sie auf Wunsch persönlich beim Einkauf auf dem Wochen",
+      "via": "gemini",
+      "age_min": 4
     },
     {
       "id": "chancen-schotten",
@@ -296,9 +300,9 @@
       "name": "Chancen-Scout — Herbstein",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein flexibler Fahrrad-Rückhol- und Gepäcktransfer-Service für Tourenradler und Wanderer entlang des Vulkanradwegs. **WARUM HIER:** Herbstein liegt strategisch günstig in der Mitte des stark frequentierten Vulkan",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-herbstein",
@@ -1499,17 +1503,25 @@
     }
   ],
   "budget": {
-    "used": 4,
+    "used": 6,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "chancen-herbstein",
+      "agent": "biz-offerta",
       "via": "gemini",
-      "text": "**WAS:** Ein flexibler Fahrrad-Rückhol- und Gepäcktransfer-Service für Tourenradler und Wanderer entlang des Vulkanradwegs. **WARUM HIER:** Herbstein liegt strategisch günstig in der Mitte des stark frequentierten Vulkanradwegs, leidet aber wie die gesamte Region unter schwachen ÖPNV-Taktungen für Radfahrer auf dem Rückweg. **ERSTER SCHRITT:** Zwei lokale Pe",
-      "ts": "2026-12-18 19:11",
-      "age_min": 0
+      "text": "**SCHRITT:** **Direkt-Distribution von 3 fertigen Branchen-Templates (Fokus: Webdesigner/IT-Freelancer) in DACH-Communities & LinkedIn.** **WARUM JETZT:** Wir brauchen diesen Monat echte Nutzer auf dem Tool, nicht das nächste Feature. Webdesigner schreiben täglich Angebote, hassen den Admin-Kram und sind online extrem gut erreichbar. Ein vorgefertigtes, perf",
+      "ts": "2026-12-18 22:48",
+      "age_min": 2
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-alsfeld",
+      "via": "gemini",
+      "text": "**WAS:** **Das Alsfelder Dorf-Taxi mit Begleitung:** Ein verlässlicher Fahrdienst, der ältere Menschen aus den umliegenden Ortsteilen direkt an der Haustür abholt und sie auf Wunsch persönlich beim Einkauf auf dem Wochenmarkt, bei Behördengängen oder beim Arztbesuch unterstützt. **WARUM HIER:** In den weit verstreuten Vogelsberg-Dörfern rund um Alsfeld schru",
+      "ts": "2026-12-18 22:45",
+      "age_min": 4
     }
   ]
 }
