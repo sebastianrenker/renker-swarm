@@ -1,49 +1,31 @@
 {
-  "updated": "2026-12-18 14:27 UTC",
-  "total_results": 2,
+  "updated": "2026-12-18 19:11 UTC",
+  "total_results": 1,
   "total_depts": 1,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "handwerk-schotten",
-      "title": "Handwerk-Sichtbarkeit — Schotten  ·  Chancen",
+      "agent": "chancen-herbstein",
+      "title": "Chancen-Scout — Herbstein  ·  Chancen",
       "via": "gemini",
-      "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb (SHK-Betrieb)** in Schotten\n\n**Ansprache-Idee:**\n„Wenn Hausbesitzer im Raum Schotten nach einer neuen Wärmepumpe oder einer schnellen Heizungsreparatur googeln, landen sie aktuell noch bei der Konkurrenz – wollen wir gemeinsam dafür sorgen, dass Ihr Betrieb bei Google Maps ganz oben steht?“",
-      "ts": "2026-12-18 14:27",
+      "text": "**WAS:** Ein flexibler Fahrrad-Rückhol- und Gepäcktransfer-Service für Tourenradler und Wanderer entlang des Vulkanradwegs.\n\n**WARUM HIER:** Herbstein liegt strategisch günstig in der Mitte des stark frequentierten Vulkanradwegs, leidet aber wie die gesamte Region unter schwachen ÖPNV-Taktungen für Radfahrer auf dem Rückweg.\n\n**ERSTER SCHRITT:** Zwei lokale Pensionen als Partner gewinnen, Flyer auslegen und den Dienst an den ersten Wochenenden schlank mit dem eigenen Pkw samt Anhänger oder Fahrradträger testen.",
+      "ts": "2026-12-18 19:11",
       "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-schotten",
-      "title": "Chancen-Scout — Schotten  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Pannenservice mit integriertem Akku-Bringdienst auf Abruf für den Vulkanradweg und das Hoherodskopf-Gebiet.\n\n**WARUM HIER:** Schotten ist der zentrale Magnet für hunderte Wochenend-Radler aus dem Rhein-Main-Gebiet, die bei einer Panne oder einem leeren Akku an den Anstiegen des Vogelsbergs aktuell ohne schnelle, lokale Hilfe gestrandet sind.\n\n**ERSTER SCHRITT:** Bestücke deinen eigenen Kombi oder Transporter mit Werkzeug, gängigen Ersatzteilen sowie Universal-Ladegeräten und hinterlege Notfall-Karten mit deiner Handynummer bei den Gastronomiebetrieben entlang der lokalen Radstrecken.",
-      "ts": "2026-12-18 14:25",
-      "age_min": 1
     }
   ],
   "departments": [
     {
       "id": "Chancen",
-      "count": 2,
+      "count": 1,
       "items": [
         {
           "dept": "Chancen",
-          "agent": "handwerk-schotten",
-          "title": "Handwerk-Sichtbarkeit — Schotten  ·  Chancen",
+          "agent": "chancen-herbstein",
+          "title": "Chancen-Scout — Herbstein  ·  Chancen",
           "via": "gemini",
-          "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb (SHK-Betrieb)** in Schotten\n\n**Ansprache-Idee:**\n„Wenn Hausbesitzer im Raum Schotten nach einer neuen Wärmepumpe oder einer schnellen Heizungsreparatur googeln, landen sie aktuell noch bei der Konkurrenz – wollen wir gemeinsam dafür sorgen, dass Ihr Betrieb bei Google Maps ganz oben steht?“",
-          "ts": "2026-12-18 14:27",
+          "text": "**WAS:** Ein flexibler Fahrrad-Rückhol- und Gepäcktransfer-Service für Tourenradler und Wanderer entlang des Vulkanradwegs.\n\n**WARUM HIER:** Herbstein liegt strategisch günstig in der Mitte des stark frequentierten Vulkanradwegs, leidet aber wie die gesamte Region unter schwachen ÖPNV-Taktungen für Radfahrer auf dem Rückweg.\n\n**ERSTER SCHRITT:** Zwei lokale Pensionen als Partner gewinnen, Flyer auslegen und den Dienst an den ersten Wochenenden schlank mit dem eigenen Pkw samt Anhänger oder Fahrradträger testen.",
+          "ts": "2026-12-18 19:11",
           "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "chancen-schotten",
-          "title": "Chancen-Scout — Schotten  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Pannenservice mit integriertem Akku-Bringdienst auf Abruf für den Vulkanradweg und das Hoherodskopf-Gebiet.\n\n**WARUM HIER:** Schotten ist der zentrale Magnet für hunderte Wochenend-Radler aus dem Rhein-Main-Gebiet, die bei einer Panne oder einem leeren Akku an den Anstiegen des Vogelsbergs aktuell ohne schnelle, lokale Hilfe gestrandet sind.\n\n**ERSTER SCHRITT:** Bestücke deinen eigenen Kombi oder Transporter mit Werkzeug, gängigen Ersatzteilen sowie Universal-Ladegeräten und hinterlege Notfall-Karten mit deiner Handynummer bei den Gastronomiebetrieben entlang der lokalen Radstrecken.",
-          "ts": "2026-12-18 14:25",
-          "age_min": 1
         }
       ]
     }

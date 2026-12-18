@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T14:27Z",
+  "updated": "2026-12-18T19:11Z",
   "agents_total": 162,
-  "worked": 2,
+  "worked": 1,
   "departments": [
     {
       "id": "Kommando",
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb (SHK-Betrieb)** in Schotten **Ansprache-Idee:** „Wenn Hausbesitzer im Raum Schotten nach einer neuen Wärmepumpe oder einer schnellen Heizungsreparatur googeln, landen sie aktuell noch bei der Konkurrenz – wollen wir gemeinsam dafür sorgen, dass Ihr Betrieb bei Google Maps ganz oben steht?“",
+        "text": "**WAS:** Ein flexibler Fahrrad-Rückhol- und Gepäcktransfer-Service für Tourenradler und Wanderer entlang des Vulkanradwegs. **WARUM HIER:** Herbstein liegt strategisch günstig in der Mitte des stark frequentierten Vulkanradwegs, leidet aber wie die gesamte Region unter schwachen ÖPNV-Taktungen für Radfahrer auf dem Rückweg. **ERSTER SCHRITT:** Zwei lokale Pe",
         "age_min": 0
       }
     },
@@ -251,18 +251,18 @@
       "name": "Chancen-Scout — Schotten",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Pannenservice mit integriertem Akku-Bringdienst auf Abruf für den Vulkanradweg und das Hoherodskopf-Gebiet. **WARUM HIER:** Schotten ist der zentrale Magnet für hunderte Wochenend",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-schotten",
       "name": "Handwerk-Sichtbarkeit — Schotten",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb (SHK-Betrieb)** in Schotten **Ansprache-Idee:** „Wenn Hausbesitzer im Raum Schotten nach einer neuen Wärmepumpe oder einer schnellen Heizungsreparatur googeln, landen sie a",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-schotten",
@@ -296,9 +296,9 @@
       "name": "Chancen-Scout — Herbstein",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein flexibler Fahrrad-Rückhol- und Gepäcktransfer-Service für Tourenradler und Wanderer entlang des Vulkanradwegs. **WARUM HIER:** Herbstein liegt strategisch günstig in der Mitte des stark frequentierten Vulkan",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-herbstein",
@@ -1499,25 +1499,17 @@
     }
   ],
   "budget": {
-    "used": 3,
+    "used": 4,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "handwerk-schotten",
+      "agent": "chancen-herbstein",
       "via": "gemini",
-      "text": "**Betriebstyp:** **Heizungs- und Sanitärbetrieb (SHK-Betrieb)** in Schotten **Ansprache-Idee:** „Wenn Hausbesitzer im Raum Schotten nach einer neuen Wärmepumpe oder einer schnellen Heizungsreparatur googeln, landen sie aktuell noch bei der Konkurrenz – wollen wir gemeinsam dafür sorgen, dass Ihr Betrieb bei Google Maps ganz oben steht?“",
-      "ts": "2026-12-18 14:27",
+      "text": "**WAS:** Ein flexibler Fahrrad-Rückhol- und Gepäcktransfer-Service für Tourenradler und Wanderer entlang des Vulkanradwegs. **WARUM HIER:** Herbstein liegt strategisch günstig in der Mitte des stark frequentierten Vulkanradwegs, leidet aber wie die gesamte Region unter schwachen ÖPNV-Taktungen für Radfahrer auf dem Rückweg. **ERSTER SCHRITT:** Zwei lokale Pe",
+      "ts": "2026-12-18 19:11",
       "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-schotten",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Pannenservice mit integriertem Akku-Bringdienst auf Abruf für den Vulkanradweg und das Hoherodskopf-Gebiet. **WARUM HIER:** Schotten ist der zentrale Magnet für hunderte Wochenend-Radler aus dem Rhein-Main-Gebiet, die bei einer Panne oder einem leeren Akku an den Anstiegen des Vogelsbergs aktuell ohne schnelle, lokale",
-      "ts": "2026-12-18 14:25",
-      "age_min": 1
     }
   ]
 }
