@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T01:59Z",
+  "updated": "2026-12-18T07:41Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 1,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**Betriebstyp:** Eine **Traditions-Schreinerei / Tischlerei** in Alsfeld (mit Fokus auf Altbausanierung, Fenster & Türen). **Ansprache-Idee (1 Satz):** „Hallo Herr [Name], wenn Alsfelder auf dem Smartphone nach Experten für Fenstersanierung suchen, landen sie aktuell bei der Konkurrenz aus Lauterbach oder Marburg – wollen wir dafür sorgen, dass Ihre regional",
+        "age_min": 0
+      }
     },
     {
       "id": "Recherche",
@@ -211,9 +215,9 @@
       "name": "Handwerk-Sichtbarkeit — Alsfeld",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Eine **Traditions-Schreinerei / Tischlerei** in Alsfeld (mit Fokus auf Altbausanierung, Fenster & Türen). **Ansprache-Idee (1 Satz):** „Hallo Herr [Name], wenn Alsfelder auf dem Smartphone nach Experten ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-alsfeld",
@@ -1495,8 +1499,17 @@
     }
   ],
   "budget": {
-    "used": 0,
+    "used": 1,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-alsfeld",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Eine **Traditions-Schreinerei / Tischlerei** in Alsfeld (mit Fokus auf Altbausanierung, Fenster & Türen). **Ansprache-Idee (1 Satz):** „Hallo Herr [Name], wenn Alsfelder auf dem Smartphone nach Experten für Fenstersanierung suchen, landen sie aktuell bei der Konkurrenz aus Lauterbach oder Marburg – wollen wir dafür sorgen, dass Ihre regional",
+      "ts": "2026-12-18 07:41",
+      "age_min": 0
+    }
+  ]
 }
