@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:50Z",
+  "updated": "2026-12-19T01:46Z",
   "agents_total": 162,
   "worked": 2,
   "departments": [
@@ -13,8 +13,8 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**SCHRITT:** **Direkt-Distribution von 3 fertigen Branchen-Templates (Fokus: Webdesigner/IT-Freelancer) in DACH-Communities & LinkedIn.** **WARUM JETZT:** Wir brauchen diesen Monat echte Nutzer auf dem Tool, nicht das nächste Feature. Webdesigner schreiben täglich Angebote, hassen den Admin-Kram und sind online extrem gut erreichbar. Ein vorgefertigtes, perf",
-        "age_min": 2
+        "text": "Hallo Herr [Nachname], als Vogelsberger verfolge ich die Betriebe bei uns in der Region – und bei Ihrer Dachdeckerei in Lauterbach ist mir aufgefallen, dass Sie online weit unter Wert verkauft werden. Wenn Hausbesitzer hier im Kreis nach einem Dachdecker googeln, landen sie aktuell meist bei der Konkurrenz, obwohl Sie die Erfahrung haben. Ich bin [Mein Name]",
+        "age_min": 1
       }
     },
     {
@@ -32,8 +32,8 @@
       "count": 32,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** **Das Alsfelder Dorf-Taxi mit Begleitung:** Ein verlässlicher Fahrdienst, der ältere Menschen aus den umliegenden Ortsteilen direkt an der Haustür abholt und sie auf Wunsch persönlich beim Einkauf auf dem Wochenmarkt, bei Behördengängen oder beim Arztbesuch unterstützt. **WARUM HIER:** In den weit verstreuten Vogelsberg-Dörfern rund um Alsfeld schru",
-        "age_min": 4
+        "text": "**WAS** Ein verlässlicher Fahr- und Begleitdienst, der Senioren aus den Ortsteilen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen in die Kernstadt begleitet und Raum für persönliche Begegnungen schafft. **WARUM HIER** Da die 14 Dörfer rund um Schotten im Vogelsberg weit verstreut liegen und kaum noch eigene Lebensmittelgeschäfte oder dichte B",
+        "age_min": 2
       }
     },
     {
@@ -120,18 +120,18 @@
       "name": "Business — Offerta",
       "dept": "Chancen",
       "iv": 360,
-      "out": "**SCHRITT:** **Direkt-Distribution von 3 fertigen Branchen-Templates (Fokus: Webdesigner/IT-Freelancer) in DACH-Communities & LinkedIn.** **WARUM JETZT:** Wir brauchen diesen Monat echte Nutzer auf dem Tool, nicht das nä",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "biz-handwerk",
       "name": "Business — Handwerk-Sichtbar",
       "dept": "Chancen",
       "iv": 360,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "Hallo Herr [Nachname], als Vogelsberger verfolge ich die Betriebe bei uns in der Region – und bei Ihrer Dachdeckerei in Lauterbach ist mir aufgefallen, dass Sie online weit unter Wert verkauft werden. Wenn Hausbesitzer h",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "biz-vogelsbergbox",
@@ -246,9 +246,9 @@
       "name": "Senioren-Alltagsdienste — Alsfeld",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** **Das Alsfelder Dorf-Taxi mit Begleitung:** Ein verlässlicher Fahrdienst, der ältere Menschen aus den umliegenden Ortsteilen direkt an der Haustür abholt und sie auf Wunsch persönlich beim Einkauf auf dem Wochen",
-      "via": "gemini",
-      "age_min": 4
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-schotten",
@@ -291,9 +291,9 @@
       "name": "Senioren-Alltagsdienste — Schotten",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS** Ein verlässlicher Fahr- und Begleitdienst, der Senioren aus den Ortsteilen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen in die Kernstadt begleitet und Raum für persönliche Begegnungen schafft. *",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "chancen-herbstein",
@@ -1503,25 +1503,25 @@
     }
   ],
   "budget": {
-    "used": 6,
+    "used": 2,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "biz-offerta",
+      "agent": "biz-handwerk",
       "via": "gemini",
-      "text": "**SCHRITT:** **Direkt-Distribution von 3 fertigen Branchen-Templates (Fokus: Webdesigner/IT-Freelancer) in DACH-Communities & LinkedIn.** **WARUM JETZT:** Wir brauchen diesen Monat echte Nutzer auf dem Tool, nicht das nächste Feature. Webdesigner schreiben täglich Angebote, hassen den Admin-Kram und sind online extrem gut erreichbar. Ein vorgefertigtes, perf",
-      "ts": "2026-12-18 22:48",
-      "age_min": 2
+      "text": "Hallo Herr [Nachname], als Vogelsberger verfolge ich die Betriebe bei uns in der Region – und bei Ihrer Dachdeckerei in Lauterbach ist mir aufgefallen, dass Sie online weit unter Wert verkauft werden. Wenn Hausbesitzer hier im Kreis nach einem Dachdecker googeln, landen sie aktuell meist bei der Konkurrenz, obwohl Sie die Erfahrung haben. Ich bin [Mein Name]",
+      "ts": "2026-12-19 01:45",
+      "age_min": 1
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-alsfeld",
+      "agent": "senioren-schotten",
       "via": "gemini",
-      "text": "**WAS:** **Das Alsfelder Dorf-Taxi mit Begleitung:** Ein verlässlicher Fahrdienst, der ältere Menschen aus den umliegenden Ortsteilen direkt an der Haustür abholt und sie auf Wunsch persönlich beim Einkauf auf dem Wochenmarkt, bei Behördengängen oder beim Arztbesuch unterstützt. **WARUM HIER:** In den weit verstreuten Vogelsberg-Dörfern rund um Alsfeld schru",
-      "ts": "2026-12-18 22:45",
-      "age_min": 4
+      "text": "**WAS** Ein verlässlicher Fahr- und Begleitdienst, der Senioren aus den Ortsteilen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen in die Kernstadt begleitet und Raum für persönliche Begegnungen schafft. **WARUM HIER** Da die 14 Dörfer rund um Schotten im Vogelsberg weit verstreut liegen und kaum noch eigene Lebensmittelgeschäfte oder dichte B",
+      "ts": "2026-12-19 01:44",
+      "age_min": 2
     }
   ]
 }
