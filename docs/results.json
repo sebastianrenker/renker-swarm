@@ -1,57 +1,7 @@
 {
-  "updated": "2026-12-19 01:46 UTC",
-  "total_results": 2,
-  "total_depts": 2,
-  "active": [
-    {
-      "dept": "Chancen",
-      "agent": "biz-handwerk",
-      "title": "Business — Handwerk-Sichtbar  ·  Chancen",
-      "via": "gemini",
-      "text": "Hallo Herr [Nachname], als Vogelsberger verfolge ich die Betriebe bei uns in der Region – und bei Ihrer Dachdeckerei in Lauterbach ist mir aufgefallen, dass Sie online weit unter Wert verkauft werden. Wenn Hausbesitzer hier im Kreis nach einem Dachdecker googeln, landen sie aktuell meist bei der Konkurrenz, obwohl Sie die Erfahrung haben. Ich bin [Mein Name] von „Handwerk-Sichtbar“ und helfe Vogelsberg-Handwerkern dabei, genau das ohne Aufwand zu ändern: mit einer sauberen Website und einem perfekt eingestellten Google-Profil. So kommen die Anfragen aus der Region wieder direkt zu Ihnen auf den Tisch. Hätten Sie diese Woche Zeit für einen kurzen 5-Minuten-Anruf oder einen schnellen Kaffee bei Ihnen im Betrieb? Ich zeige Ihnen ganz unverbindlich 2-3 Stellschrauben, die Sie sofort weiterbringen.",
-      "ts": "2026-12-19 01:45",
-      "age_min": 1
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-schotten",
-      "title": "Senioren-Alltagsdienste — Schotten  ·  Kunden",
-      "via": "gemini",
-      "text": "**WAS**  \nEin verlässlicher Fahr- und Begleitdienst, der Senioren aus den Ortsteilen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen in die Kernstadt begleitet und Raum für persönliche Begegnungen schafft.\n\n**WARUM HIER**  \nDa die 14 Dörfer rund um Schotten im Vogelsberg weit verstreut liegen und kaum noch eigene Lebensmittelgeschäfte oder dichte Busverbindungen bieten, bewahrt dieses Angebot die geschätzte Selbstständigkeit im vertrauten Zuhause.\n\n**ERSTER SCHRITT**  \nIn Abstimmung mit den Schottener Ortsvorstehern und dem Seniorenbeirat wird eine kurze Bedarfsabfrage in den Dörfern gestartet, um feste Wochentags-Routen zu planen und ehrenamtliche Nachbarschaftsfahrer einzubinden.",
-      "ts": "2026-12-19 01:44",
-      "age_min": 2
-    }
-  ],
-  "departments": [
-    {
-      "id": "Chancen",
-      "count": 1,
-      "items": [
-        {
-          "dept": "Chancen",
-          "agent": "biz-handwerk",
-          "title": "Business — Handwerk-Sichtbar  ·  Chancen",
-          "via": "gemini",
-          "text": "Hallo Herr [Nachname], als Vogelsberger verfolge ich die Betriebe bei uns in der Region – und bei Ihrer Dachdeckerei in Lauterbach ist mir aufgefallen, dass Sie online weit unter Wert verkauft werden. Wenn Hausbesitzer hier im Kreis nach einem Dachdecker googeln, landen sie aktuell meist bei der Konkurrenz, obwohl Sie die Erfahrung haben. Ich bin [Mein Name] von „Handwerk-Sichtbar“ und helfe Vogelsberg-Handwerkern dabei, genau das ohne Aufwand zu ändern: mit einer sauberen Website und einem perfekt eingestellten Google-Profil. So kommen die Anfragen aus der Region wieder direkt zu Ihnen auf den Tisch. Hätten Sie diese Woche Zeit für einen kurzen 5-Minuten-Anruf oder einen schnellen Kaffee bei Ihnen im Betrieb? Ich zeige Ihnen ganz unverbindlich 2-3 Stellschrauben, die Sie sofort weiterbringen.",
-          "ts": "2026-12-19 01:45",
-          "age_min": 1
-        }
-      ]
-    },
-    {
-      "id": "Kunden",
-      "count": 1,
-      "items": [
-        {
-          "dept": "Kunden",
-          "agent": "senioren-schotten",
-          "title": "Senioren-Alltagsdienste — Schotten  ·  Kunden",
-          "via": "gemini",
-          "text": "**WAS**  \nEin verlässlicher Fahr- und Begleitdienst, der Senioren aus den Ortsteilen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen in die Kernstadt begleitet und Raum für persönliche Begegnungen schafft.\n\n**WARUM HIER**  \nDa die 14 Dörfer rund um Schotten im Vogelsberg weit verstreut liegen und kaum noch eigene Lebensmittelgeschäfte oder dichte Busverbindungen bieten, bewahrt dieses Angebot die geschätzte Selbstständigkeit im vertrauten Zuhause.\n\n**ERSTER SCHRITT**  \nIn Abstimmung mit den Schottener Ortsvorstehern und dem Seniorenbeirat wird eine kurze Bedarfsabfrage in den Dörfern gestartet, um feste Wochentags-Routen zu planen und ehrenamtliche Nachbarschaftsfahrer einzubinden.",
-          "ts": "2026-12-19 01:44",
-          "age_min": 2
-        }
-      ]
-    }
-  ]
+  "updated": "2026-12-19 06:59 UTC",
+  "total_results": 0,
+  "total_depts": 0,
+  "active": [],
+  "departments": []
 }

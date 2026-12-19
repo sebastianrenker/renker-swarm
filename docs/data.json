@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-19T01:46Z",
+  "updated": "2026-12-19T06:59Z",
   "agents_total": 162,
-  "worked": 2,
+  "worked": 0,
   "departments": [
     {
       "id": "Kommando",
@@ -11,11 +11,7 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": {
-        "via": "gemini",
-        "text": "Hallo Herr [Nachname], als Vogelsberger verfolge ich die Betriebe bei uns in der Region – und bei Ihrer Dachdeckerei in Lauterbach ist mir aufgefallen, dass Sie online weit unter Wert verkauft werden. Wenn Hausbesitzer hier im Kreis nach einem Dachdecker googeln, landen sie aktuell meist bei der Konkurrenz, obwohl Sie die Erfahrung haben. Ich bin [Mein Name]",
-        "age_min": 1
-      }
+      "latest": null
     },
     {
       "id": "Recherche",
@@ -30,11 +26,7 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS** Ein verlässlicher Fahr- und Begleitdienst, der Senioren aus den Ortsteilen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen in die Kernstadt begleitet und Raum für persönliche Begegnungen schafft. **WARUM HIER** Da die 14 Dörfer rund um Schotten im Vogelsberg weit verstreut liegen und kaum noch eigene Lebensmittelgeschäfte oder dichte B",
-        "age_min": 2
-      }
+      "latest": null
     },
     {
       "id": "Finanzen",
@@ -129,9 +121,9 @@
       "name": "Business — Handwerk-Sichtbar",
       "dept": "Chancen",
       "iv": 360,
-      "out": "Hallo Herr [Nachname], als Vogelsberger verfolge ich die Betriebe bei uns in der Region – und bei Ihrer Dachdeckerei in Lauterbach ist mir aufgefallen, dass Sie online weit unter Wert verkauft werden. Wenn Hausbesitzer h",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "biz-vogelsbergbox",
@@ -291,9 +283,9 @@
       "name": "Senioren-Alltagsdienste — Schotten",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS** Ein verlässlicher Fahr- und Begleitdienst, der Senioren aus den Ortsteilen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen in die Kernstadt begleitet und Raum für persönliche Begegnungen schafft. *",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-herbstein",
@@ -1506,22 +1498,5 @@
     "used": 2,
     "cap": 600
   },
-  "recent": [
-    {
-      "dept": "Chancen",
-      "agent": "biz-handwerk",
-      "via": "gemini",
-      "text": "Hallo Herr [Nachname], als Vogelsberger verfolge ich die Betriebe bei uns in der Region – und bei Ihrer Dachdeckerei in Lauterbach ist mir aufgefallen, dass Sie online weit unter Wert verkauft werden. Wenn Hausbesitzer hier im Kreis nach einem Dachdecker googeln, landen sie aktuell meist bei der Konkurrenz, obwohl Sie die Erfahrung haben. Ich bin [Mein Name]",
-      "ts": "2026-12-19 01:45",
-      "age_min": 1
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-schotten",
-      "via": "gemini",
-      "text": "**WAS** Ein verlässlicher Fahr- und Begleitdienst, der Senioren aus den Ortsteilen direkt an der Haustür abholt, zu Besorgungen oder Arztterminen in die Kernstadt begleitet und Raum für persönliche Begegnungen schafft. **WARUM HIER** Da die 14 Dörfer rund um Schotten im Vogelsberg weit verstreut liegen und kaum noch eigene Lebensmittelgeschäfte oder dichte B",
-      "ts": "2026-12-19 01:44",
-      "age_min": 2
-    }
-  ]
+  "recent": []
 }
