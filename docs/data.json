@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-19T17:42Z",
+  "updated": "2026-12-19T20:34Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 1,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**SCHRITT:** Manueller Vorbestell-Test (Die „Vogelsberg-Box #0“) über bestehende lokale Facebook-Gruppen, Nebenan.de und WhatsApp-Status für *einen einzigen* festgelegten Liefer-Samstag. **WARUM:** Das testet sofort die reale Zahlungsbereitschaft von Endkunden (echte Kaufabsicht statt unverbindlichem Lob), ohne dass ein einziger Euro für eine Website, Verträ",
+        "age_min": 1
+      }
     },
     {
       "id": "Recherche",
@@ -130,9 +134,9 @@
       "name": "Business — Vogelsberg-Box",
       "dept": "Chancen",
       "iv": 720,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**SCHRITT:** Manueller Vorbestell-Test (Die „Vogelsberg-Box #0“) über bestehende lokale Facebook-Gruppen, Nebenan.de und WhatsApp-Status für *einen einzigen* festgelegten Liefer-Samstag. **WARUM:** Das testet sofort die ",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "biz-terminki",
@@ -1495,8 +1499,17 @@
     }
   ],
   "budget": {
-    "used": 2,
+    "used": 3,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Chancen",
+      "agent": "biz-vogelsbergbox",
+      "via": "gemini",
+      "text": "**SCHRITT:** Manueller Vorbestell-Test (Die „Vogelsberg-Box #0“) über bestehende lokale Facebook-Gruppen, Nebenan.de und WhatsApp-Status für *einen einzigen* festgelegten Liefer-Samstag. **WARUM:** Das testet sofort die reale Zahlungsbereitschaft von Endkunden (echte Kaufabsicht statt unverbindlichem Lob), ohne dass ein einziger Euro für eine Website, Verträ",
+      "ts": "2026-12-19 20:33",
+      "age_min": 1
+    }
+  ]
 }

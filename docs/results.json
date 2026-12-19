@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-19 17:42 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-12-19 20:34 UTC",
+  "total_results": 1,
+  "total_depts": 1,
+  "active": [
+    {
+      "dept": "Chancen",
+      "agent": "biz-vogelsbergbox",
+      "title": "Business — Vogelsberg-Box  ·  Chancen",
+      "via": "gemini",
+      "text": "**SCHRITT:** \nManueller Vorbestell-Test (Die „Vogelsberg-Box #0“) über bestehende lokale Facebook-Gruppen, Nebenan.de und WhatsApp-Status für *einen einzigen* festgelegten Liefer-Samstag.\n\n**WARUM:** \nDas testet sofort die reale Zahlungsbereitschaft von Endkunden (echte Kaufabsicht statt unverbindlichem Lob), ohne dass ein einziger Euro für eine Website, Verträge, Lagerung oder Logos ausgegeben werden muss. Die Produkte kaufst du erst auf den Höfen ein, wenn du die festen Kundenbestellungen in der Tasche hast.\n\n**erster Tag:** \nFotografiere in deiner eigenen Küche einen Korb/Karton mit 5 typischen regionalen Produkten (z.B. Eier, Käse, Apfelsaft, Wurst, Brot). Poste das Bild zusammen mit folgendem Text in 3–5 lokalen Social-Media-Gruppen im Vogelsbergkreis: \n\n> *„Frische Hofprodukte direkt nach Hause? Wir testen die 'Vogelsberg-Box'! Für kommenden Samstag packen wir genau 10 exklusive Probier-Boxen mit Produkten von Höfen aus der Region (Inhalt: [Produktliste], Preis: 29 € inkl. Lieferung). Wer sichert sich eine der 10 Boxen? Einfach direkt per PN bestellen!“*",
+      "ts": "2026-12-19 20:33",
+      "age_min": 1
+    }
+  ],
+  "departments": [
+    {
+      "id": "Chancen",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "biz-vogelsbergbox",
+          "title": "Business — Vogelsberg-Box  ·  Chancen",
+          "via": "gemini",
+          "text": "**SCHRITT:** \nManueller Vorbestell-Test (Die „Vogelsberg-Box #0“) über bestehende lokale Facebook-Gruppen, Nebenan.de und WhatsApp-Status für *einen einzigen* festgelegten Liefer-Samstag.\n\n**WARUM:** \nDas testet sofort die reale Zahlungsbereitschaft von Endkunden (echte Kaufabsicht statt unverbindlichem Lob), ohne dass ein einziger Euro für eine Website, Verträge, Lagerung oder Logos ausgegeben werden muss. Die Produkte kaufst du erst auf den Höfen ein, wenn du die festen Kundenbestellungen in der Tasche hast.\n\n**erster Tag:** \nFotografiere in deiner eigenen Küche einen Korb/Karton mit 5 typischen regionalen Produkten (z.B. Eier, Käse, Apfelsaft, Wurst, Brot). Poste das Bild zusammen mit folgendem Text in 3–5 lokalen Social-Media-Gruppen im Vogelsbergkreis: \n\n> *„Frische Hofprodukte direkt nach Hause? Wir testen die 'Vogelsberg-Box'! Für kommenden Samstag packen wir genau 10 exklusive Probier-Boxen mit Produkten von Höfen aus der Region (Inhalt: [Produktliste], Preis: 29 € inkl. Lieferung). Wer sichert sich eine der 10 Boxen? Einfach direkt per PN bestellen!“*",
+          "ts": "2026-12-19 20:33",
+          "age_min": 1
+        }
+      ]
+    }
+  ]
 }
