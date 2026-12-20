@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20T02:25Z",
+  "updated": "2026-12-20T08:37Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 2,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**Betriebstyp:** Heizung- und Sanitärbetrieb (HVAC) **Ansprache-Idee:** „Hallo [Name], wenn Eigenheimbesitzer hier im Vogelsberg nach modernen Wärmepumpen oder Notdiensten googeln, sollten sie direkt Ihren Betrieb in Herbstein finden – bevor der Auftrag an einen Großanbieter aus Fulda geht.“",
+        "age_min": 4
+      }
     },
     {
       "id": "Recherche",
@@ -26,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "Hier ist der nächste Demo-Schritt: Die **1:1-Live-Audio-Demo auf dem Smartphone des Kunden**, noch bevor wir über Verträge oder Preise sprechen. --- ### SZENARIO **„Der klassische Montags-Ansturm im Handwerk / in der Praxis“** *(Der Inhaber ruft im Call eine Test-Nummer an und spielt einen stressigen Neukunden)* * **Anrufer (Inhaber):** „Hi, bei mir läuft se",
+        "age_min": 4
+      }
     },
     {
       "id": "Finanzen",
@@ -139,9 +147,9 @@
       "name": "Business — Termin-/Anruf-KI",
       "dept": "Kunden",
       "iv": 720,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "Hier ist der nächste Demo-Schritt: Die **1:1-Live-Audio-Demo auf dem Smartphone des Kunden**, noch bevor wir über Verträge oder Preise sprechen. --- ### SZENARIO **„Der klassische Montags-Ansturm im Handwerk / in der Pra",
+      "via": "gemini",
+      "age_min": 4
     },
     {
       "id": "biz-board",
@@ -301,9 +309,9 @@
       "name": "Handwerk-Sichtbarkeit — Herbstein",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Heizung- und Sanitärbetrieb (HVAC) **Ansprache-Idee:** „Hallo [Name], wenn Eigenheimbesitzer hier im Vogelsberg nach modernen Wärmepumpen oder Notdiensten googeln, sollten sie direkt Ihren Betrieb in Her",
+      "via": "gemini",
+      "age_min": 4
     },
     {
       "id": "direkt-herbstein",
@@ -1495,8 +1503,25 @@
     }
   ],
   "budget": {
-    "used": 0,
+    "used": 2,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Kunden",
+      "agent": "biz-terminki",
+      "via": "gemini",
+      "text": "Hier ist der nächste Demo-Schritt: Die **1:1-Live-Audio-Demo auf dem Smartphone des Kunden**, noch bevor wir über Verträge oder Preise sprechen. --- ### SZENARIO **„Der klassische Montags-Ansturm im Handwerk / in der Praxis“** *(Der Inhaber ruft im Call eine Test-Nummer an und spielt einen stressigen Neukunden)* * **Anrufer (Inhaber):** „Hi, bei mir läuft se",
+      "ts": "2026-12-20 08:33",
+      "age_min": 4
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-herbstein",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Heizung- und Sanitärbetrieb (HVAC) **Ansprache-Idee:** „Hallo [Name], wenn Eigenheimbesitzer hier im Vogelsberg nach modernen Wärmepumpen oder Notdiensten googeln, sollten sie direkt Ihren Betrieb in Herbstein finden – bevor der Auftrag an einen Großanbieter aus Fulda geht.“",
+      "ts": "2026-12-20 08:32",
+      "age_min": 4
+    }
+  ]
 }

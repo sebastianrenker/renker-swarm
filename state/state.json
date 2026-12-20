@@ -1,6 +1,6 @@
 {
   "day": "2026-12-20",
-  "calls_today": 0,
+  "calls_today": 2,
   "last_run": {
     "kommando-digest": 1797414723.0460477,
     "chancen-vogelsberg": 1797450339.24807,
@@ -26,11 +26,11 @@
     "tourismus-schotten": 1797547905.7944565,
     "senioren-schotten": 1797644641.8521485,
     "chancen-herbstein": 1797621076.3920937,
-    "handwerk-herbstein": 1795949973.527481,
+    "handwerk-herbstein": 1797755567.4561996,
     "biz-offerta": 1797634104.4355984,
     "biz-handwerk": 1797644754.2605891,
     "biz-vogelsbergbox": 1797712393.4361768,
-    "biz-terminki": 1796001560.5674338,
+    "biz-terminki": 1797755604.2844548,
     "biz-board": 1796001568.4144816,
     "direkt-herbstein": 1796001576.6337507,
     "tourismus-herbstein": 1796001581.211624,

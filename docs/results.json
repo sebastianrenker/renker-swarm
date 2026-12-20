@@ -1,7 +1,57 @@
 {
-  "updated": "2026-12-20 02:25 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-12-20 08:37 UTC",
+  "total_results": 2,
+  "total_depts": 2,
+  "active": [
+    {
+      "dept": "Kunden",
+      "agent": "biz-terminki",
+      "title": "Business — Termin-/Anruf-KI  ·  Kunden",
+      "via": "gemini",
+      "text": "Hier ist der nächste Demo-Schritt: Die **1:1-Live-Audio-Demo auf dem Smartphone des Kunden**, noch bevor wir über Verträge oder Preise sprechen.\n\n---\n\n### SZENARIO\n**„Der klassische Montags-Ansturm im Handwerk / in der Praxis“**  \n*(Der Inhaber ruft im Call eine Test-Nummer an und spielt einen stressigen Neukunden)*\n\n* **Anrufer (Inhaber):** „Hi, bei mir läuft seit heute Morgen das Wasser im Keller aus dem Boiler! Ich brauche HEUTE noch jemanden, ist da wer frei? Und was kostet das überhaupt?!“ *(spricht schnell, unterbricht)*\n* **KI (Rencora Voice-Stack):** *„Oha, das klingt nach einem Notfall. Keine Sorge, wir bekommen das hin. Läuft das Wasser aktuell noch aktiv oder konntest du den Haupthahn schon zudrehen?“*\n* **Anrufer:** „Haupthahn ist zu. Aber ich brauche heute noch einen Termin!“\n* **KI:** *„Perfekt, gut reagiert. Für heute 14:00 Uhr habe ich noch ein Notfall-Fenster frei. Ich brauche kurz deine Adresse und deinen Namen, dann trage ich den Monteur direkt ein.“*\n* **Anrufer:** „Müller, Hauptstraße 12 in 80331 München.“\n* **KI:** *„Alles klar, Herr Müller. Termin für heute, 14:00 Uhr steht. Ich habe Ihnen eben eine Bestätigungs-SMS geschickt. Unser Monteur meldet sich 30 Minuten vorher bei dieser Nummer. Kann ich sonst noch etwas tun?“*\n\n*(Synchron ploppt innerhalb von 3 Sekunden die SMS auf dem Handy des Inhabers auf.)*\n\n---\n\n### WAS ES ZEIGT\n1. **Latenz & Natürlichkeit (<500ms):** Keine roboterhaften Gedenksekunden. Die KI versteht Unterbrechungen (Barge-in) und reagiert sofort.\n2. **Qualifizierung statt Sprachbox:** Die KI nimmt nicht nur eine Nachricht auf, sondern unterscheidet Notfall von Standardanfrage (Haupthahn-Frage).\n3. **Echte Konvertierung:** Direkter Abgleich mit dem Kalender, Live-Buchung und automatischer SMS-Versand als Beweis für die System-Integration.\n4. **Stress-Mental-Modell:** Der Betriebsinhaber sieht sofort: *„Das nimmt mir und meinem Büro 80 % der Routine-Anrufe ab.“*\n\n---\n\n### ERSTER TAG\n* **Plug & Play ohne IT-Wechsel:** Der Betrieb behält seine Festnetznummer. Am ersten Tag wird lediglich eine einfache **Rufumleitung bei Besetzt / nach 3-mal Klingeln** auf die KI-Nummer eingerichtet.\n* **15-Minuten-Onboarding:** Import des bestehenden Kalenders (Google/Outlook/Praxis-Software) und Hinterlegung von 3 Grundregeln (z. B. Notfall-Priorität, Öffnungszeiten, Leistungen).\n* **Safe-Fallback:** Versteht die KI einen Anrufer nach zwei Versuchen nicht oder tritt ein unklarer Sonderfall ein, stellt sie den Anruf lautlos an den Inhaber durch oder schickt eine Prioritäts-Mail.",
+      "ts": "2026-12-20 08:33",
+      "age_min": 4
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-herbstein",
+      "title": "Handwerk-Sichtbarkeit — Herbstein  ·  Chancen",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Heizung- und Sanitärbetrieb (HVAC)\n\n**Ansprache-Idee:**\n„Hallo [Name], wenn Eigenheimbesitzer hier im Vogelsberg nach modernen Wärmepumpen oder Notdiensten googeln, sollten sie direkt Ihren Betrieb in Herbstein finden – bevor der Auftrag an einen Großanbieter aus Fulda geht.“",
+      "ts": "2026-12-20 08:32",
+      "age_min": 4
+    }
+  ],
+  "departments": [
+    {
+      "id": "Chancen",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "handwerk-herbstein",
+          "title": "Handwerk-Sichtbarkeit — Herbstein  ·  Chancen",
+          "via": "gemini",
+          "text": "**Betriebstyp:** Heizung- und Sanitärbetrieb (HVAC)\n\n**Ansprache-Idee:**\n„Hallo [Name], wenn Eigenheimbesitzer hier im Vogelsberg nach modernen Wärmepumpen oder Notdiensten googeln, sollten sie direkt Ihren Betrieb in Herbstein finden – bevor der Auftrag an einen Großanbieter aus Fulda geht.“",
+          "ts": "2026-12-20 08:32",
+          "age_min": 4
+        }
+      ]
+    },
+    {
+      "id": "Kunden",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "biz-terminki",
+          "title": "Business — Termin-/Anruf-KI  ·  Kunden",
+          "via": "gemini",
+          "text": "Hier ist der nächste Demo-Schritt: Die **1:1-Live-Audio-Demo auf dem Smartphone des Kunden**, noch bevor wir über Verträge oder Preise sprechen.\n\n---\n\n### SZENARIO\n**„Der klassische Montags-Ansturm im Handwerk / in der Praxis“**  \n*(Der Inhaber ruft im Call eine Test-Nummer an und spielt einen stressigen Neukunden)*\n\n* **Anrufer (Inhaber):** „Hi, bei mir läuft seit heute Morgen das Wasser im Keller aus dem Boiler! Ich brauche HEUTE noch jemanden, ist da wer frei? Und was kostet das überhaupt?!“ *(spricht schnell, unterbricht)*\n* **KI (Rencora Voice-Stack):** *„Oha, das klingt nach einem Notfall. Keine Sorge, wir bekommen das hin. Läuft das Wasser aktuell noch aktiv oder konntest du den Haupthahn schon zudrehen?“*\n* **Anrufer:** „Haupthahn ist zu. Aber ich brauche heute noch einen Termin!“\n* **KI:** *„Perfekt, gut reagiert. Für heute 14:00 Uhr habe ich noch ein Notfall-Fenster frei. Ich brauche kurz deine Adresse und deinen Namen, dann trage ich den Monteur direkt ein.“*\n* **Anrufer:** „Müller, Hauptstraße 12 in 80331 München.“\n* **KI:** *„Alles klar, Herr Müller. Termin für heute, 14:00 Uhr steht. Ich habe Ihnen eben eine Bestätigungs-SMS geschickt. Unser Monteur meldet sich 30 Minuten vorher bei dieser Nummer. Kann ich sonst noch etwas tun?“*\n\n*(Synchron ploppt innerhalb von 3 Sekunden die SMS auf dem Handy des Inhabers auf.)*\n\n---\n\n### WAS ES ZEIGT\n1. **Latenz & Natürlichkeit (<500ms):** Keine roboterhaften Gedenksekunden. Die KI versteht Unterbrechungen (Barge-in) und reagiert sofort.\n2. **Qualifizierung statt Sprachbox:** Die KI nimmt nicht nur eine Nachricht auf, sondern unterscheidet Notfall von Standardanfrage (Haupthahn-Frage).\n3. **Echte Konvertierung:** Direkter Abgleich mit dem Kalender, Live-Buchung und automatischer SMS-Versand als Beweis für die System-Integration.\n4. **Stress-Mental-Modell:** Der Betriebsinhaber sieht sofort: *„Das nimmt mir und meinem Büro 80 % der Routine-Anrufe ab.“*\n\n---\n\n### ERSTER TAG\n* **Plug & Play ohne IT-Wechsel:** Der Betrieb behält seine Festnetznummer. Am ersten Tag wird lediglich eine einfache **Rufumleitung bei Besetzt / nach 3-mal Klingeln** auf die KI-Nummer eingerichtet.\n* **15-Minuten-Onboarding:** Import des bestehenden Kalenders (Google/Outlook/Praxis-Software) und Hinterlegung von 3 Grundregeln (z. B. Notfall-Priorität, Öffnungszeiten, Leistungen).\n* **Safe-Fallback:** Versteht die KI einen Anrufer nach zwei Versuchen nicht oder tritt ein unklarer Sonderfall ein, stellt sie den Anruf lautlos an den Inhaber durch oder schickt eine Prioritäts-Mail.",
+          "ts": "2026-12-20 08:33",
+          "age_min": 4
+        }
+      ]
+    }
+  ]
 }
