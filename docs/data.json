@@ -1,17 +1,25 @@
 {
-  "updated": "2026-12-20T14:50Z",
+  "updated": "2026-12-20T19:01Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 2,
   "departments": [
     {
       "id": "Kommando",
       "count": 2,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "Hier ist der Lagebericht: **1. Business-Status & Nächster Hebel** * **Offerta:** Pipeline ist voll, aber die Conversion stagniert → Landingpage-Funnel sofort auf A/B-Test umstellen. * **Handwerk-Sichtbar:** Hohe Nachfrage, aber Engpass im Onboarding → Kundensetup standardisieren, um Churn zu vermeiden. * **Vogelsberg-Box:** B2C-Geschäft läuft stabil auf Spar",
+        "age_min": 1
+      }
     },
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Eine „Vulkan-Vesperkiste“ im 14-Tage-Abo, prall gefüllt mit frischem Holzofenbrot, Vogelsberger Hausmacher Wurst, regionalem Käse und Kräuterspezialitäten direkt von Höfen rund um Herbstein. **fuer WEN:** Für beschäftigte Pendler, Familien und qualitätsbewusste Einheimische aus der Region, die nach der Arbeit ehrliches Essen ohne Supermarkt-Odyssee ",
+        "age_min": 0
+      }
     },
     {
       "id": "Recherche",
@@ -148,9 +156,9 @@
       "name": "Business — Lagebericht",
       "dept": "Kommando",
       "iv": 480,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "Hier ist der Lagebericht: **1. Business-Status & Nächster Hebel** * **Offerta:** Pipeline ist voll, aber die Conversion stagniert → Landingpage-Funnel sofort auf A/B-Test umstellen. * **Handwerk-Sichtbar:** Hohe Nachfrag",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "chancen-lauterbach",
@@ -310,9 +318,9 @@
       "name": "Direktvermarktung — Herbstein",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Eine „Vulkan-Vesperkiste“ im 14-Tage-Abo, prall gefüllt mit frischem Holzofenbrot, Vogelsberger Hausmacher Wurst, regionalem Käse und Kräuterspezialitäten direkt von Höfen rund um Herbstein. **fuer WEN:** Für be",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-herbstein",
@@ -1495,8 +1503,25 @@
     }
   ],
   "budget": {
-    "used": 2,
+    "used": 4,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Chancen",
+      "agent": "direkt-herbstein",
+      "via": "gemini",
+      "text": "**WAS:** Eine „Vulkan-Vesperkiste“ im 14-Tage-Abo, prall gefüllt mit frischem Holzofenbrot, Vogelsberger Hausmacher Wurst, regionalem Käse und Kräuterspezialitäten direkt von Höfen rund um Herbstein. **fuer WEN:** Für beschäftigte Pendler, Familien und qualitätsbewusste Einheimische aus der Region, die nach der Arbeit ehrliches Essen ohne Supermarkt-Odyssee ",
+      "ts": "2026-12-20 19:01",
+      "age_min": 0
+    },
+    {
+      "dept": "Kommando",
+      "agent": "biz-board",
+      "via": "gemini",
+      "text": "Hier ist der Lagebericht: **1. Business-Status & Nächster Hebel** * **Offerta:** Pipeline ist voll, aber die Conversion stagniert → Landingpage-Funnel sofort auf A/B-Test umstellen. * **Handwerk-Sichtbar:** Hohe Nachfrage, aber Engpass im Onboarding → Kundensetup standardisieren, um Churn zu vermeiden. * **Vogelsberg-Box:** B2C-Geschäft läuft stabil auf Spar",
+      "ts": "2026-12-20 19:00",
+      "age_min": 1
+    }
+  ]
 }
