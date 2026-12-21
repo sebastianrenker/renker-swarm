@@ -1,7 +1,33 @@
 {
-  "updated": "2026-12-20 22:15 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-12-21 01:18 UTC",
+  "total_results": 1,
+  "total_depts": 1,
+  "active": [
+    {
+      "dept": "Kunden",
+      "agent": "senioren-herbstein",
+      "title": "Senioren-Alltagsdienste — Herbstein  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS:** Ein fahrender Nachbarschafts- und Begleitdienst, der ältere Menschen aus den einzelnen Ortsteilen würdevoll und flexibel zu Arztterminen, Einkäufen oder Gemeinschaftsaktivitäten bringt.\n\n**WARUM HIER:** Durch die weit verstreute Dorfstruktur Herbsteins im Vogelsberg und den eingeschränkten Nahverkehr verlieren Senioren ohne eigenes Auto rasch ihre Unabhängigkeit im Alltag.\n\n**ERSTER SCHRITT:** Gemeinsam mit der Stadtverwaltung und den Ortsbeiräten wird eine einfache Bedarfsabfrage gestartet, um konkrete Fahrwünsche zu erfassen und ehrenamtliche Fahrer aus den Dörfern zu gewinnen.",
+      "ts": "2026-12-21 01:18",
+      "age_min": 0
+    }
+  ],
+  "departments": [
+    {
+      "id": "Kunden",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "senioren-herbstein",
+          "title": "Senioren-Alltagsdienste — Herbstein  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:** Ein fahrender Nachbarschafts- und Begleitdienst, der ältere Menschen aus den einzelnen Ortsteilen würdevoll und flexibel zu Arztterminen, Einkäufen oder Gemeinschaftsaktivitäten bringt.\n\n**WARUM HIER:** Durch die weit verstreute Dorfstruktur Herbsteins im Vogelsberg und den eingeschränkten Nahverkehr verlieren Senioren ohne eigenes Auto rasch ihre Unabhängigkeit im Alltag.\n\n**ERSTER SCHRITT:** Gemeinsam mit der Stadtverwaltung und den Ortsbeiräten wird eine einfache Bedarfsabfrage gestartet, um konkrete Fahrwünsche zu erfassen und ehrenamtliche Fahrer aus den Dörfern zu gewinnen.",
+          "ts": "2026-12-21 01:18",
+          "age_min": 0
+        }
+      ]
+    }
+  ]
 }
