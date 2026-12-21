@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-21T07:35Z",
+  "updated": "2026-12-21T17:13Z",
   "agents_total": 162,
-  "worked": 2,
+  "worked": 0,
   "departments": [
     {
       "id": "Kommando",
@@ -11,11 +11,7 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS:** Ein mobiler E-Bike-Pannen- und Wartungsservice auf Abruf für Ausflügler und Einheimische. **WARUM HIER:** Grebenhain liegt direkt am stark frequentierten Vulkanradweg, auf dem tausende E-Biker unterwegs sind, es im Ort selbst aber keine spontane Fahrrad-Werkstattversorgung gibt. **ERSTER SCHRITT:** Einen vorhandenen Kombi oder Anhänger mit Basiswerk",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Recherche",
@@ -323,9 +319,9 @@
       "name": "Vulkanregion-Tourismus — Herbstein",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Das Erlebnispaket „Vulkan-Wellness & Basalt-Magie“ bietet einen Tag voller Entspannung in der VulkanTherme Herbstein inklusive einer Hot-Stone-Massage mit lokalem Vogelsberg-Gestein und einem regionalen Vital-Sn",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-herbstein",
@@ -341,9 +337,9 @@
       "name": "Chancen-Scout — Grebenhain",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler E-Bike-Pannen- und Wartungsservice auf Abruf für Ausflügler und Einheimische. **WARUM HIER:** Grebenhain liegt direkt am stark frequentierten Vulkanradweg, auf dem tausende E-Biker unterwegs sind, es",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-grebenhain",
@@ -1502,22 +1498,5 @@
     "used": 3,
     "cap": 600
   },
-  "recent": [
-    {
-      "dept": "Chancen",
-      "agent": "chancen-grebenhain",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike-Pannen- und Wartungsservice auf Abruf für Ausflügler und Einheimische. **WARUM HIER:** Grebenhain liegt direkt am stark frequentierten Vulkanradweg, auf dem tausende E-Biker unterwegs sind, es im Ort selbst aber keine spontane Fahrrad-Werkstattversorgung gibt. **ERSTER SCHRITT:** Einen vorhandenen Kombi oder Anhänger mit Basiswerk",
-      "ts": "2026-12-21 07:35",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-herbstein",
-      "via": "gemini",
-      "text": "**WAS:** Das Erlebnispaket „Vulkan-Wellness & Basalt-Magie“ bietet einen Tag voller Entspannung in der VulkanTherme Herbstein inklusive einer Hot-Stone-Massage mit lokalem Vogelsberg-Gestein und einem regionalen Vital-Snack. **für WEN:** Ideal für Paare und Erholungssuchende, die eine Naturpark-Wanderung mit wohltuender Entspannung im heilenden Thermalwasser",
-      "ts": "2026-12-21 07:35",
-      "age_min": 0
-    }
-  ]
+  "recent": []
 }

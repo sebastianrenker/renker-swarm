@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-21 07:35 UTC",
-  "total_results": 2,
-  "total_depts": 1,
-  "active": [
-    {
-      "dept": "Chancen",
-      "agent": "chancen-grebenhain",
-      "title": "Chancen-Scout — Grebenhain  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike-Pannen- und Wartungsservice auf Abruf für Ausflügler und Einheimische.\n\n**WARUM HIER:** Grebenhain liegt direkt am stark frequentierten Vulkanradweg, auf dem tausende E-Biker unterwegs sind, es im Ort selbst aber keine spontane Fahrrad-Werkstattversorgung gibt.\n\n**ERSTER SCHRITT:** Einen vorhandenen Kombi oder Anhänger mit Basiswerkzeug, Ersatzschläuchen sowie Ersatz-Akkus ausstatten und Flyer bei den lokalen Gasthäusern entlang des Radwegs auslegen.",
-      "ts": "2026-12-21 07:35",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-herbstein",
-      "title": "Vulkanregion-Tourismus — Herbstein  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Das Erlebnispaket „Vulkan-Wellness & Basalt-Magie“ bietet einen Tag voller Entspannung in der VulkanTherme Herbstein inklusive einer Hot-Stone-Massage mit lokalem Vogelsberg-Gestein und einem regionalen Vital-Snack.\n\n**für WEN:** Ideal für Paare und Erholungssuchende, die eine Naturpark-Wanderung mit wohltuender Entspannung im heilenden Thermalwasser verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle auf unserer Website deinen Wunschtermin aus und erhalte deinen Voucher direkt digital auf dein Smartphone.",
-      "ts": "2026-12-21 07:35",
-      "age_min": 0
-    }
-  ],
-  "departments": [
-    {
-      "id": "Chancen",
-      "count": 2,
-      "items": [
-        {
-          "dept": "Chancen",
-          "agent": "chancen-grebenhain",
-          "title": "Chancen-Scout — Grebenhain  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Ein mobiler E-Bike-Pannen- und Wartungsservice auf Abruf für Ausflügler und Einheimische.\n\n**WARUM HIER:** Grebenhain liegt direkt am stark frequentierten Vulkanradweg, auf dem tausende E-Biker unterwegs sind, es im Ort selbst aber keine spontane Fahrrad-Werkstattversorgung gibt.\n\n**ERSTER SCHRITT:** Einen vorhandenen Kombi oder Anhänger mit Basiswerkzeug, Ersatzschläuchen sowie Ersatz-Akkus ausstatten und Flyer bei den lokalen Gasthäusern entlang des Radwegs auslegen.",
-          "ts": "2026-12-21 07:35",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "tourismus-herbstein",
-          "title": "Vulkanregion-Tourismus — Herbstein  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Das Erlebnispaket „Vulkan-Wellness & Basalt-Magie“ bietet einen Tag voller Entspannung in der VulkanTherme Herbstein inklusive einer Hot-Stone-Massage mit lokalem Vogelsberg-Gestein und einem regionalen Vital-Snack.\n\n**für WEN:** Ideal für Paare und Erholungssuchende, die eine Naturpark-Wanderung mit wohltuender Entspannung im heilenden Thermalwasser verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle auf unserer Website deinen Wunschtermin aus und erhalte deinen Voucher direkt digital auf dein Smartphone.",
-          "ts": "2026-12-21 07:35",
-          "age_min": 0
-        }
-      ]
-    }
-  ]
+  "updated": "2026-12-21 17:13 UTC",
+  "total_results": 0,
+  "total_depts": 0,
+  "active": [],
+  "departments": []
 }
