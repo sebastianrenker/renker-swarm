@@ -1,7 +1,57 @@
 {
-  "updated": "2026-12-22 11:39 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-12-22 18:19 UTC",
+  "total_results": 2,
+  "total_depts": 2,
+  "active": [
+    {
+      "dept": "Kunden",
+      "agent": "senioren-grebenhain",
+      "title": "Senioren-Alltagsdienste — Grebenhain  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler Dorf-Begleit- und Besorgungsdienst, der Senioren aus den Ortsteilen würdevoll zu Arztterminen oder Einkäufen mitnimmt und bei Bedarf alltägliche Besorgungen direkt nach Hause bringt.\n\n**WARUM HIER:** In den 15 weit verstreuten Ortsteilen von Grebenhain fehlen zunehmend Nahversorger vor Ort, während das hügelige Gelände und der seltene Busverkehr die eigenständige Mobilität im Alter stark einschränken.\n\n**ERSTER SCHRITT:** Ein kurzes Abstimmungsgespräch im Rathaus mit den Ortsvorstehern führen, um den konkreten Bedarf in den einzelnen Dörfern zu erfassen und erste freiwillige Fahrer aus der Region zu gewinnen.",
+      "ts": "2026-12-22 18:19",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-grebenhain",
+      "title": "Direktvermarktung — Grebenhain  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Eine wöchentliche „Vogelsberger Vesper-Box“ im Abo mit Hausmacher Wurst, regionalem Käse, frischem Bauernbrot und Saison-Gemüse direkt von Höfen rund um den Hoherodskopf.\n\n**FÜR WEN:** Für arbeitende Familien und Pendler aus Grebenhain und den Ortsteilen, die nach Feierabend ohne Aufwand ein ehrliches, regionales Abendbrot auf dem Tisch haben wollen.\n\n**ERSTER SCHRITT:** Zwei lokale Landwirte und einen Dorf-Bäcker an einen Tisch holen, um den Inhalt für 20 Test-Boxen abzusprechen und im Bekanntenkreis auszuprobieren.",
+      "ts": "2026-12-22 18:17",
+      "age_min": 1
+    }
+  ],
+  "departments": [
+    {
+      "id": "Chancen",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "direkt-grebenhain",
+          "title": "Direktvermarktung — Grebenhain  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Eine wöchentliche „Vogelsberger Vesper-Box“ im Abo mit Hausmacher Wurst, regionalem Käse, frischem Bauernbrot und Saison-Gemüse direkt von Höfen rund um den Hoherodskopf.\n\n**FÜR WEN:** Für arbeitende Familien und Pendler aus Grebenhain und den Ortsteilen, die nach Feierabend ohne Aufwand ein ehrliches, regionales Abendbrot auf dem Tisch haben wollen.\n\n**ERSTER SCHRITT:** Zwei lokale Landwirte und einen Dorf-Bäcker an einen Tisch holen, um den Inhalt für 20 Test-Boxen abzusprechen und im Bekanntenkreis auszuprobieren.",
+          "ts": "2026-12-22 18:17",
+          "age_min": 1
+        }
+      ]
+    },
+    {
+      "id": "Kunden",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "senioren-grebenhain",
+          "title": "Senioren-Alltagsdienste — Grebenhain  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:** Ein mobiler Dorf-Begleit- und Besorgungsdienst, der Senioren aus den Ortsteilen würdevoll zu Arztterminen oder Einkäufen mitnimmt und bei Bedarf alltägliche Besorgungen direkt nach Hause bringt.\n\n**WARUM HIER:** In den 15 weit verstreuten Ortsteilen von Grebenhain fehlen zunehmend Nahversorger vor Ort, während das hügelige Gelände und der seltene Busverkehr die eigenständige Mobilität im Alter stark einschränken.\n\n**ERSTER SCHRITT:** Ein kurzes Abstimmungsgespräch im Rathaus mit den Ortsvorstehern führen, um den konkreten Bedarf in den einzelnen Dörfern zu erfassen und erste freiwillige Fahrer aus der Region zu gewinnen.",
+          "ts": "2026-12-22 18:19",
+          "age_min": 0
+        }
+      ]
+    }
+  ]
 }
