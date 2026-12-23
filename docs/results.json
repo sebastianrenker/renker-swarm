@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-23 17:40 UTC",
-  "total_results": 2,
-  "total_depts": 1,
-  "active": [
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-homberg-ohm",
-      "title": "Vulkanregion-Tourismus — Homberg (Ohm)  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Erlebe eine geführte Romantik-Tour durch die historische Altstadt von Homberg (Ohm) mit anschließendem regionalen „Vogelsberger Gourmet-Picknick“ im Schlosspark.\n\n**FÜR WEN:** Das Paket ist perfekt für Paare und Genusswanderer, die meisterhaftes Fachwerk mit schmackhafter Kulinarik im Grünen verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle deinen Wunschtermin auf unserer Website aus und buche dein Erlebnispaket direkt mit wenigen Klicks online.",
-      "ts": "2026-12-23 17:40",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-homberg-ohm",
-      "title": "Direktvermarktung — Homberg (Ohm)  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Die „Ohm-Feierabend-Kiste“ – ein wöchentliches Regio-Abo mit saisonalem Vogelsberger Gemüse, frischem Holzofenbrot und Hof-Eiern zur einfachen Abholung an zentralen Sammelpunkten in Homberg und den Ortsteilen.\n\n**fuer WEN:** Für beschäftigte Pendler und Familien aus der Region, die Wert auf bodenständige Lebensmittel vom Bauern nebenan legen, aber es zeitlich nicht auf den Wochenmarkt schaffen.\n\n**ERSTER SCHRITT:** Drei regionale Erzeuger (z. B. Gemüsebau, Bäcker, Geflügelhof) an einen Tisch holen und eine einfache Test-Kiste für die ersten 20 Abonnenten zusammenstellen.",
-      "ts": "2026-12-23 17:39",
-      "age_min": 0
-    }
-  ],
-  "departments": [
-    {
-      "id": "Chancen",
-      "count": 2,
-      "items": [
-        {
-          "dept": "Chancen",
-          "agent": "tourismus-homberg-ohm",
-          "title": "Vulkanregion-Tourismus — Homberg (Ohm)  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Erlebe eine geführte Romantik-Tour durch die historische Altstadt von Homberg (Ohm) mit anschließendem regionalen „Vogelsberger Gourmet-Picknick“ im Schlosspark.\n\n**FÜR WEN:** Das Paket ist perfekt für Paare und Genusswanderer, die meisterhaftes Fachwerk mit schmackhafter Kulinarik im Grünen verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle deinen Wunschtermin auf unserer Website aus und buche dein Erlebnispaket direkt mit wenigen Klicks online.",
-          "ts": "2026-12-23 17:40",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "direkt-homberg-ohm",
-          "title": "Direktvermarktung — Homberg (Ohm)  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Die „Ohm-Feierabend-Kiste“ – ein wöchentliches Regio-Abo mit saisonalem Vogelsberger Gemüse, frischem Holzofenbrot und Hof-Eiern zur einfachen Abholung an zentralen Sammelpunkten in Homberg und den Ortsteilen.\n\n**fuer WEN:** Für beschäftigte Pendler und Familien aus der Region, die Wert auf bodenständige Lebensmittel vom Bauern nebenan legen, aber es zeitlich nicht auf den Wochenmarkt schaffen.\n\n**ERSTER SCHRITT:** Drei regionale Erzeuger (z. B. Gemüsebau, Bäcker, Geflügelhof) an einen Tisch holen und eine einfache Test-Kiste für die ersten 20 Abonnenten zusammenstellen.",
-          "ts": "2026-12-23 17:39",
-          "age_min": 0
-        }
-      ]
-    }
-  ]
+  "updated": "2026-12-23 22:12 UTC",
+  "total_results": 0,
+  "total_depts": 0,
+  "active": [],
+  "departments": []
 }
