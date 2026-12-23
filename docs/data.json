@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T10:42Z",
+  "updated": "2026-12-23T17:40Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 2,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Erlebe eine geführte Romantik-Tour durch die historische Altstadt von Homberg (Ohm) mit anschließendem regionalen „Vogelsberger Gourmet-Picknick“ im Schlosspark. **FÜR WEN:** Das Paket ist perfekt für Paare und Genusswanderer, die meisterhaftes Fachwerk mit schmackhafter Kulinarik im Grünen verbinden möchten. **ERSTER SCHRITT:** Wähle deinen Wunscht",
+        "age_min": 0
+      }
     },
     {
       "id": "Recherche",
@@ -400,18 +404,18 @@
       "name": "Direktvermarktung — Homberg (Ohm)",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Ohm-Feierabend-Kiste“ – ein wöchentliches Regio-Abo mit saisonalem Vogelsberger Gemüse, frischem Holzofenbrot und Hof-Eiern zur einfachen Abholung an zentralen Sammelpunkten in Homberg und den Ortsteilen. *",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-homberg-ohm",
       "name": "Vulkanregion-Tourismus — Homberg (Ohm)",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Erlebe eine geführte Romantik-Tour durch die historische Altstadt von Homberg (Ohm) mit anschließendem regionalen „Vogelsberger Gourmet-Picknick“ im Schlosspark. **FÜR WEN:** Das Paket ist perfekt für Paare und ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-homberg-ohm",
@@ -1495,8 +1499,25 @@
     }
   ],
   "budget": {
-    "used": 0,
+    "used": 2,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-homberg-ohm",
+      "via": "gemini",
+      "text": "**WAS:** Erlebe eine geführte Romantik-Tour durch die historische Altstadt von Homberg (Ohm) mit anschließendem regionalen „Vogelsberger Gourmet-Picknick“ im Schlosspark. **FÜR WEN:** Das Paket ist perfekt für Paare und Genusswanderer, die meisterhaftes Fachwerk mit schmackhafter Kulinarik im Grünen verbinden möchten. **ERSTER SCHRITT:** Wähle deinen Wunscht",
+      "ts": "2026-12-23 17:40",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-homberg-ohm",
+      "via": "gemini",
+      "text": "**WAS:** Die „Ohm-Feierabend-Kiste“ – ein wöchentliches Regio-Abo mit saisonalem Vogelsberger Gemüse, frischem Holzofenbrot und Hof-Eiern zur einfachen Abholung an zentralen Sammelpunkten in Homberg und den Ortsteilen. **fuer WEN:** Für beschäftigte Pendler und Familien aus der Region, die Wert auf bodenständige Lebensmittel vom Bauern nebenan legen, aber es",
+      "ts": "2026-12-23 17:39",
+      "age_min": 0
+    }
+  ]
 }
