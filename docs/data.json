@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:12Z",
+  "updated": "2026-12-24T02:40Z",
   "agents_total": 162,
   "worked": 0,
   "departments": [
@@ -1495,7 +1495,7 @@
     }
   ],
   "budget": {
-    "used": 2,
+    "used": 0,
     "cap": 600
   },
   "recent": []
