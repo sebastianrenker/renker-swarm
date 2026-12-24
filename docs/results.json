@@ -1,7 +1,111 @@
 {
-  "updated": "2026-12-24 02:40 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-12-24 09:24 UTC",
+  "total_results": 5,
+  "total_depts": 2,
+  "active": [
+    {
+      "dept": "Kunden",
+      "agent": "senioren-homberg-ohm",
+      "title": "Senioren-Alltagsdienste — Homberg (Ohm)  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS**  \nEin verlässlicher, mobiler Begleitdienst auf Augenhöhe, der ältere Menschen aus den umliegenden Ortsteilen sicher zu Einkäufen, Arztterminen und Treffpunkten ins Homberger Zentrum bringt und persönlich unterstützt.\n\n**WARUM HIER**  \nIn den 13 teils weit verstreuten Ortsteilen von Homberg (Ohm) fehlen meist Geschäfte des täglichen Bedarfs, und die hügelige Landschaft sowie der seltene Nahverkehr erschweren die eigenständige Besorgung ohne eigenes Auto erheblich.\n\n**ERSTER SCHRITT**  \nEin Abstimmungsgespräch mit dem Seniorenbeirat der Stadt Homberg (Ohm) und den örtlichen Ortsvorstehern führen, um den konkreten Bedarf in den Dörfern zu ermitteln und erste feste Fahrtage zu organisieren.",
+      "ts": "2026-12-24 09:24",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-homberg-ohm",
+      "title": "Handwerk-Sichtbarkeit — Homberg (Ohm)  ·  Chancen",
+      "via": "gemini",
+      "text": "**Betriebstyp:**  \nEin lokaler **Sanitär- und Heizungsbau-Betrieb** (SHK), der sich auf moderne Heizsysteme (wie Wärmepumpen) oder Badsanierungen spezialisiert hat.\n\n**Ansprache-Idee:**  \n*„Hallo [Name], wenn Eigenheimbesitzer in Homberg und Umgebung online nach einer neuen Heizung googeln, landen sie aktuell meist bei der Konkurrenz aus dem Umland – lass uns dafür sorgen, dass die wirklich lukrativen Aufträge direkt bei dir in der Region bleiben.“*",
+      "ts": "2026-12-24 09:23",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-homberg-ohm",
+      "title": "Chancen-Scout — Homberg (Ohm)  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Werkstattservice auf Terminanfrage, der Reparaturen und Wartungen direkt beim Kunden zu Hause oder am Arbeitsplatz durchführt.\n\n**WARUM HIER:** Im hügeligen Vogelsbergkreis steigt die E-Bike-Dichte rasant, aber in Homberg fehlt ein stationärer Fachhändler, sodass Kunden für Routine-Services derzeit lange Wege nach Alsfeld oder Marburg in Kauf nehmen müssen.\n\n**ERSTER SCHRITT:** Richte einen gebrauchten Kleintransporter mit Basis-Werkzeug ein und bewirb den Service gezielt in den Homberger Ortsteilen über Lokalzeitungen, Nachbarschafts-Apps und Flyer an P+R-Parkplätzen.",
+      "ts": "2026-12-24 09:23",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-grebenhain",
+      "title": "Vulkanregion-Tourismus — Grebenhain  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Das Paket „Vulkan-Dämmerung & Sternen-Picknick“ umfasst eine geführte Abend-Wanderung auf den Panoramawegen rund um Grebenhain inklusive regional gefülltem Rucksack und anschließender Sternenbeobachtung.\n\n**für WEN:** Das Angebot richtet sich an Paare, Romantiker und Naturgenießer, die die Stille der Vulkanlandschaft und den klaren Vogelsberger Nachthimmel kulinarisch erleben möchten.\n\n**ERSTER SCHRITT:** Wählen Sie im Online-Buchungskalender Ihr Wunschdatum aus und sichern Sie sich Ihr Ticket direkt mit Ihrer bevorzugten Picknick-Variante (klassisch oder vegetarisch).",
+      "ts": "2026-12-24 09:23",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-grebenhain",
+      "title": "Handwerk-Sichtbarkeit — Grebenhain  ·  Chancen",
+      "via": "gemini",
+      "text": "**Betriebstyp:** \nEin regionaler **Zimmerei- und Holzbaubetrieb** in Grebenhain (der oft tolle Arbeit leistet, aber online kaum Bilder von fertigen Projekten wie Carports, Dachstühlen oder Altbausanierungen zeigt).\n\n**Ansprache-Idee:**\n„Damit Hausbesitzer aus dem Vogelsberg bei der Suche nach einer Dachsanierung oder einem Carport direkt bei Ihnen anrufen – und nicht beim Großbetrieb aus Fulda oder Gießen: Wir sorgen dafür, dass Ihre gute Arbeit bei Google ganz oben steht.“",
+      "ts": "2026-12-24 09:22",
+      "age_min": 1
+    }
+  ],
+  "departments": [
+    {
+      "id": "Chancen",
+      "count": 4,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "handwerk-homberg-ohm",
+          "title": "Handwerk-Sichtbarkeit — Homberg (Ohm)  ·  Chancen",
+          "via": "gemini",
+          "text": "**Betriebstyp:**  \nEin lokaler **Sanitär- und Heizungsbau-Betrieb** (SHK), der sich auf moderne Heizsysteme (wie Wärmepumpen) oder Badsanierungen spezialisiert hat.\n\n**Ansprache-Idee:**  \n*„Hallo [Name], wenn Eigenheimbesitzer in Homberg und Umgebung online nach einer neuen Heizung googeln, landen sie aktuell meist bei der Konkurrenz aus dem Umland – lass uns dafür sorgen, dass die wirklich lukrativen Aufträge direkt bei dir in der Region bleiben.“*",
+          "ts": "2026-12-24 09:23",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "chancen-homberg-ohm",
+          "title": "Chancen-Scout — Homberg (Ohm)  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Werkstattservice auf Terminanfrage, der Reparaturen und Wartungen direkt beim Kunden zu Hause oder am Arbeitsplatz durchführt.\n\n**WARUM HIER:** Im hügeligen Vogelsbergkreis steigt die E-Bike-Dichte rasant, aber in Homberg fehlt ein stationärer Fachhändler, sodass Kunden für Routine-Services derzeit lange Wege nach Alsfeld oder Marburg in Kauf nehmen müssen.\n\n**ERSTER SCHRITT:** Richte einen gebrauchten Kleintransporter mit Basis-Werkzeug ein und bewirb den Service gezielt in den Homberger Ortsteilen über Lokalzeitungen, Nachbarschafts-Apps und Flyer an P+R-Parkplätzen.",
+          "ts": "2026-12-24 09:23",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "tourismus-grebenhain",
+          "title": "Vulkanregion-Tourismus — Grebenhain  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Das Paket „Vulkan-Dämmerung & Sternen-Picknick“ umfasst eine geführte Abend-Wanderung auf den Panoramawegen rund um Grebenhain inklusive regional gefülltem Rucksack und anschließender Sternenbeobachtung.\n\n**für WEN:** Das Angebot richtet sich an Paare, Romantiker und Naturgenießer, die die Stille der Vulkanlandschaft und den klaren Vogelsberger Nachthimmel kulinarisch erleben möchten.\n\n**ERSTER SCHRITT:** Wählen Sie im Online-Buchungskalender Ihr Wunschdatum aus und sichern Sie sich Ihr Ticket direkt mit Ihrer bevorzugten Picknick-Variante (klassisch oder vegetarisch).",
+          "ts": "2026-12-24 09:23",
+          "age_min": 1
+        },
+        {
+          "dept": "Chancen",
+          "agent": "handwerk-grebenhain",
+          "title": "Handwerk-Sichtbarkeit — Grebenhain  ·  Chancen",
+          "via": "gemini",
+          "text": "**Betriebstyp:** \nEin regionaler **Zimmerei- und Holzbaubetrieb** in Grebenhain (der oft tolle Arbeit leistet, aber online kaum Bilder von fertigen Projekten wie Carports, Dachstühlen oder Altbausanierungen zeigt).\n\n**Ansprache-Idee:**\n„Damit Hausbesitzer aus dem Vogelsberg bei der Suche nach einer Dachsanierung oder einem Carport direkt bei Ihnen anrufen – und nicht beim Großbetrieb aus Fulda oder Gießen: Wir sorgen dafür, dass Ihre gute Arbeit bei Google ganz oben steht.“",
+          "ts": "2026-12-24 09:22",
+          "age_min": 1
+        }
+      ]
+    },
+    {
+      "id": "Kunden",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "senioren-homberg-ohm",
+          "title": "Senioren-Alltagsdienste — Homberg (Ohm)  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS**  \nEin verlässlicher, mobiler Begleitdienst auf Augenhöhe, der ältere Menschen aus den umliegenden Ortsteilen sicher zu Einkäufen, Arztterminen und Treffpunkten ins Homberger Zentrum bringt und persönlich unterstützt.\n\n**WARUM HIER**  \nIn den 13 teils weit verstreuten Ortsteilen von Homberg (Ohm) fehlen meist Geschäfte des täglichen Bedarfs, und die hügelige Landschaft sowie der seltene Nahverkehr erschweren die eigenständige Besorgung ohne eigenes Auto erheblich.\n\n**ERSTER SCHRITT**  \nEin Abstimmungsgespräch mit dem Seniorenbeirat der Stadt Homberg (Ohm) und den örtlichen Ortsvorstehern führen, um den konkreten Bedarf in den Dörfern zu ermitteln und erste feste Fahrtage zu organisieren.",
+          "ts": "2026-12-24 09:24",
+          "age_min": 0
+        }
+      ]
+    }
+  ]
 }

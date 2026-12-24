@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T02:40Z",
+  "updated": "2026-12-24T09:24Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 5,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**Betriebstyp:** Ein lokaler **Sanitär- und Heizungsbau-Betrieb** (SHK), der sich auf moderne Heizsysteme (wie Wärmepumpen) oder Badsanierungen spezialisiert hat. **Ansprache-Idee:** *„Hallo [Name], wenn Eigenheimbesitzer in Homberg und Umgebung online nach einer neuen Heizung googeln, landen sie aktuell meist bei der Konkurrenz aus dem Umland – lass uns daf",
+        "age_min": 0
+      }
     },
     {
       "id": "Recherche",
@@ -26,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS** Ein verlässlicher, mobiler Begleitdienst auf Augenhöhe, der ältere Menschen aus den umliegenden Ortsteilen sicher zu Einkäufen, Arztterminen und Treffpunkten ins Homberger Zentrum bringt und persönlich unterstützt. **WARUM HIER** In den 13 teils weit verstreuten Ortsteilen von Homberg (Ohm) fehlen meist Geschäfte des täglichen Bedarfs, und die hügeli",
+        "age_min": 0
+      }
     },
     {
       "id": "Finanzen",
@@ -346,9 +354,9 @@
       "name": "Handwerk-Sichtbarkeit — Grebenhain",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein regionaler **Zimmerei- und Holzbaubetrieb** in Grebenhain (der oft tolle Arbeit leistet, aber online kaum Bilder von fertigen Projekten wie Carports, Dachstühlen oder Altbausanierungen zeigt). **Ansp",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "direkt-grebenhain",
@@ -364,9 +372,9 @@
       "name": "Vulkanregion-Tourismus — Grebenhain",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Das Paket „Vulkan-Dämmerung & Sternen-Picknick“ umfasst eine geführte Abend-Wanderung auf den Panoramawegen rund um Grebenhain inklusive regional gefülltem Rucksack und anschließender Sternenbeobachtung. **für W",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "senioren-grebenhain",
@@ -382,18 +390,18 @@
       "name": "Chancen-Scout — Homberg (Ohm)",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Werkstattservice auf Terminanfrage, der Reparaturen und Wartungen direkt beim Kunden zu Hause oder am Arbeitsplatz durchführt. **WARUM HIER:** Im hügeligen Vogelsbergkreis steigt ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-homberg-ohm",
       "name": "Handwerk-Sichtbarkeit — Homberg (Ohm)",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein lokaler **Sanitär- und Heizungsbau-Betrieb** (SHK), der sich auf moderne Heizsysteme (wie Wärmepumpen) oder Badsanierungen spezialisiert hat. **Ansprache-Idee:** *„Hallo [Name], wenn Eigenheimbesitze",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-homberg-ohm",
@@ -418,9 +426,9 @@
       "name": "Senioren-Alltagsdienste — Homberg (Ohm)",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS** Ein verlässlicher, mobiler Begleitdienst auf Augenhöhe, der ältere Menschen aus den umliegenden Ortsteilen sicher zu Einkäufen, Arztterminen und Treffpunkten ins Homberger Zentrum bringt und persönlich unterstütz",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-kirtorf",
@@ -1495,8 +1503,49 @@
     }
   ],
   "budget": {
-    "used": 0,
+    "used": 5,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Kunden",
+      "agent": "senioren-homberg-ohm",
+      "via": "gemini",
+      "text": "**WAS** Ein verlässlicher, mobiler Begleitdienst auf Augenhöhe, der ältere Menschen aus den umliegenden Ortsteilen sicher zu Einkäufen, Arztterminen und Treffpunkten ins Homberger Zentrum bringt und persönlich unterstützt. **WARUM HIER** In den 13 teils weit verstreuten Ortsteilen von Homberg (Ohm) fehlen meist Geschäfte des täglichen Bedarfs, und die hügeli",
+      "ts": "2026-12-24 09:24",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-homberg-ohm",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Ein lokaler **Sanitär- und Heizungsbau-Betrieb** (SHK), der sich auf moderne Heizsysteme (wie Wärmepumpen) oder Badsanierungen spezialisiert hat. **Ansprache-Idee:** *„Hallo [Name], wenn Eigenheimbesitzer in Homberg und Umgebung online nach einer neuen Heizung googeln, landen sie aktuell meist bei der Konkurrenz aus dem Umland – lass uns daf",
+      "ts": "2026-12-24 09:23",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-homberg-ohm",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Werkstattservice auf Terminanfrage, der Reparaturen und Wartungen direkt beim Kunden zu Hause oder am Arbeitsplatz durchführt. **WARUM HIER:** Im hügeligen Vogelsbergkreis steigt die E-Bike-Dichte rasant, aber in Homberg fehlt ein stationärer Fachhändler, sodass Kunden für Routine-Services derzeit lange Wege nach Alsf",
+      "ts": "2026-12-24 09:23",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-grebenhain",
+      "via": "gemini",
+      "text": "**WAS:** Das Paket „Vulkan-Dämmerung & Sternen-Picknick“ umfasst eine geführte Abend-Wanderung auf den Panoramawegen rund um Grebenhain inklusive regional gefülltem Rucksack und anschließender Sternenbeobachtung. **für WEN:** Das Angebot richtet sich an Paare, Romantiker und Naturgenießer, die die Stille der Vulkanlandschaft und den klaren Vogelsberger Nacht",
+      "ts": "2026-12-24 09:23",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-grebenhain",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Ein regionaler **Zimmerei- und Holzbaubetrieb** in Grebenhain (der oft tolle Arbeit leistet, aber online kaum Bilder von fertigen Projekten wie Carports, Dachstühlen oder Altbausanierungen zeigt). **Ansprache-Idee:** „Damit Hausbesitzer aus dem Vogelsberg bei der Suche nach einer Dachsanierung oder einem Carport direkt bei Ihnen anrufen – un",
+      "ts": "2026-12-24 09:22",
+      "age_min": 1
+    }
+  ]
 }
