@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:24Z",
+  "updated": "2026-12-24T16:44Z",
   "agents_total": 162,
   "worked": 5,
   "departments": [
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**Betriebstyp:** Ein lokaler **Sanitär- und Heizungsbau-Betrieb** (SHK), der sich auf moderne Heizsysteme (wie Wärmepumpen) oder Badsanierungen spezialisiert hat. **Ansprache-Idee:** *„Hallo [Name], wenn Eigenheimbesitzer in Homberg und Umgebung online nach einer neuen Heizung googeln, landen sie aktuell meist bei der Konkurrenz aus dem Umland – lass uns daf",
+        "text": "**WAS** Ein mobiler Reinigungs- und Inspektionsservice speziell für Photovoltaikanlagen auf landwirtschaftlichen Scheunendächern und Gewerbehallen. **WARUM HIER** Mücke bietet durch seine Schnittstelle aus A5-Anbindung und flächenintensiver Landwirtschaft im Vogelsbergkreis unzählige PV-Altanlagen, deren Betreiber wegen verschmutzter Module bares Geld verlie",
         "age_min": 0
       }
     },
@@ -32,7 +32,7 @@
       "count": 32,
       "latest": {
         "via": "gemini",
-        "text": "**WAS** Ein verlässlicher, mobiler Begleitdienst auf Augenhöhe, der ältere Menschen aus den umliegenden Ortsteilen sicher zu Einkäufen, Arztterminen und Treffpunkten ins Homberger Zentrum bringt und persönlich unterstützt. **WARUM HIER** In den 13 teils weit verstreuten Ortsteilen von Homberg (Ohm) fehlen meist Geschäfte des täglichen Bedarfs, und die hügeli",
+        "text": "**WAS:** Ein respektvoller, ehrenamtlicher Nachbarschafts-Fahrdienst („Kirtorfer Dorf-Mobil“), der ältere Menschen auf Augenhöhe zu Arztterminen, Besorgungen oder Gemeinschaftstreffen begleitet. **WARUM HIER:** In den sieben weit verstreuten Ortsteilen von Kirtorf ist der öffentliche Nahverkehr spärlich, weshalb dieser Dienst die eigenständige Lebensführung ",
         "age_min": 0
       }
     },
@@ -354,9 +354,9 @@
       "name": "Handwerk-Sichtbarkeit — Grebenhain",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Ein regionaler **Zimmerei- und Holzbaubetrieb** in Grebenhain (der oft tolle Arbeit leistet, aber online kaum Bilder von fertigen Projekten wie Carports, Dachstühlen oder Altbausanierungen zeigt). **Ansp",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-grebenhain",
@@ -372,9 +372,9 @@
       "name": "Vulkanregion-Tourismus — Grebenhain",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Das Paket „Vulkan-Dämmerung & Sternen-Picknick“ umfasst eine geführte Abend-Wanderung auf den Panoramawegen rund um Grebenhain inklusive regional gefülltem Rucksack und anschließender Sternenbeobachtung. **für W",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-grebenhain",
@@ -390,18 +390,18 @@
       "name": "Chancen-Scout — Homberg (Ohm)",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Werkstattservice auf Terminanfrage, der Reparaturen und Wartungen direkt beim Kunden zu Hause oder am Arbeitsplatz durchführt. **WARUM HIER:** Im hügeligen Vogelsbergkreis steigt ",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-homberg-ohm",
       "name": "Handwerk-Sichtbarkeit — Homberg (Ohm)",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Ein lokaler **Sanitär- und Heizungsbau-Betrieb** (SHK), der sich auf moderne Heizsysteme (wie Wärmepumpen) oder Badsanierungen spezialisiert hat. **Ansprache-Idee:** *„Hallo [Name], wenn Eigenheimbesitze",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-homberg-ohm",
@@ -426,36 +426,36 @@
       "name": "Senioren-Alltagsdienste — Homberg (Ohm)",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS** Ein verlässlicher, mobiler Begleitdienst auf Augenhöhe, der ältere Menschen aus den umliegenden Ortsteilen sicher zu Einkäufen, Arztterminen und Treffpunkten ins Homberger Zentrum bringt und persönlich unterstütz",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-kirtorf",
       "name": "Chancen-Scout — Kirtorf",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Spezialservice für die chemiefreie Reinigung und Ertragsoptimierung von Photovoltaikanlagen auf landwirtschaftlichen Scheunendächern. **WARUM HIER:** Kirtorf ist stark landwirtschaftlich geprägt mit ",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "handwerk-kirtorf",
       "name": "Handwerk-Sichtbarkeit — Kirtorf",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein regionaler **SHK-Betrieb (Heizung, Sanitär & Klima)** in Kirtorf. *(Gerade bei Themen wie Heizungstausch/Wärmepumpen oder Notdiensten suchen Hausbesitzer im Vogelsbergkreis zuerst auf dem Smartphone ",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "direkt-kirtorf",
       "name": "Direktvermarktung — Kirtorf",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Idee:** Die „Vogelsberger Feierabend-Kiste“ **WAS:** Eine wöchentlich wechselnde Abo-Box vollgepackt mit bodenständigen Grundnahrungsmitteln (Eier, Brot, Hausmacher Wurst, Saison-Gemüse) von Kirtorfer Höfen, die rund u",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-kirtorf",
@@ -471,18 +471,18 @@
       "name": "Senioren-Alltagsdienste — Kirtorf",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein respektvoller, ehrenamtlicher Nachbarschafts-Fahrdienst („Kirtorfer Dorf-Mobil“), der ältere Menschen auf Augenhöhe zu Arztterminen, Besorgungen oder Gemeinschaftstreffen begleitet. **WARUM HIER:** In den si",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-muecke",
       "name": "Chancen-Scout — Muecke",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS** Ein mobiler Reinigungs- und Inspektionsservice speziell für Photovoltaikanlagen auf landwirtschaftlichen Scheunendächern und Gewerbehallen. **WARUM HIER** Mücke bietet durch seine Schnittstelle aus A5-Anbindung u",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-muecke",
@@ -1503,48 +1503,48 @@
     }
   ],
   "budget": {
-    "used": 5,
+    "used": 10,
     "cap": 600
   },
   "recent": [
     {
+      "dept": "Chancen",
+      "agent": "chancen-muecke",
+      "via": "gemini",
+      "text": "**WAS** Ein mobiler Reinigungs- und Inspektionsservice speziell für Photovoltaikanlagen auf landwirtschaftlichen Scheunendächern und Gewerbehallen. **WARUM HIER** Mücke bietet durch seine Schnittstelle aus A5-Anbindung und flächenintensiver Landwirtschaft im Vogelsbergkreis unzählige PV-Altanlagen, deren Betreiber wegen verschmutzter Module bares Geld verlie",
+      "ts": "2026-12-24 16:44",
+      "age_min": 0
+    },
+    {
       "dept": "Kunden",
-      "agent": "senioren-homberg-ohm",
+      "agent": "senioren-kirtorf",
       "via": "gemini",
-      "text": "**WAS** Ein verlässlicher, mobiler Begleitdienst auf Augenhöhe, der ältere Menschen aus den umliegenden Ortsteilen sicher zu Einkäufen, Arztterminen und Treffpunkten ins Homberger Zentrum bringt und persönlich unterstützt. **WARUM HIER** In den 13 teils weit verstreuten Ortsteilen von Homberg (Ohm) fehlen meist Geschäfte des täglichen Bedarfs, und die hügeli",
-      "ts": "2026-12-24 09:24",
+      "text": "**WAS:** Ein respektvoller, ehrenamtlicher Nachbarschafts-Fahrdienst („Kirtorfer Dorf-Mobil“), der ältere Menschen auf Augenhöhe zu Arztterminen, Besorgungen oder Gemeinschaftstreffen begleitet. **WARUM HIER:** In den sieben weit verstreuten Ortsteilen von Kirtorf ist der öffentliche Nahverkehr spärlich, weshalb dieser Dienst die eigenständige Lebensführung ",
+      "ts": "2026-12-24 16:43",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "handwerk-homberg-ohm",
+      "agent": "direkt-kirtorf",
       "via": "gemini",
-      "text": "**Betriebstyp:** Ein lokaler **Sanitär- und Heizungsbau-Betrieb** (SHK), der sich auf moderne Heizsysteme (wie Wärmepumpen) oder Badsanierungen spezialisiert hat. **Ansprache-Idee:** *„Hallo [Name], wenn Eigenheimbesitzer in Homberg und Umgebung online nach einer neuen Heizung googeln, landen sie aktuell meist bei der Konkurrenz aus dem Umland – lass uns daf",
-      "ts": "2026-12-24 09:23",
+      "text": "**Idee:** Die „Vogelsberger Feierabend-Kiste“ **WAS:** Eine wöchentlich wechselnde Abo-Box vollgepackt mit bodenständigen Grundnahrungsmitteln (Eier, Brot, Hausmacher Wurst, Saison-Gemüse) von Kirtorfer Höfen, die rund um die Uhr an einer gekühlten Abholstation an der B62 bereitsteht. **fuer WEN:** Für berufstätige Pendler und Familien aus Kirtorf und Umgebu",
+      "ts": "2026-12-24 16:43",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-homberg-ohm",
+      "agent": "handwerk-kirtorf",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Werkstattservice auf Terminanfrage, der Reparaturen und Wartungen direkt beim Kunden zu Hause oder am Arbeitsplatz durchführt. **WARUM HIER:** Im hügeligen Vogelsbergkreis steigt die E-Bike-Dichte rasant, aber in Homberg fehlt ein stationärer Fachhändler, sodass Kunden für Routine-Services derzeit lange Wege nach Alsf",
-      "ts": "2026-12-24 09:23",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-grebenhain",
-      "via": "gemini",
-      "text": "**WAS:** Das Paket „Vulkan-Dämmerung & Sternen-Picknick“ umfasst eine geführte Abend-Wanderung auf den Panoramawegen rund um Grebenhain inklusive regional gefülltem Rucksack und anschließender Sternenbeobachtung. **für WEN:** Das Angebot richtet sich an Paare, Romantiker und Naturgenießer, die die Stille der Vulkanlandschaft und den klaren Vogelsberger Nacht",
-      "ts": "2026-12-24 09:23",
+      "text": "**Betriebstyp:** Ein regionaler **SHK-Betrieb (Heizung, Sanitär & Klima)** in Kirtorf. *(Gerade bei Themen wie Heizungstausch/Wärmepumpen oder Notdiensten suchen Hausbesitzer im Vogelsbergkreis zuerst auf dem Smartphone – wer da bei Google fehlt, überlässt die lukrativen Aufträge den Betrieben aus Alsfeld oder Stadtallendorf.)* **Ansprache-Idee (1 Satz):** „",
+      "ts": "2026-12-24 16:43",
       "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "handwerk-grebenhain",
+      "agent": "chancen-kirtorf",
       "via": "gemini",
-      "text": "**Betriebstyp:** Ein regionaler **Zimmerei- und Holzbaubetrieb** in Grebenhain (der oft tolle Arbeit leistet, aber online kaum Bilder von fertigen Projekten wie Carports, Dachstühlen oder Altbausanierungen zeigt). **Ansprache-Idee:** „Damit Hausbesitzer aus dem Vogelsberg bei der Suche nach einer Dachsanierung oder einem Carport direkt bei Ihnen anrufen – un",
-      "ts": "2026-12-24 09:22",
+      "text": "**WAS:** Ein mobiler Spezialservice für die chemiefreie Reinigung und Ertragsoptimierung von Photovoltaikanlagen auf landwirtschaftlichen Scheunendächern. **WARUM HIER:** Kirtorf ist stark landwirtschaftlich geprägt mit einer hohen Dichte an großflächigen PV-Dachanlagen, die durch Agrarstaub und Viehhaltung schnell an Leistung verlieren, während es vor Ort k",
+      "ts": "2026-12-24 16:42",
       "age_min": 1
     }
   ]
