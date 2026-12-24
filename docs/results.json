@@ -1,93 +1,111 @@
 {
-  "updated": "2026-12-24 16:44 UTC",
-  "total_results": 5,
+  "updated": "2026-12-24 21:36 UTC",
+  "total_results": 6,
   "total_depts": 2,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "chancen-muecke",
-      "title": "Chancen-Scout — Muecke  ·  Chancen",
+      "agent": "chancen-romrod",
+      "title": "Chancen-Scout — Romrod  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS**\nEin mobiler Reinigungs- und Inspektionsservice speziell für Photovoltaikanlagen auf landwirtschaftlichen Scheunendächern und Gewerbehallen.\n\n**WARUM HIER**\nMücke bietet durch seine Schnittstelle aus A5-Anbindung und flächenintensiver Landwirtschaft im Vogelsbergkreis unzählige PV-Altanlagen, deren Betreiber wegen verschmutzter Module bares Geld verlieren und von großen Dienstleistern kaum bedient werden.\n\n**ERSTER SCHRITT**\nEin professionelles Teleskopstangen-Reinigungsset kaufen oder mieten und direkt fünf Landwirte in Nieder-Ohmen oder Flensungen für ein kostenloses Test-Saubermachen eines Dachabschnitts ansprechen.",
-      "ts": "2026-12-24 16:44",
+      "text": "**WAS:** Ein schlanker Verleih- und Aufbauservice für Premium-Eventequipment (z. B. Fotoboxen, Audio-Gästebücher, XL-Holzspiele und Lichterketten) inklusive Vor-Ort-Lieferung.\n\n**WARUM HIER:** Schloss Romrod ist ein überregionaler Hochzeits-Hotspot mit wöchentlich wechselnden, kaufkräftigen Gesellschaften, die wegen langer Anreisewege kein eigenes Equipment transportieren wollen.\n\n**ERSTER SCHRITT:** Erstelle eine simple Website mit drei festen Miet-Paketen und stelle dein Angebot persönlich beim Event-Team von Schloss Romrod sowie den umliegenden Pensionen vor.",
+      "ts": "2026-12-24 21:36",
       "age_min": 0
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-kirtorf",
-      "title": "Senioren-Alltagsdienste — Kirtorf  ·  Kunden",
+      "agent": "senioren-muecke",
+      "title": "Senioren-Alltagsdienste — Muecke  ·  Kunden",
       "via": "gemini",
-      "text": "**WAS:** \nEin respektvoller, ehrenamtlicher Nachbarschafts-Fahrdienst („Kirtorfer Dorf-Mobil“), der ältere Menschen auf Augenhöhe zu Arztterminen, Besorgungen oder Gemeinschaftstreffen begleitet.\n\n**WARUM HIER:** \nIn den sieben weit verstreuten Ortsteilen von Kirtorf ist der öffentliche Nahverkehr spärlich, weshalb dieser Dienst die eigenständige Lebensführung und die soziale Teilhabe der Hochbetagten im Vogelsbergkreis sichert.\n\n**ERSTER SCHRITT:** \nIn Zusammenarbeit mit der Stadt Kirtorf wird eine einfache, feste Telefon-Sprechstunde im Rathaus eingerichtet und ein Aufruf an verlässliche, ehrenamtliche Fahrerinnen und Fahrer gestartet.",
-      "ts": "2026-12-24 16:43",
+      "text": "**WAS:** \nDas „Dorf-Mobil Mücke“ ist ein respektvoller Begleit- und Botendienst, der Senioren sicher zu Arztterminen, Einkäufen oder sozialen Treffpunkten fährt und sie bei alltäglichen Wegen auf Augenhöhe unterstützt.\n\n**WARUM HIER:** \nIn einer Gemeinde aus zwölf weit verstreuten Ortsteilen mit stark konzentrierter Infrastruktur bewahrt dieser Dienst die Selbstständigkeit der Älteren und verhindert Einsamkeit in den kleineren Dörfern.\n\n**ERSTER SCHRITT:** \nGemeinsam mit der Gemeindeverwaltung und den Ortsbeiräten wird ein runder Tisch initiiert, um ehrenamtliche Fahrerinnen und Fahrer aus den Dörfern zu gewinnen und feste wöchentliche Routen abzustimmen.",
+      "ts": "2026-12-24 21:36",
       "age_min": 0
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-kirtorf",
-      "title": "Direktvermarktung — Kirtorf  ·  Chancen",
+      "agent": "handwerk-muecke",
+      "title": "Handwerk-Sichtbarkeit — Muecke  ·  Chancen",
       "via": "gemini",
-      "text": "**Idee:** Die „Vogelsberger Feierabend-Kiste“\n\n**WAS:** Eine wöchentlich wechselnde Abo-Box vollgepackt mit bodenständigen Grundnahrungsmitteln (Eier, Brot, Hausmacher Wurst, Saison-Gemüse) von Kirtorfer Höfen, die rund um die Uhr an einer gekühlten Abholstation an der B62 bereitsteht.\n\n**fuer WEN:** Für berufstätige Pendler und Familien aus Kirtorf und Umgebung, die ehrliche, heimische Lebensmittel schätzen, aber es zeitlich nicht in die einzelnen Hofläden schaffen.\n\n**ERSTER SCHRITT:** Drei bis vier lokale Erzeuger aus den Kirtorfer Ortsteilen an einen Tisch holen, um ein fixes Basissortiment abzustimmen und einen gut erreichbaren Stellplatz für die Kühlstation zu finden.",
-      "ts": "2026-12-24 16:43",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-kirtorf",
-      "title": "Handwerk-Sichtbarkeit — Kirtorf  ·  Chancen",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Ein regionaler **SHK-Betrieb (Heizung, Sanitär & Klima)** in Kirtorf. \n\n*(Gerade bei Themen wie Heizungstausch/Wärmepumpen oder Notdiensten suchen Hausbesitzer im Vogelsbergkreis zuerst auf dem Smartphone – wer da bei Google fehlt, überlässt die lukrativen Aufträge den Betrieben aus Alsfeld oder Stadtallendorf.)*\n\n**Ansprache-Idee (1 Satz):**\n„Hallo [Name], wenn Hausbesitzer aus Kirtorf und Umgebung auf Google nach einer neuen Heizung oder einem Handwerker suchen, landen sie aktuell meist bei der Konkurrenz aus den Nachbarstädten – wollen wir dafür sorgen, dass die Anrufe aus der Region künftig direkt auf Ihrem Handy landen?“",
-      "ts": "2026-12-24 16:43",
+      "text": "**Betriebstyp:**  \nEin **Sanitär- und Heizungsbaubetrieb** (z. B. in den größeren Ortsteilen wie Nieder-Ohmen oder Merlau).\n\n**Ansprache-Idee (1 Satz):**  \n„Hallo [Name], wenn Mücker Hausbesitzer auf Google nach einer neuen Heizung oder Badrenovierung suchen, finden sie aktuell meist die Konkurrenz aus Grünberg oder Alsfeld – wollen wir sorgen, dass diese lukrativen Aufträge direkt bei Ihnen im Ort landen?“",
+      "ts": "2026-12-24 21:35",
       "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-kirtorf",
-      "title": "Chancen-Scout — Kirtorf  ·  Chancen",
+      "agent": "tourismus-kirtorf",
+      "title": "Vulkanregion-Tourismus — Kirtorf  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler Spezialservice für die chemiefreie Reinigung und Ertragsoptimierung von Photovoltaikanlagen auf landwirtschaftlichen Scheunendächern.\n\n**WARUM HIER:** Kirtorf ist stark landwirtschaftlich geprägt mit einer hohen Dichte an großflächigen PV-Dachanlagen, die durch Agrarstaub und Viehhaltung schnell an Leistung verlieren, während es vor Ort kaum spezialisierte Reinigungsanbieter gibt.\n\n**ERSTER SCHRITT:** Schaffen Sie ein einfaches, mobiles Reinstwasser-Reinigungsset an und bieten Sie drei Kirtorfer Landwirten eine kostenlose Demo-Reinigung von je zwei Modulreihen an, um mit den Vorher-Nachher-Ergebnissen direkt im Dorf zu werben.",
-      "ts": "2026-12-24 16:42",
+      "text": "**WAS:** Eine geführte Dämmerungswanderung durch das Kirtorfer Gleental mit spannenden Einblicken in die Vulkanhistorie und einem anschließenden Picknick voller regionaler Vogelsberger Spezialitäten.\n\n**für WEN:** Ideal für Naturgenießer, Paare und kleine Gruppen, die Entschleunigung suchen und die Heimat mit allen Sinnen entdecken möchten.\n\n**ERSTER SCHRITT:** Wähle auf unserer Plattform deinen Wunschtermin aus und sichere dir dein Ticket inklusive Vulkan-Vesper-Paket direkt online.",
+      "ts": "2026-12-24 21:35",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-muecke",
+      "title": "Vulkanregion-Tourismus — Muecke  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** \n„Vulkan-Erz & Picknick-Tour“ – Eine geführte E-Bike-Erlebnistour durch Mücke entlang des historischen Erzwanderwegs inklusive eines reich gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten.\n\n**für WEN:** \nDieses Angebot richtet sich an Genussradler, Naturbegeisterte und Paare, die die faszinierende Bergbau- und Vulkan-Geschichte der Region entspannt auf zwei Rädern erkunden möchten.\n\n**ERSTER SCHRITT:** \nWählen Sie auf unserer Plattform einfach Ihren Wunschtermin aus und buchen Sie Ihr Komplettpaket aus Guide, Leih-E-Bike und regionaler Verpflegung direkt online.",
+      "ts": "2026-12-24 21:35",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-muecke",
+      "title": "Direktvermarktung — Muecke  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** \nDie „Vogelsberger Feierabend-Kiste“ – ein 24/7-Regio-Automat direkt am Bahnhof Mücke, bestückt mit frischem Landbrot, eingekochten Hof-Gerichten im Glas und saisonalem Gemüse für die schnelle Alltagsküche.\n\n**fuer WEN:** \nFür Pendler und Vielbeschäftigte aus Mücke und Umgebung, die nach Feierabend ohne Supermarkt-Stress ehrliche Lebensmittel direkt aus der Nachbarschaft wollen.\n\n**ERSTER SCHRITT:** \nMit der Gemeinde Mücke den Stellplatz am Bahnhof klären und parallel drei passende Höfe aus dem Vogelsberg für das Start-Sortiment gewinnen.",
+      "ts": "2026-12-24 21:34",
       "age_min": 1
     }
   ],
   "departments": [
     {
       "id": "Chancen",
-      "count": 4,
+      "count": 5,
       "items": [
         {
           "dept": "Chancen",
-          "agent": "chancen-muecke",
-          "title": "Chancen-Scout — Muecke  ·  Chancen",
+          "agent": "chancen-romrod",
+          "title": "Chancen-Scout — Romrod  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS**\nEin mobiler Reinigungs- und Inspektionsservice speziell für Photovoltaikanlagen auf landwirtschaftlichen Scheunendächern und Gewerbehallen.\n\n**WARUM HIER**\nMücke bietet durch seine Schnittstelle aus A5-Anbindung und flächenintensiver Landwirtschaft im Vogelsbergkreis unzählige PV-Altanlagen, deren Betreiber wegen verschmutzter Module bares Geld verlieren und von großen Dienstleistern kaum bedient werden.\n\n**ERSTER SCHRITT**\nEin professionelles Teleskopstangen-Reinigungsset kaufen oder mieten und direkt fünf Landwirte in Nieder-Ohmen oder Flensungen für ein kostenloses Test-Saubermachen eines Dachabschnitts ansprechen.",
-          "ts": "2026-12-24 16:44",
+          "text": "**WAS:** Ein schlanker Verleih- und Aufbauservice für Premium-Eventequipment (z. B. Fotoboxen, Audio-Gästebücher, XL-Holzspiele und Lichterketten) inklusive Vor-Ort-Lieferung.\n\n**WARUM HIER:** Schloss Romrod ist ein überregionaler Hochzeits-Hotspot mit wöchentlich wechselnden, kaufkräftigen Gesellschaften, die wegen langer Anreisewege kein eigenes Equipment transportieren wollen.\n\n**ERSTER SCHRITT:** Erstelle eine simple Website mit drei festen Miet-Paketen und stelle dein Angebot persönlich beim Event-Team von Schloss Romrod sowie den umliegenden Pensionen vor.",
+          "ts": "2026-12-24 21:36",
           "age_min": 0
         },
         {
           "dept": "Chancen",
-          "agent": "direkt-kirtorf",
-          "title": "Direktvermarktung — Kirtorf  ·  Chancen",
+          "agent": "handwerk-muecke",
+          "title": "Handwerk-Sichtbarkeit — Muecke  ·  Chancen",
           "via": "gemini",
-          "text": "**Idee:** Die „Vogelsberger Feierabend-Kiste“\n\n**WAS:** Eine wöchentlich wechselnde Abo-Box vollgepackt mit bodenständigen Grundnahrungsmitteln (Eier, Brot, Hausmacher Wurst, Saison-Gemüse) von Kirtorfer Höfen, die rund um die Uhr an einer gekühlten Abholstation an der B62 bereitsteht.\n\n**fuer WEN:** Für berufstätige Pendler und Familien aus Kirtorf und Umgebung, die ehrliche, heimische Lebensmittel schätzen, aber es zeitlich nicht in die einzelnen Hofläden schaffen.\n\n**ERSTER SCHRITT:** Drei bis vier lokale Erzeuger aus den Kirtorfer Ortsteilen an einen Tisch holen, um ein fixes Basissortiment abzustimmen und einen gut erreichbaren Stellplatz für die Kühlstation zu finden.",
-          "ts": "2026-12-24 16:43",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "handwerk-kirtorf",
-          "title": "Handwerk-Sichtbarkeit — Kirtorf  ·  Chancen",
-          "via": "gemini",
-          "text": "**Betriebstyp:** Ein regionaler **SHK-Betrieb (Heizung, Sanitär & Klima)** in Kirtorf. \n\n*(Gerade bei Themen wie Heizungstausch/Wärmepumpen oder Notdiensten suchen Hausbesitzer im Vogelsbergkreis zuerst auf dem Smartphone – wer da bei Google fehlt, überlässt die lukrativen Aufträge den Betrieben aus Alsfeld oder Stadtallendorf.)*\n\n**Ansprache-Idee (1 Satz):**\n„Hallo [Name], wenn Hausbesitzer aus Kirtorf und Umgebung auf Google nach einer neuen Heizung oder einem Handwerker suchen, landen sie aktuell meist bei der Konkurrenz aus den Nachbarstädten – wollen wir dafür sorgen, dass die Anrufe aus der Region künftig direkt auf Ihrem Handy landen?“",
-          "ts": "2026-12-24 16:43",
+          "text": "**Betriebstyp:**  \nEin **Sanitär- und Heizungsbaubetrieb** (z. B. in den größeren Ortsteilen wie Nieder-Ohmen oder Merlau).\n\n**Ansprache-Idee (1 Satz):**  \n„Hallo [Name], wenn Mücker Hausbesitzer auf Google nach einer neuen Heizung oder Badrenovierung suchen, finden sie aktuell meist die Konkurrenz aus Grünberg oder Alsfeld – wollen wir sorgen, dass diese lukrativen Aufträge direkt bei Ihnen im Ort landen?“",
+          "ts": "2026-12-24 21:35",
           "age_min": 1
         },
         {
           "dept": "Chancen",
-          "agent": "chancen-kirtorf",
-          "title": "Chancen-Scout — Kirtorf  ·  Chancen",
+          "agent": "tourismus-kirtorf",
+          "title": "Vulkanregion-Tourismus — Kirtorf  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** Ein mobiler Spezialservice für die chemiefreie Reinigung und Ertragsoptimierung von Photovoltaikanlagen auf landwirtschaftlichen Scheunendächern.\n\n**WARUM HIER:** Kirtorf ist stark landwirtschaftlich geprägt mit einer hohen Dichte an großflächigen PV-Dachanlagen, die durch Agrarstaub und Viehhaltung schnell an Leistung verlieren, während es vor Ort kaum spezialisierte Reinigungsanbieter gibt.\n\n**ERSTER SCHRITT:** Schaffen Sie ein einfaches, mobiles Reinstwasser-Reinigungsset an und bieten Sie drei Kirtorfer Landwirten eine kostenlose Demo-Reinigung von je zwei Modulreihen an, um mit den Vorher-Nachher-Ergebnissen direkt im Dorf zu werben.",
-          "ts": "2026-12-24 16:42",
+          "text": "**WAS:** Eine geführte Dämmerungswanderung durch das Kirtorfer Gleental mit spannenden Einblicken in die Vulkanhistorie und einem anschließenden Picknick voller regionaler Vogelsberger Spezialitäten.\n\n**für WEN:** Ideal für Naturgenießer, Paare und kleine Gruppen, die Entschleunigung suchen und die Heimat mit allen Sinnen entdecken möchten.\n\n**ERSTER SCHRITT:** Wähle auf unserer Plattform deinen Wunschtermin aus und sichere dir dein Ticket inklusive Vulkan-Vesper-Paket direkt online.",
+          "ts": "2026-12-24 21:35",
+          "age_min": 1
+        },
+        {
+          "dept": "Chancen",
+          "agent": "tourismus-muecke",
+          "title": "Vulkanregion-Tourismus — Muecke  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** \n„Vulkan-Erz & Picknick-Tour“ – Eine geführte E-Bike-Erlebnistour durch Mücke entlang des historischen Erzwanderwegs inklusive eines reich gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten.\n\n**für WEN:** \nDieses Angebot richtet sich an Genussradler, Naturbegeisterte und Paare, die die faszinierende Bergbau- und Vulkan-Geschichte der Region entspannt auf zwei Rädern erkunden möchten.\n\n**ERSTER SCHRITT:** \nWählen Sie auf unserer Plattform einfach Ihren Wunschtermin aus und buchen Sie Ihr Komplettpaket aus Guide, Leih-E-Bike und regionaler Verpflegung direkt online.",
+          "ts": "2026-12-24 21:35",
+          "age_min": 1
+        },
+        {
+          "dept": "Chancen",
+          "agent": "direkt-muecke",
+          "title": "Direktvermarktung — Muecke  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** \nDie „Vogelsberger Feierabend-Kiste“ – ein 24/7-Regio-Automat direkt am Bahnhof Mücke, bestückt mit frischem Landbrot, eingekochten Hof-Gerichten im Glas und saisonalem Gemüse für die schnelle Alltagsküche.\n\n**fuer WEN:** \nFür Pendler und Vielbeschäftigte aus Mücke und Umgebung, die nach Feierabend ohne Supermarkt-Stress ehrliche Lebensmittel direkt aus der Nachbarschaft wollen.\n\n**ERSTER SCHRITT:** \nMit der Gemeinde Mücke den Stellplatz am Bahnhof klären und parallel drei passende Höfe aus dem Vogelsberg für das Start-Sortiment gewinnen.",
+          "ts": "2026-12-24 21:34",
           "age_min": 1
         }
       ]
@@ -98,11 +116,11 @@
       "items": [
         {
           "dept": "Kunden",
-          "agent": "senioren-kirtorf",
-          "title": "Senioren-Alltagsdienste — Kirtorf  ·  Kunden",
+          "agent": "senioren-muecke",
+          "title": "Senioren-Alltagsdienste — Muecke  ·  Kunden",
           "via": "gemini",
-          "text": "**WAS:** \nEin respektvoller, ehrenamtlicher Nachbarschafts-Fahrdienst („Kirtorfer Dorf-Mobil“), der ältere Menschen auf Augenhöhe zu Arztterminen, Besorgungen oder Gemeinschaftstreffen begleitet.\n\n**WARUM HIER:** \nIn den sieben weit verstreuten Ortsteilen von Kirtorf ist der öffentliche Nahverkehr spärlich, weshalb dieser Dienst die eigenständige Lebensführung und die soziale Teilhabe der Hochbetagten im Vogelsbergkreis sichert.\n\n**ERSTER SCHRITT:** \nIn Zusammenarbeit mit der Stadt Kirtorf wird eine einfache, feste Telefon-Sprechstunde im Rathaus eingerichtet und ein Aufruf an verlässliche, ehrenamtliche Fahrerinnen und Fahrer gestartet.",
-          "ts": "2026-12-24 16:43",
+          "text": "**WAS:** \nDas „Dorf-Mobil Mücke“ ist ein respektvoller Begleit- und Botendienst, der Senioren sicher zu Arztterminen, Einkäufen oder sozialen Treffpunkten fährt und sie bei alltäglichen Wegen auf Augenhöhe unterstützt.\n\n**WARUM HIER:** \nIn einer Gemeinde aus zwölf weit verstreuten Ortsteilen mit stark konzentrierter Infrastruktur bewahrt dieser Dienst die Selbstständigkeit der Älteren und verhindert Einsamkeit in den kleineren Dörfern.\n\n**ERSTER SCHRITT:** \nGemeinsam mit der Gemeindeverwaltung und den Ortsbeiräten wird ein runder Tisch initiiert, um ehrenamtliche Fahrerinnen und Fahrer aus den Dörfern zu gewinnen und feste wöchentliche Routen abzustimmen.",
+          "ts": "2026-12-24 21:36",
           "age_min": 0
         }
       ]
