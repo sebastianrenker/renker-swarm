@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-24T21:36Z",
+  "updated": "2026-12-25T01:49Z",
   "agents_total": 162,
-  "worked": 6,
+  "worked": 0,
   "departments": [
     {
       "id": "Kommando",
@@ -11,11 +11,7 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS:** Ein schlanker Verleih- und Aufbauservice für Premium-Eventequipment (z. B. Fotoboxen, Audio-Gästebücher, XL-Holzspiele und Lichterketten) inklusive Vor-Ort-Lieferung. **WARUM HIER:** Schloss Romrod ist ein überregionaler Hochzeits-Hotspot mit wöchentlich wechselnden, kaufkräftigen Gesellschaften, die wegen langer Anreisewege kein eigenes Equipment t",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Recherche",
@@ -30,11 +26,7 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS:** Das „Dorf-Mobil Mücke“ ist ein respektvoller Begleit- und Botendienst, der Senioren sicher zu Arztterminen, Einkäufen oder sozialen Treffpunkten fährt und sie bei alltäglichen Wegen auf Augenhöhe unterstützt. **WARUM HIER:** In einer Gemeinde aus zwölf weit verstreuten Ortsteilen mit stark konzentrierter Infrastruktur bewahrt dieser Dienst die Selbs",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Finanzen",
@@ -462,9 +454,9 @@
       "name": "Vulkanregion-Tourismus — Kirtorf",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Eine geführte Dämmerungswanderung durch das Kirtorfer Gleental mit spannenden Einblicken in die Vulkanhistorie und einem anschließenden Picknick voller regionaler Vogelsberger Spezialitäten. **für WEN:** Ideal f",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-kirtorf",
@@ -489,45 +481,45 @@
       "name": "Handwerk-Sichtbarkeit — Muecke",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Ein **Sanitär- und Heizungsbaubetrieb** (z. B. in den größeren Ortsteilen wie Nieder-Ohmen oder Merlau). **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Mücker Hausbesitzer auf Google nach einer neuen H",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-muecke",
       "name": "Direktvermarktung — Muecke",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Vogelsberger Feierabend-Kiste“ – ein 24/7-Regio-Automat direkt am Bahnhof Mücke, bestückt mit frischem Landbrot, eingekochten Hof-Gerichten im Glas und saisonalem Gemüse für die schnelle Alltagsküche. **fue",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-muecke",
       "name": "Vulkanregion-Tourismus — Muecke",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** „Vulkan-Erz & Picknick-Tour“ – Eine geführte E-Bike-Erlebnistour durch Mücke entlang des historischen Erzwanderwegs inklusive eines reich gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten. **für ",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-muecke",
       "name": "Senioren-Alltagsdienste — Muecke",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Das „Dorf-Mobil Mücke“ ist ein respektvoller Begleit- und Botendienst, der Senioren sicher zu Arztterminen, Einkäufen oder sozialen Treffpunkten fährt und sie bei alltäglichen Wegen auf Augenhöhe unterstützt. **",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-romrod",
       "name": "Chancen-Scout — Romrod",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein schlanker Verleih- und Aufbauservice für Premium-Eventequipment (z. B. Fotoboxen, Audio-Gästebücher, XL-Holzspiele und Lichterketten) inklusive Vor-Ort-Lieferung. **WARUM HIER:** Schloss Romrod ist ein überr",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-romrod",
@@ -1503,57 +1495,8 @@
     }
   ],
   "budget": {
-    "used": 16,
+    "used": 0,
     "cap": 600
   },
-  "recent": [
-    {
-      "dept": "Chancen",
-      "agent": "chancen-romrod",
-      "via": "gemini",
-      "text": "**WAS:** Ein schlanker Verleih- und Aufbauservice für Premium-Eventequipment (z. B. Fotoboxen, Audio-Gästebücher, XL-Holzspiele und Lichterketten) inklusive Vor-Ort-Lieferung. **WARUM HIER:** Schloss Romrod ist ein überregionaler Hochzeits-Hotspot mit wöchentlich wechselnden, kaufkräftigen Gesellschaften, die wegen langer Anreisewege kein eigenes Equipment t",
-      "ts": "2026-12-24 21:36",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-muecke",
-      "via": "gemini",
-      "text": "**WAS:** Das „Dorf-Mobil Mücke“ ist ein respektvoller Begleit- und Botendienst, der Senioren sicher zu Arztterminen, Einkäufen oder sozialen Treffpunkten fährt und sie bei alltäglichen Wegen auf Augenhöhe unterstützt. **WARUM HIER:** In einer Gemeinde aus zwölf weit verstreuten Ortsteilen mit stark konzentrierter Infrastruktur bewahrt dieser Dienst die Selbs",
-      "ts": "2026-12-24 21:36",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-muecke",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Ein **Sanitär- und Heizungsbaubetrieb** (z. B. in den größeren Ortsteilen wie Nieder-Ohmen oder Merlau). **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Mücker Hausbesitzer auf Google nach einer neuen Heizung oder Badrenovierung suchen, finden sie aktuell meist die Konkurrenz aus Grünberg oder Alsfeld – wollen wir sorgen, dass diese lukrati",
-      "ts": "2026-12-24 21:35",
-      "age_min": 1
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-kirtorf",
-      "via": "gemini",
-      "text": "**WAS:** Eine geführte Dämmerungswanderung durch das Kirtorfer Gleental mit spannenden Einblicken in die Vulkanhistorie und einem anschließenden Picknick voller regionaler Vogelsberger Spezialitäten. **für WEN:** Ideal für Naturgenießer, Paare und kleine Gruppen, die Entschleunigung suchen und die Heimat mit allen Sinnen entdecken möchten. **ERSTER SCHRITT:*",
-      "ts": "2026-12-24 21:35",
-      "age_min": 1
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-muecke",
-      "via": "gemini",
-      "text": "**WAS:** „Vulkan-Erz & Picknick-Tour“ – Eine geführte E-Bike-Erlebnistour durch Mücke entlang des historischen Erzwanderwegs inklusive eines reich gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten. **für WEN:** Dieses Angebot richtet sich an Genussradler, Naturbegeisterte und Paare, die die faszinierende Bergbau- und Vulkan-Geschichte der Reg",
-      "ts": "2026-12-24 21:35",
-      "age_min": 1
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-muecke",
-      "via": "gemini",
-      "text": "**WAS:** Die „Vogelsberger Feierabend-Kiste“ – ein 24/7-Regio-Automat direkt am Bahnhof Mücke, bestückt mit frischem Landbrot, eingekochten Hof-Gerichten im Glas und saisonalem Gemüse für die schnelle Alltagsküche. **fuer WEN:** Für Pendler und Vielbeschäftigte aus Mücke und Umgebung, die nach Feierabend ohne Supermarkt-Stress ehrliche Lebensmittel direkt au",
-      "ts": "2026-12-24 21:34",
-      "age_min": 1
-    }
-  ]
+  "recent": []
 }
