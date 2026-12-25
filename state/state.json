@@ -1,6 +1,6 @@
 {
   "day": "2026-12-25",
-  "calls_today": 0,
+  "calls_today": 3,
   "last_run": {
     "kommando-digest": 1797414723.0460477,
     "chancen-vogelsberg": 1797450339.24807,
@@ -56,9 +56,9 @@
     "tourismus-muecke": 1798148106.0163507,
     "senioren-muecke": 1798148164.8138971,
     "chancen-romrod": 1798148191.4927845,
-    "handwerk-romrod": 1796403746.9654605,
-    "direkt-romrod": 1796403753.2247574,
-    "senioren-romrod": 1796428425.9663908,
+    "handwerk-romrod": 1798187368.3313887,
+    "direkt-romrod": 1798187398.7404153,
+    "senioren-romrod": 1798187440.3756144,
     "chancen-feldatal": 1796428433.7903547,
     "handwerk-feldatal": 1796428439.2016933,
     "tourismus-romrod": 1796428444.78934,
