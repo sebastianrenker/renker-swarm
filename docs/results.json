@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-25 15:56 UTC",
+  "updated": "2026-12-25 21:05 UTC",
   "total_results": 1,
   "total_depts": 1,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "chancen-feldatal",
-      "title": "Chancen-Scout — Feldatal  ·  Chancen",
+      "agent": "tourismus-romrod",
+      "title": "Vulkanregion-Tourismus — Romrod  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nEin geführter „Sternen- & Vesper-Erlebnisdienst“, der nächtliche Naturführungen mit regionalen Picknick-Kisten aus dem Vogelsberg kombiniert.\n\n**WARUM HIER:** \nFeldatal besitzt mit dem Ortsteil Stumpertenrod und seiner bekannten Sternenwelt einen der dunkelsten Orte Hessens, schöpft das astrotouristische Potenzial für Verpflegung und Rahmenprogramme bislang aber kaum ab.\n\n**ERSTER SCHRITT:** \nVereinbare eine Partnerschaft mit dem Astronomie-Verein in Stumpertenrod und vermarkte ein erstes Test-Event zum nächsten Neumond über regionale Tourismus-Kanäle.",
-      "ts": "2026-12-25 15:55",
-      "age_min": 1
+      "text": "**WAS:** **Märchenhafte Schloss-Romantik & Vulkan-Picknick**: Genieße eine private Führung durch das historische Schloss Romrod und entspanne anschließend mit einem reich gefüllten Korb voller regionaler Vogelsberger Spezialitäten im Schlosspark.\n\n**fuer WEN:** Dieses Angebot richtet sich an Paare und Genießer, die eine romantische Auszeit zwischen Geschichte und Natur suchen.\n\n**ERSTER SCHRITT:** Wähle deinen Wunschtermin auf unserer Plattform aus und sichere dir dein Erlebnispaket direkt online mit nur einem Klick.",
+      "ts": "2026-12-25 21:05",
+      "age_min": 0
     }
   ],
   "departments": [
@@ -20,12 +20,12 @@
       "items": [
         {
           "dept": "Chancen",
-          "agent": "chancen-feldatal",
-          "title": "Chancen-Scout — Feldatal  ·  Chancen",
+          "agent": "tourismus-romrod",
+          "title": "Vulkanregion-Tourismus — Romrod  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nEin geführter „Sternen- & Vesper-Erlebnisdienst“, der nächtliche Naturführungen mit regionalen Picknick-Kisten aus dem Vogelsberg kombiniert.\n\n**WARUM HIER:** \nFeldatal besitzt mit dem Ortsteil Stumpertenrod und seiner bekannten Sternenwelt einen der dunkelsten Orte Hessens, schöpft das astrotouristische Potenzial für Verpflegung und Rahmenprogramme bislang aber kaum ab.\n\n**ERSTER SCHRITT:** \nVereinbare eine Partnerschaft mit dem Astronomie-Verein in Stumpertenrod und vermarkte ein erstes Test-Event zum nächsten Neumond über regionale Tourismus-Kanäle.",
-          "ts": "2026-12-25 15:55",
-          "age_min": 1
+          "text": "**WAS:** **Märchenhafte Schloss-Romantik & Vulkan-Picknick**: Genieße eine private Führung durch das historische Schloss Romrod und entspanne anschließend mit einem reich gefüllten Korb voller regionaler Vogelsberger Spezialitäten im Schlosspark.\n\n**fuer WEN:** Dieses Angebot richtet sich an Paare und Genießer, die eine romantische Auszeit zwischen Geschichte und Natur suchen.\n\n**ERSTER SCHRITT:** Wähle deinen Wunschtermin auf unserer Plattform aus und sichere dir dein Erlebnispaket direkt online mit nur einem Klick.",
+          "ts": "2026-12-25 21:05",
+          "age_min": 0
         }
       ]
     }
