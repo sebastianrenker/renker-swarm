@@ -1,7 +1,75 @@
 {
-  "updated": "2026-12-26 14:13 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-12-26 18:54 UTC",
+  "total_results": 3,
+  "total_depts": 2,
+  "active": [
+    {
+      "dept": "Kunden",
+      "agent": "senioren-gemuenden-felda",
+      "title": "Senioren-Alltagsdienste — Gemuenden (Felda)  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS**  \nEin mobiler Dorf-Begleitdienst, der ältere Mitbürgerinnen und Mitbürger aus den einzelnen Ortsteilen nicht nur sicher zu Arztterminen oder Besorgungen fährt, sondern sie auf Wunsch auch vor Ort geduldig und auf Augenhöhe unterstützt.\n\n**WARUM HIER**  \nIn Gemünden (Felda) erschweren die weit verstreuten Ortsteile, hügelige Wege und ein lückenhafter Nahverkehr den Verbleib im eigenen Zuhause extrem, sobald das selbstständige Autofahren nicht mehr möglich ist.\n\n**ERSTER SCHRITT**  \nEin Auftakttreffen im zentralen Dorfgemeinschaftshaus organisieren, um gemeinsam mit dem Seniorenbeirat den genauen Bedarf der Ortsteile abzufragen und erste ehrenamtliche Fahrerinnen und Fahrer zu gewinnen.",
+      "ts": "2026-12-26 18:54",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-gemuenden-felda",
+      "title": "Vulkanregion-Tourismus — Gemuenden (Felda)  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Erlebe eine geführte E-Bike-Genusstour durch das idyllische Feldatal rund um Gemünden, gekrönt von einem regionalen Vulkan-Picknick an den schönsten Aussichtspunkten der Region.\n\n**FÜR WEN:** Das Paket richtet sich an Naturgenießer, Paare und kleine Gruppen, die aktive Erholung im Vogelsberg mit regionalen kulinarischen Entdeckungen verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle online deinen Wunschtermin aus und erhalte sofort deine Buchungsbestätigung samt Routenplan und Treffpunkt-Details in Gemünden (Felda).",
+      "ts": "2026-12-26 18:53",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-feldatal",
+      "title": "Direktvermarktung — Feldatal  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Die „Feldataler Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frischem Vogelsberger Brot, Hausmacher Wurst oder Käse und Saison-Gemüse, das kontaktlos an einer gekühlten Abholstation am Hof bereitsteht.\n\n**fuer WEN:** Das Angebot richtet sich an berufstätige Pendler und Familien aus der Region, die ehrliche Lebensmittel aus der Heimat schätzen, es aber unter der Woche nicht zu den regulären Hofladen-Öffnungszeiten schaffen.\n\n**ERSTER SCHRITT:** Schließe dich mit zwei benachbarten Erzeugern (z. B. Bäcker und Imker) zusammen und starte eine vierwöchige Testphase mit 15 festen Test-Abonnenten aus dem Dorf über eine einfache WhatsApp-Bestellgruppe.",
+      "ts": "2026-12-26 18:53",
+      "age_min": 0
+    }
+  ],
+  "departments": [
+    {
+      "id": "Chancen",
+      "count": 2,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "tourismus-gemuenden-felda",
+          "title": "Vulkanregion-Tourismus — Gemuenden (Felda)  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Erlebe eine geführte E-Bike-Genusstour durch das idyllische Feldatal rund um Gemünden, gekrönt von einem regionalen Vulkan-Picknick an den schönsten Aussichtspunkten der Region.\n\n**FÜR WEN:** Das Paket richtet sich an Naturgenießer, Paare und kleine Gruppen, die aktive Erholung im Vogelsberg mit regionalen kulinarischen Entdeckungen verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle online deinen Wunschtermin aus und erhalte sofort deine Buchungsbestätigung samt Routenplan und Treffpunkt-Details in Gemünden (Felda).",
+          "ts": "2026-12-26 18:53",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "direkt-feldatal",
+          "title": "Direktvermarktung — Feldatal  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Die „Feldataler Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frischem Vogelsberger Brot, Hausmacher Wurst oder Käse und Saison-Gemüse, das kontaktlos an einer gekühlten Abholstation am Hof bereitsteht.\n\n**fuer WEN:** Das Angebot richtet sich an berufstätige Pendler und Familien aus der Region, die ehrliche Lebensmittel aus der Heimat schätzen, es aber unter der Woche nicht zu den regulären Hofladen-Öffnungszeiten schaffen.\n\n**ERSTER SCHRITT:** Schließe dich mit zwei benachbarten Erzeugern (z. B. Bäcker und Imker) zusammen und starte eine vierwöchige Testphase mit 15 festen Test-Abonnenten aus dem Dorf über eine einfache WhatsApp-Bestellgruppe.",
+          "ts": "2026-12-26 18:53",
+          "age_min": 0
+        }
+      ]
+    },
+    {
+      "id": "Kunden",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "senioren-gemuenden-felda",
+          "title": "Senioren-Alltagsdienste — Gemuenden (Felda)  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS**  \nEin mobiler Dorf-Begleitdienst, der ältere Mitbürgerinnen und Mitbürger aus den einzelnen Ortsteilen nicht nur sicher zu Arztterminen oder Besorgungen fährt, sondern sie auf Wunsch auch vor Ort geduldig und auf Augenhöhe unterstützt.\n\n**WARUM HIER**  \nIn Gemünden (Felda) erschweren die weit verstreuten Ortsteile, hügelige Wege und ein lückenhafter Nahverkehr den Verbleib im eigenen Zuhause extrem, sobald das selbstständige Autofahren nicht mehr möglich ist.\n\n**ERSTER SCHRITT**  \nEin Auftakttreffen im zentralen Dorfgemeinschaftshaus organisieren, um gemeinsam mit dem Seniorenbeirat den genauen Bedarf der Ortsteile abzufragen und erste ehrenamtliche Fahrerinnen und Fahrer zu gewinnen.",
+          "ts": "2026-12-26 18:54",
+          "age_min": 0
+        }
+      ]
+    }
+  ]
 }

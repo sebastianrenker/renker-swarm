@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26T14:13Z",
+  "updated": "2026-12-26T18:54Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 3,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Erlebe eine geführte E-Bike-Genusstour durch das idyllische Feldatal rund um Gemünden, gekrönt von einem regionalen Vulkan-Picknick an den schönsten Aussichtspunkten der Region. **FÜR WEN:** Das Paket richtet sich an Naturgenießer, Paare und kleine Gruppen, die aktive Erholung im Vogelsberg mit regionalen kulinarischen Entdeckungen verbinden möchten",
+        "age_min": 0
+      }
     },
     {
       "id": "Recherche",
@@ -26,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS** Ein mobiler Dorf-Begleitdienst, der ältere Mitbürgerinnen und Mitbürger aus den einzelnen Ortsteilen nicht nur sicher zu Arztterminen oder Besorgungen fährt, sondern sie auf Wunsch auch vor Ort geduldig und auf Augenhöhe unterstützt. **WARUM HIER** In Gemünden (Felda) erschweren die weit verstreuten Ortsteile, hügelige Wege und ein lückenhafter Nahve",
+        "age_min": 0
+      }
     },
     {
       "id": "Finanzen",
@@ -580,9 +588,9 @@
       "name": "Direktvermarktung — Feldatal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Feldataler Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frischem Vogelsberger Brot, Hausmacher Wurst oder Käse und Saison-Gemüse, das kontaktlos an einer gekühlten Abholstation am Hof bereitsteht. ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-feldatal",
@@ -634,18 +642,18 @@
       "name": "Vulkanregion-Tourismus — Gemuenden (Felda)",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Erlebe eine geführte E-Bike-Genusstour durch das idyllische Feldatal rund um Gemünden, gekrönt von einem regionalen Vulkan-Picknick an den schönsten Aussichtspunkten der Region. **FÜR WEN:** Das Paket richtet si",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-gemuenden-felda",
       "name": "Senioren-Alltagsdienste — Gemuenden (Felda)",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS** Ein mobiler Dorf-Begleitdienst, der ältere Mitbürgerinnen und Mitbürger aus den einzelnen Ortsteilen nicht nur sicher zu Arztterminen oder Besorgungen fährt, sondern sie auf Wunsch auch vor Ort geduldig und auf A",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-freiensteinau",
@@ -1495,8 +1503,33 @@
     }
   ],
   "budget": {
-    "used": 6,
+    "used": 9,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Kunden",
+      "agent": "senioren-gemuenden-felda",
+      "via": "gemini",
+      "text": "**WAS** Ein mobiler Dorf-Begleitdienst, der ältere Mitbürgerinnen und Mitbürger aus den einzelnen Ortsteilen nicht nur sicher zu Arztterminen oder Besorgungen fährt, sondern sie auf Wunsch auch vor Ort geduldig und auf Augenhöhe unterstützt. **WARUM HIER** In Gemünden (Felda) erschweren die weit verstreuten Ortsteile, hügelige Wege und ein lückenhafter Nahve",
+      "ts": "2026-12-26 18:54",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-gemuenden-felda",
+      "via": "gemini",
+      "text": "**WAS:** Erlebe eine geführte E-Bike-Genusstour durch das idyllische Feldatal rund um Gemünden, gekrönt von einem regionalen Vulkan-Picknick an den schönsten Aussichtspunkten der Region. **FÜR WEN:** Das Paket richtet sich an Naturgenießer, Paare und kleine Gruppen, die aktive Erholung im Vogelsberg mit regionalen kulinarischen Entdeckungen verbinden möchten",
+      "ts": "2026-12-26 18:53",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-feldatal",
+      "via": "gemini",
+      "text": "**WAS:** Die „Feldataler Feierabend-Kiste“ ist ein wöchentliches Regio-Abo mit frischem Vogelsberger Brot, Hausmacher Wurst oder Käse und Saison-Gemüse, das kontaktlos an einer gekühlten Abholstation am Hof bereitsteht. **fuer WEN:** Das Angebot richtet sich an berufstätige Pendler und Familien aus der Region, die ehrliche Lebensmittel aus der Heimat schätze",
+      "ts": "2026-12-26 18:53",
+      "age_min": 0
+    }
+  ]
 }
