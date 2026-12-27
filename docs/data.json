@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T08:04Z",
+  "updated": "2026-12-27T15:22Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 4,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (SHK) **Ansprache-Idee:** „Wenn Schwalmtaler nach einer neuen Heizung oder Badrenovierung googeln, finden sie aktuell meist die Konkurrenz aus der Nachbarstadt – wollen wir Ihre Online-Sichtbarkeit so aufstellen, dass diese lukrativen Privatkunden-Aufträge direkt bei Ihnen im Ort landen?“",
+        "age_min": 0
+      }
     },
     {
       "id": "Recherche",
@@ -26,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Ein würdevoller, allradgestützter Nachbarschafts-Fahr- und Besorgungsdienst, der ältere Menschen direkt an der Haustür abholt und bei Arztbesuchen, Einkäufen oder Gang zum Friedhof verlässlich begleitet. **WARUM HIER:** Als höchste Stadt Hessens mit steilen Wegen, rauen Wintern und weit verstreuten Ortsteilen ist die eigenständige Mobilität für Seni",
+        "age_min": 1
+      }
     },
     {
       "id": "Finanzen",
@@ -715,27 +723,27 @@
       "name": "Direktvermarktung — Ulrichstein",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die monatliche „Vogelsberger Rauh-Vesperkiste“ bringt haltbare, herzhafte Höhenspezialitäten wie Rinderknacker vom lokalen Weiderind, handgemachten Schafskäse, Urkorn-Brotbackmischungen und Vogelsberger Kräutert",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "tourismus-ulrichstein",
       "name": "Vulkanregion-Tourismus — Ulrichstein",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein exklusiv gefüllter Vogelsberger Picknickkorb mit regionalen Spezialitäten, den du auf Hessens höchstgelegener Burgruine in Ulrichstein mit Panoramablick genießt. **fuer WEN:** Perfekt für Paare und Naturgeni",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "senioren-ulrichstein",
       "name": "Senioren-Alltagsdienste — Ulrichstein",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein würdevoller, allradgestützter Nachbarschafts-Fahr- und Besorgungsdienst, der ältere Menschen direkt an der Haustür abholt und bei Arztbesuchen, Einkäufen oder Gang zum Friedhof verlässlich begleitet. **WARUM",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "chancen-schwalmtal",
@@ -751,9 +759,9 @@
       "name": "Handwerk-Sichtbarkeit — Schwalmtal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (SHK) **Ansprache-Idee:** „Wenn Schwalmtaler nach einer neuen Heizung oder Badrenovierung googeln, finden sie aktuell meist die Konkurrenz aus der Nachbarstadt – wollen wir I",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-schwalmtal",
@@ -1495,8 +1503,41 @@
     }
   ],
   "budget": {
-    "used": 5,
+    "used": 9,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-schwalmtal",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (SHK) **Ansprache-Idee:** „Wenn Schwalmtaler nach einer neuen Heizung oder Badrenovierung googeln, finden sie aktuell meist die Konkurrenz aus der Nachbarstadt – wollen wir Ihre Online-Sichtbarkeit so aufstellen, dass diese lukrativen Privatkunden-Aufträge direkt bei Ihnen im Ort landen?“",
+      "ts": "2026-12-27 15:22",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-ulrichstein",
+      "via": "gemini",
+      "text": "**WAS:** Ein würdevoller, allradgestützter Nachbarschafts-Fahr- und Besorgungsdienst, der ältere Menschen direkt an der Haustür abholt und bei Arztbesuchen, Einkäufen oder Gang zum Friedhof verlässlich begleitet. **WARUM HIER:** Als höchste Stadt Hessens mit steilen Wegen, rauen Wintern und weit verstreuten Ortsteilen ist die eigenständige Mobilität für Seni",
+      "ts": "2026-12-27 15:20",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-ulrichstein",
+      "via": "gemini",
+      "text": "**WAS:** Ein exklusiv gefüllter Vogelsberger Picknickkorb mit regionalen Spezialitäten, den du auf Hessens höchstgelegener Burgruine in Ulrichstein mit Panoramablick genießt. **fuer WEN:** Perfekt für Paare und Naturgenießer, die einen romantischen Ausflug mit kulinarischem Highlight in der Vulkanlandschaft suchen. **ERSTER SCHRITT:** Wähle online dein Wunsc",
+      "ts": "2026-12-27 15:20",
+      "age_min": 2
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-ulrichstein",
+      "via": "gemini",
+      "text": "**WAS:** Die monatliche „Vogelsberger Rauh-Vesperkiste“ bringt haltbare, herzhafte Höhenspezialitäten wie Rinderknacker vom lokalen Weiderind, handgemachten Schafskäse, Urkorn-Brotbackmischungen und Vogelsberger Kräutertee direkt nach Hause. **fuer WEN:** Für bodenständige Genießer aus der Region, Wanderer des Vulkanrings und Heimatvermisste im Exil, die ehr",
+      "ts": "2026-12-27 15:19",
+      "age_min": 2
+    }
+  ]
 }

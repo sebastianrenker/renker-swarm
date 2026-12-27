@@ -1,6 +1,6 @@
 {
   "day": "2026-12-27",
-  "calls_today": 5,
+  "calls_today": 9,
   "last_run": {
     "kommando-digest": 1797414723.0460477,
     "chancen-vogelsberg": 1797450339.24807,
@@ -77,11 +77,11 @@
     "senioren-freiensteinau": 1798336555.0391178,
     "chancen-ulrichstein": 1796508088.548102,
     "handwerk-ulrichstein": 1798336667.6311207,
-    "direkt-ulrichstein": 1796508115.5217948,
-    "tourismus-ulrichstein": 1796508127.1502774,
-    "senioren-ulrichstein": 1796526822.6833334,
+    "direkt-ulrichstein": 1798384787.0155644,
+    "tourismus-ulrichstein": 1798384804.4669957,
+    "senioren-ulrichstein": 1798384834.7279227,
     "chancen-schwalmtal": 1796526848.4739318,
-    "handwerk-schwalmtal": 1796526854.9387865,
+    "handwerk-schwalmtal": 1798384940.5877054,
     "direkt-schwalmtal": 1796526860.4900744,
     "tourismus-schwalmtal": 1796526866.3308299,
     "senioren-schwalmtal": 1796526871.791466,

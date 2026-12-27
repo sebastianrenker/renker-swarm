@@ -1,7 +1,93 @@
 {
-  "updated": "2026-12-27 08:04 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-12-27 15:22 UTC",
+  "total_results": 4,
+  "total_depts": 2,
+  "active": [
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-schwalmtal",
+      "title": "Handwerk-Sichtbarkeit — Schwalmtal  ·  Chancen",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (SHK)\n\n**Ansprache-Idee:** \n„Wenn Schwalmtaler nach einer neuen Heizung oder Badrenovierung googeln, finden sie aktuell meist die Konkurrenz aus der Nachbarstadt – wollen wir Ihre Online-Sichtbarkeit so aufstellen, dass diese lukrativen Privatkunden-Aufträge direkt bei Ihnen im Ort landen?“",
+      "ts": "2026-12-27 15:22",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-ulrichstein",
+      "title": "Senioren-Alltagsdienste — Ulrichstein  ·  Kunden",
+      "via": "gemini",
+      "text": "**WAS:**  \nEin würdevoller, allradgestützter Nachbarschafts-Fahr- und Besorgungsdienst, der ältere Menschen direkt an der Haustür abholt und bei Arztbesuchen, Einkäufen oder Gang zum Friedhof verlässlich begleitet.\n\n**WARUM HIER:**  \nAls höchste Stadt Hessens mit steilen Wegen, rauen Wintern und weit verstreuten Ortsteilen ist die eigenständige Mobilität für Seniorinnen und Senioren in Ulrichstein ohne eigenes Auto eine besonders große Hürde.\n\n**ERSTER SCHRITT:**  \nIn Zusammenarbeit mit der Stadtverwaltung und dem Seniorenbeirat wird eine zentrale Festnetz-Rufnummer geschaltet und über die Ortsbeiräte der genaue Bedarf in den Ortsteilen erfasst.",
+      "ts": "2026-12-27 15:20",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-ulrichstein",
+      "title": "Vulkanregion-Tourismus — Ulrichstein  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Ein exklusiv gefüllter Vogelsberger Picknickkorb mit regionalen Spezialitäten, den du auf Hessens höchstgelegener Burgruine in Ulrichstein mit Panoramablick genießt.\n\n**fuer WEN:** Perfekt für Paare und Naturgenießer, die einen romantischen Ausflug mit kulinarischem Highlight in der Vulkanlandschaft suchen.\n\n**ERSTER SCHRITT:** Wähle online dein Wunschdatum aus und reserviere dein Picknick-Paket mit wenigen Klicks zur Abholung vor Ort.",
+      "ts": "2026-12-27 15:20",
+      "age_min": 2
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-ulrichstein",
+      "title": "Direktvermarktung — Ulrichstein  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Die monatliche „Vogelsberger Rauh-Vesperkiste“ bringt haltbare, herzhafte Höhenspezialitäten wie Rinderknacker vom lokalen Weiderind, handgemachten Schafskäse, Urkorn-Brotbackmischungen und Vogelsberger Kräutertee direkt nach Hause.\n\n**fuer WEN:** Für bodenständige Genießer aus der Region, Wanderer des Vulkanrings und Heimatvermisste im Exil, die ehrliche Qualität ohne Schnickschnack suchen.\n\n**ERSTER SCHRITT:** Mit zwei benachbarten Höfen aus dem Ulrichsteiner Stadtgebiet die Produkte für eine erste Testauflage von 30 Kisten festlegen und im eigenen Hofladen sowie über Aushänge ankündigen.",
+      "ts": "2026-12-27 15:19",
+      "age_min": 2
+    }
+  ],
+  "departments": [
+    {
+      "id": "Chancen",
+      "count": 3,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "handwerk-schwalmtal",
+          "title": "Handwerk-Sichtbarkeit — Schwalmtal  ·  Chancen",
+          "via": "gemini",
+          "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (SHK)\n\n**Ansprache-Idee:** \n„Wenn Schwalmtaler nach einer neuen Heizung oder Badrenovierung googeln, finden sie aktuell meist die Konkurrenz aus der Nachbarstadt – wollen wir Ihre Online-Sichtbarkeit so aufstellen, dass diese lukrativen Privatkunden-Aufträge direkt bei Ihnen im Ort landen?“",
+          "ts": "2026-12-27 15:22",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "tourismus-ulrichstein",
+          "title": "Vulkanregion-Tourismus — Ulrichstein  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Ein exklusiv gefüllter Vogelsberger Picknickkorb mit regionalen Spezialitäten, den du auf Hessens höchstgelegener Burgruine in Ulrichstein mit Panoramablick genießt.\n\n**fuer WEN:** Perfekt für Paare und Naturgenießer, die einen romantischen Ausflug mit kulinarischem Highlight in der Vulkanlandschaft suchen.\n\n**ERSTER SCHRITT:** Wähle online dein Wunschdatum aus und reserviere dein Picknick-Paket mit wenigen Klicks zur Abholung vor Ort.",
+          "ts": "2026-12-27 15:20",
+          "age_min": 2
+        },
+        {
+          "dept": "Chancen",
+          "agent": "direkt-ulrichstein",
+          "title": "Direktvermarktung — Ulrichstein  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Die monatliche „Vogelsberger Rauh-Vesperkiste“ bringt haltbare, herzhafte Höhenspezialitäten wie Rinderknacker vom lokalen Weiderind, handgemachten Schafskäse, Urkorn-Brotbackmischungen und Vogelsberger Kräutertee direkt nach Hause.\n\n**fuer WEN:** Für bodenständige Genießer aus der Region, Wanderer des Vulkanrings und Heimatvermisste im Exil, die ehrliche Qualität ohne Schnickschnack suchen.\n\n**ERSTER SCHRITT:** Mit zwei benachbarten Höfen aus dem Ulrichsteiner Stadtgebiet die Produkte für eine erste Testauflage von 30 Kisten festlegen und im eigenen Hofladen sowie über Aushänge ankündigen.",
+          "ts": "2026-12-27 15:19",
+          "age_min": 2
+        }
+      ]
+    },
+    {
+      "id": "Kunden",
+      "count": 1,
+      "items": [
+        {
+          "dept": "Kunden",
+          "agent": "senioren-ulrichstein",
+          "title": "Senioren-Alltagsdienste — Ulrichstein  ·  Kunden",
+          "via": "gemini",
+          "text": "**WAS:**  \nEin würdevoller, allradgestützter Nachbarschafts-Fahr- und Besorgungsdienst, der ältere Menschen direkt an der Haustür abholt und bei Arztbesuchen, Einkäufen oder Gang zum Friedhof verlässlich begleitet.\n\n**WARUM HIER:**  \nAls höchste Stadt Hessens mit steilen Wegen, rauen Wintern und weit verstreuten Ortsteilen ist die eigenständige Mobilität für Seniorinnen und Senioren in Ulrichstein ohne eigenes Auto eine besonders große Hürde.\n\n**ERSTER SCHRITT:**  \nIn Zusammenarbeit mit der Stadtverwaltung und dem Seniorenbeirat wird eine zentrale Festnetz-Rufnummer geschaltet und über die Ortsbeiräte der genaue Bedarf in den Ortsteilen erfasst.",
+          "ts": "2026-12-27 15:20",
+          "age_min": 1
+        }
+      ]
+    }
+  ]
 }
