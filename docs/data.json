@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T15:22Z",
+  "updated": "2026-12-27T19:58Z",
   "agents_total": 162,
-  "worked": 4,
+  "worked": 5,
   "departments": [
     {
       "id": "Kommando",
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (SHK) **Ansprache-Idee:** „Wenn Schwalmtaler nach einer neuen Heizung oder Badrenovierung googeln, finden sie aktuell meist die Konkurrenz aus der Nachbarstadt – wollen wir Ihre Online-Sichtbarkeit so aufstellen, dass diese lukrativen Privatkunden-Aufträge direkt bei Ihnen im Ort landen?“",
+        "text": "**WAS:** Ein mobiler Vor-Ort-Wartungs- und Reparaturservice für E-Bikes, Rasenmäher und Mähroboter direkt im Hof des Kunden. **WARUM HIER:** Wartenberg (Angersbach/Landenhausen) besteht überwiegend aus Eigenheimen mit vielen Fulda-Pendlern, denen schlicht die Zeit fehlt, ihre Geräte unter der Woche in eine entfernte Werkstatt zu bringen. **ERSTER SCHRITT:** ",
         "age_min": 0
       }
     },
@@ -32,8 +32,8 @@
       "count": 32,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Ein würdevoller, allradgestützter Nachbarschafts-Fahr- und Besorgungsdienst, der ältere Menschen direkt an der Haustür abholt und bei Arztbesuchen, Einkäufen oder Gang zum Friedhof verlässlich begleitet. **WARUM HIER:** Als höchste Stadt Hessens mit steilen Wegen, rauen Wintern und weit verstreuten Ortsteilen ist die eigenständige Mobilität für Seni",
-        "age_min": 1
+        "text": "**WAS:** Der **„Schwalmtaler Dorf-Begleitdienst“** ist ein verlässlicher Fahr- und Begleitservice, der ältere Menschen auf Augenhöhe bei Besorgungen, Arztterminen oder Verabredungen unterstützt und ihnen helfend zur Seite steht. **WARUM HIER:** Da Schwalmtal aus vielen weit verstreuten Ortsteilen besteht und die Wege oft lang sind, sichert dieser Dienst die ",
+        "age_min": 0
       }
     },
     {
@@ -705,9 +705,9 @@
       "name": "Chancen-Scout — Ulrichstein",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Vermietung eines mobilen Saunafasses auf einem Anhänger, das flexibel direkt an die zahlreichen Ferienhäuser, Pensionen und Privatgrundstücke der Region geliefert wird. **WARUM HIER:** Als höchste Stadt Hessens ",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "handwerk-ulrichstein",
@@ -723,54 +723,54 @@
       "name": "Direktvermarktung — Ulrichstein",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die monatliche „Vogelsberger Rauh-Vesperkiste“ bringt haltbare, herzhafte Höhenspezialitäten wie Rinderknacker vom lokalen Weiderind, handgemachten Schafskäse, Urkorn-Brotbackmischungen und Vogelsberger Kräutert",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-ulrichstein",
       "name": "Vulkanregion-Tourismus — Ulrichstein",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Ein exklusiv gefüllter Vogelsberger Picknickkorb mit regionalen Spezialitäten, den du auf Hessens höchstgelegener Burgruine in Ulrichstein mit Panoramablick genießt. **fuer WEN:** Perfekt für Paare und Naturgeni",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-ulrichstein",
       "name": "Senioren-Alltagsdienste — Ulrichstein",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein würdevoller, allradgestützter Nachbarschafts-Fahr- und Besorgungsdienst, der ältere Menschen direkt an der Haustür abholt und bei Arztbesuchen, Einkäufen oder Gang zum Friedhof verlässlich begleitet. **WARUM",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-schwalmtal",
       "name": "Chancen-Scout — Schwalmtal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Reinigungs- und Sichtprüfungs-Service speziell für Photovoltaikanlagen auf Wohngebäuden und landwirtschaftlichen Nutzbauten. **WARUM HIER:** Schwalmtal hat durch seine neun Ortsteile eine sehr hohe D",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "handwerk-schwalmtal",
       "name": "Handwerk-Sichtbarkeit — Schwalmtal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (SHK) **Ansprache-Idee:** „Wenn Schwalmtaler nach einer neuen Heizung oder Badrenovierung googeln, finden sie aktuell meist die Konkurrenz aus der Nachbarstadt – wollen wir I",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-schwalmtal",
       "name": "Direktvermarktung — Schwalmtal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Schwalmtaler Feierabend-Kiste“ – ein wöchentliches Gemüsekisten-Abo mit ehrlichem Saison-Gemüse, Landbrot und Eiern direkt von Höfen aus der Schwalm-Aue, kontaktlos abholbar an zwei zentralen Stationen in W",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "tourismus-schwalmtal",
@@ -786,18 +786,18 @@
       "name": "Senioren-Alltagsdienste — Schwalmtal",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Der **„Schwalmtaler Dorf-Begleitdienst“** ist ein verlässlicher Fahr- und Begleitservice, der ältere Menschen auf Augenhöhe bei Besorgungen, Arztterminen oder Verabredungen unterstützt und ihnen helfend zur Seit",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-wartenberg",
       "name": "Chancen-Scout — Wartenberg",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Vor-Ort-Wartungs- und Reparaturservice für E-Bikes, Rasenmäher und Mähroboter direkt im Hof des Kunden. **WARUM HIER:** Wartenberg (Angersbach/Landenhausen) besteht überwiegend aus Eigenheimen mit vi",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-wartenberg",
@@ -1503,40 +1503,48 @@
     }
   ],
   "budget": {
-    "used": 9,
+    "used": 14,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "handwerk-schwalmtal",
+      "agent": "chancen-wartenberg",
       "via": "gemini",
-      "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (SHK) **Ansprache-Idee:** „Wenn Schwalmtaler nach einer neuen Heizung oder Badrenovierung googeln, finden sie aktuell meist die Konkurrenz aus der Nachbarstadt – wollen wir Ihre Online-Sichtbarkeit so aufstellen, dass diese lukrativen Privatkunden-Aufträge direkt bei Ihnen im Ort landen?“",
-      "ts": "2026-12-27 15:22",
+      "text": "**WAS:** Ein mobiler Vor-Ort-Wartungs- und Reparaturservice für E-Bikes, Rasenmäher und Mähroboter direkt im Hof des Kunden. **WARUM HIER:** Wartenberg (Angersbach/Landenhausen) besteht überwiegend aus Eigenheimen mit vielen Fulda-Pendlern, denen schlicht die Zeit fehlt, ihre Geräte unter der Woche in eine entfernte Werkstatt zu bringen. **ERSTER SCHRITT:** ",
+      "ts": "2026-12-27 19:58",
       "age_min": 0
     },
     {
       "dept": "Kunden",
-      "agent": "senioren-ulrichstein",
+      "agent": "senioren-schwalmtal",
       "via": "gemini",
-      "text": "**WAS:** Ein würdevoller, allradgestützter Nachbarschafts-Fahr- und Besorgungsdienst, der ältere Menschen direkt an der Haustür abholt und bei Arztbesuchen, Einkäufen oder Gang zum Friedhof verlässlich begleitet. **WARUM HIER:** Als höchste Stadt Hessens mit steilen Wegen, rauen Wintern und weit verstreuten Ortsteilen ist die eigenständige Mobilität für Seni",
-      "ts": "2026-12-27 15:20",
+      "text": "**WAS:** Der **„Schwalmtaler Dorf-Begleitdienst“** ist ein verlässlicher Fahr- und Begleitservice, der ältere Menschen auf Augenhöhe bei Besorgungen, Arztterminen oder Verabredungen unterstützt und ihnen helfend zur Seite steht. **WARUM HIER:** Da Schwalmtal aus vielen weit verstreuten Ortsteilen besteht und die Wege oft lang sind, sichert dieser Dienst die ",
+      "ts": "2026-12-27 19:57",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-schwalmtal",
+      "via": "gemini",
+      "text": "**WAS:** Die „Schwalmtaler Feierabend-Kiste“ – ein wöchentliches Gemüsekisten-Abo mit ehrlichem Saison-Gemüse, Landbrot und Eiern direkt von Höfen aus der Schwalm-Aue, kontaktlos abholbar an zwei zentralen Stationen in Waldniel und Amern. **fuer WEN:** Für berufstätige Familien und Pendler aus der Gemeinde, die frisch und heimatnah kochen wollen, aber nach F",
+      "ts": "2026-12-27 19:56",
       "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "tourismus-ulrichstein",
+      "agent": "chancen-schwalmtal",
       "via": "gemini",
-      "text": "**WAS:** Ein exklusiv gefüllter Vogelsberger Picknickkorb mit regionalen Spezialitäten, den du auf Hessens höchstgelegener Burgruine in Ulrichstein mit Panoramablick genießt. **fuer WEN:** Perfekt für Paare und Naturgenießer, die einen romantischen Ausflug mit kulinarischem Highlight in der Vulkanlandschaft suchen. **ERSTER SCHRITT:** Wähle online dein Wunsc",
-      "ts": "2026-12-27 15:20",
-      "age_min": 2
+      "text": "**WAS:** Ein mobiler Reinigungs- und Sichtprüfungs-Service speziell für Photovoltaikanlagen auf Wohngebäuden und landwirtschaftlichen Nutzbauten. **WARUM HIER:** Schwalmtal hat durch seine neun Ortsteile eine sehr hohe Dichte an Dach-PV-Anlagen auf Scheunen und Eigenheimen, für deren Erhalt und Leistungsoptimierung es vor Ort bislang keinen spezialisierten D",
+      "ts": "2026-12-27 19:56",
+      "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-ulrichstein",
+      "agent": "chancen-ulrichstein",
       "via": "gemini",
-      "text": "**WAS:** Die monatliche „Vogelsberger Rauh-Vesperkiste“ bringt haltbare, herzhafte Höhenspezialitäten wie Rinderknacker vom lokalen Weiderind, handgemachten Schafskäse, Urkorn-Brotbackmischungen und Vogelsberger Kräutertee direkt nach Hause. **fuer WEN:** Für bodenständige Genießer aus der Region, Wanderer des Vulkanrings und Heimatvermisste im Exil, die ehr",
-      "ts": "2026-12-27 15:19",
+      "text": "**WAS:** Vermietung eines mobilen Saunafasses auf einem Anhänger, das flexibel direkt an die zahlreichen Ferienhäuser, Pensionen und Privatgrundstücke der Region geliefert wird. **WARUM HIER:** Als höchste Stadt Hessens punktet Ulrichstein mit rauem Mittelgebirgsklima und aktivem Naturtourismus, bietet vor Ort aber selbst keine öffentliche Therme oder Saunal",
+      "ts": "2026-12-27 19:55",
       "age_min": 2
     }
   ]
