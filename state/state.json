@@ -1,6 +1,6 @@
 {
   "day": "2026-12-27",
-  "calls_today": 14,
+  "calls_today": 16,
   "last_run": {
     "kommando-digest": 1797414723.0460477,
     "chancen-vogelsberg": 1797450339.24807,
@@ -83,12 +83,12 @@
     "chancen-schwalmtal": 1798401362.593645,
     "handwerk-schwalmtal": 1798384940.5877054,
     "direkt-schwalmtal": 1798401383.6328928,
-    "tourismus-schwalmtal": 1796526866.3308299,
+    "tourismus-schwalmtal": 1798414008.2605126,
     "senioren-schwalmtal": 1798401462.6623619,
     "chancen-wartenberg": 1798401481.3058898,
     "handwerk-wartenberg": 1796608329.8363495,
     "direkt-wartenberg": 1796608337.173177,
-    "tourismus-wartenberg": 1796558479.4916253,
+    "tourismus-wartenberg": 1798414031.468933,
     "senioren-wartenberg": 1796558486.9790442,
     "chancen-antrifttal": 1796558494.7248235,
     "handwerk-antrifttal": 1796608345.3829749,
