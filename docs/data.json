@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-26T22:35Z",
+  "updated": "2026-12-27T01:57Z",
   "agents_total": 162,
-  "worked": 1,
+  "worked": 5,
   "departments": [
     {
       "id": "Kommando",
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Ein mobiler Grundstücks- und Betreuungsservice (Rasenpflege, Kleinreparaturen, Winterfest-Machung) speziell für Wochenend- und Ferienhausbesitzer rund um das Freiensteinauer Seengebiet. **WARUM HIER:** Freiensteinau hat durch den Nieder-Mooser See eine hohe Dichte an Freizeitimmobilien, deren meist auswärtige Besitzer händeringend nach verlässlicher",
+        "text": "**Betriebstyp:** Ein **Dachdeckerbetrieb** (fokussiert auf Sturmschäden-Eilhilfe und energetische Dachsanierung). **Ansprache-Idee (1 Satz):** „Herr [Name], wenn im rauen Vogelsberger Winter das Dach leckt oder nach einem Sturm Ziegel fehlen, suchen die Leute direkt auf dem Handy nach Hilfe – sorgen wir dafür, dass Ihr Ulrichsteiner Betrieb ganz oben steht, ",
         "age_min": 0
       }
     },
@@ -30,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS** Ein mobiler Alltags- und Begleitdienst, der Senioren in den einzelnen Ortsteilen flexibel abholt, sie zu Ärzten oder Einkäufen begleitet und auf Wunsch Besorgungen direkt mit Zeit für ein persönliches Gespräch an die Haustür bringt. **WARUM HIER** In den 12 weit verstreuten Ortsteilen von Freiensteinau fehlt es an fußläufiger Infrastruktur und dichte",
+        "age_min": 1
+      }
     },
     {
       "id": "Finanzen",
@@ -656,45 +660,45 @@
       "name": "Chancen-Scout — Freiensteinau",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler Grundstücks- und Betreuungsservice (Rasenpflege, Kleinreparaturen, Winterfest-Machung) speziell für Wochenend- und Ferienhausbesitzer rund um das Freiensteinauer Seengebiet. **WARUM HIER:** Freienste",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-freiensteinau",
       "name": "Handwerk-Sichtbarkeit — Freiensteinau",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein lokaler **Heizungs- und Sanitärbetrieb (SHK)**. **Ansprache-Idee:** „Hallo Herr [Name], wenn Hausbesitzer aus der Region Freiensteinau online nach einer neuen Wärmepumpe oder Bad-Sanierung suchen, fi",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "direkt-freiensteinau",
       "name": "Direktvermarktung — Freiensteinau",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Das „Vogelsberger Feierabend-Abo“ – eine wöchentliche Kiste vollgepackt mit frischem Landbrot, Hausmacher Wurst, regionalem Käse und Saison-Gemüse von Freiensteinauer Höfen, ganz einfach abzuholen an einer zentr",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "tourismus-freiensteinau",
       "name": "Vulkanregion-Tourismus — Freiensteinau",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Erlebe eine entschleunigende Alpaka-Wanderung durch die hügelige Natur rund um Freiensteinau mit anschließendem Picknick aus regionalen Vogelsberger Spezialitäten. **fuer WEN:** Perfekt für Paare, Familien und E",
+      "via": "gemini",
+      "age_min": 2
     },
     {
       "id": "senioren-freiensteinau",
       "name": "Senioren-Alltagsdienste — Freiensteinau",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS** Ein mobiler Alltags- und Begleitdienst, der Senioren in den einzelnen Ortsteilen flexibel abholt, sie zu Ärzten oder Einkäufen begleitet und auf Wunsch Besorgungen direkt mit Zeit für ein persönliches Gespräch an",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "chancen-ulrichstein",
@@ -710,9 +714,9 @@
       "name": "Handwerk-Sichtbarkeit — Ulrichstein",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein **Dachdeckerbetrieb** (fokussiert auf Sturmschäden-Eilhilfe und energetische Dachsanierung). **Ansprache-Idee (1 Satz):** „Herr [Name], wenn im rauen Vogelsberger Winter das Dach leckt oder nach eine",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-ulrichstein",
@@ -1499,17 +1503,49 @@
     }
   ],
   "budget": {
-    "used": 10,
+    "used": 5,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "chancen-freiensteinau",
+      "agent": "handwerk-ulrichstein",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler Grundstücks- und Betreuungsservice (Rasenpflege, Kleinreparaturen, Winterfest-Machung) speziell für Wochenend- und Ferienhausbesitzer rund um das Freiensteinauer Seengebiet. **WARUM HIER:** Freiensteinau hat durch den Nieder-Mooser See eine hohe Dichte an Freizeitimmobilien, deren meist auswärtige Besitzer händeringend nach verlässlicher",
-      "ts": "2026-12-26 22:35",
+      "text": "**Betriebstyp:** Ein **Dachdeckerbetrieb** (fokussiert auf Sturmschäden-Eilhilfe und energetische Dachsanierung). **Ansprache-Idee (1 Satz):** „Herr [Name], wenn im rauen Vogelsberger Winter das Dach leckt oder nach einem Sturm Ziegel fehlen, suchen die Leute direkt auf dem Handy nach Hilfe – sorgen wir dafür, dass Ihr Ulrichsteiner Betrieb ganz oben steht, ",
+      "ts": "2026-12-27 01:57",
       "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-freiensteinau",
+      "via": "gemini",
+      "text": "**WAS** Ein mobiler Alltags- und Begleitdienst, der Senioren in den einzelnen Ortsteilen flexibel abholt, sie zu Ärzten oder Einkäufen begleitet und auf Wunsch Besorgungen direkt mit Zeit für ein persönliches Gespräch an die Haustür bringt. **WARUM HIER** In den 12 weit verstreuten Ortsteilen von Freiensteinau fehlt es an fußläufiger Infrastruktur und dichte",
+      "ts": "2026-12-27 01:55",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-freiensteinau",
+      "via": "gemini",
+      "text": "**WAS:** Erlebe eine entschleunigende Alpaka-Wanderung durch die hügelige Natur rund um Freiensteinau mit anschließendem Picknick aus regionalen Vogelsberger Spezialitäten. **fuer WEN:** Perfekt für Paare, Familien und Erholungssuchende, die eine tierische Auszeit im Grünen mit kulinarischem Genuss verbinden möchten. **ERSTER SCHRITT:** Wähle auf unserer Web",
+      "ts": "2026-12-27 01:55",
+      "age_min": 2
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-freiensteinau",
+      "via": "gemini",
+      "text": "**WAS:** Das „Vogelsberger Feierabend-Abo“ – eine wöchentliche Kiste vollgepackt mit frischem Landbrot, Hausmacher Wurst, regionalem Käse und Saison-Gemüse von Freiensteinauer Höfen, ganz einfach abzuholen an einer zentralen 24/7-Abholstation im Ort. **für WEN:** Für Pendler, vielbeschäftigte Familien und Senioren aus der Gemeinde, die ehrlich erzeugte Leben",
+      "ts": "2026-12-27 01:55",
+      "age_min": 2
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-freiensteinau",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Ein lokaler **Heizungs- und Sanitärbetrieb (SHK)**. **Ansprache-Idee:** „Hallo Herr [Name], wenn Hausbesitzer aus der Region Freiensteinau online nach einer neuen Wärmepumpe oder Bad-Sanierung suchen, finden sie aktuell zuerst die Konkurrenz aus den Nachbarorten – wollen wir dafür sorgen, dass Ihr Betrieb bei lokalen Suchanfragen direkt auf ",
+      "ts": "2026-12-27 01:55",
+      "age_min": 2
     }
   ]
 }
