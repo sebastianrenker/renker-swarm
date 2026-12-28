@@ -1,6 +1,6 @@
 {
   "day": "2026-12-28",
-  "calls_today": 0,
+  "calls_today": 2,
   "last_run": {
     "kommando-digest": 1797414723.0460477,
     "chancen-vogelsberg": 1797450339.24807,
@@ -89,8 +89,8 @@
     "handwerk-wartenberg": 1796608329.8363495,
     "direkt-wartenberg": 1796608337.173177,
     "tourismus-wartenberg": 1798414031.468933,
-    "senioren-wartenberg": 1796558486.9790442,
-    "chancen-antrifttal": 1796558494.7248235,
+    "senioren-wartenberg": 1798456931.0789146,
+    "chancen-antrifttal": 1798456951.0979295,
     "handwerk-antrifttal": 1796608345.3829749,
     "direkt-antrifttal": 1796689020.4305785,
     "tourismus-antrifttal": 1796689034.6288078,

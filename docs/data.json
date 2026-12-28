@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-28T03:04Z",
+  "updated": "2026-12-28T11:22Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 2,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Ein mobiler, per Smartphone steuerbarer Verleih von SUP-Boards und E-Bikes direkt am Naherholungsgebiet Antrifttalsperre. **WARUM HIER:** Der Stausee mit seinem Campingplatz ist der touristische Magnet der Gemeinde, bietet bislang aber keinerlei spontane, digitale Freizeit- und Wassersportangebote für Tagesgäste aus dem Raum Alsfeld/Vogelsberg. **ER",
+        "age_min": 0
+      }
     },
     {
       "id": "Recherche",
@@ -26,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Der „Wartenberger Begleit-Shuttle“ bietet älteren Menschen aus den Außenortsteilen regelmäßige, barrierefreie Fahrten für Einkäufe, Arztbesuche und den Wochenmarkt inklusive persönlicher Unterstützung beim Tragen. **WARUM HIER:** Da in den verstreuten Dörfern rund um Wartenberg die Wege zum Ortskern lang und Busverbindungen selten sind, bewahrt dies",
+        "age_min": 0
+      }
     },
     {
       "id": "Finanzen",
@@ -823,18 +831,18 @@
       "name": "Senioren-Alltagsdienste — Wartenberg",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Der „Wartenberger Begleit-Shuttle“ bietet älteren Menschen aus den Außenortsteilen regelmäßige, barrierefreie Fahrten für Einkäufe, Arztbesuche und den Wochenmarkt inklusive persönlicher Unterstützung beim Trage",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-antrifttal",
       "name": "Chancen-Scout — Antrifttal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler, per Smartphone steuerbarer Verleih von SUP-Boards und E-Bikes direkt am Naherholungsgebiet Antrifttalsperre. **WARUM HIER:** Der Stausee mit seinem Campingplatz ist der touristische Magnet der Gemei",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-antrifttal",
@@ -1495,8 +1503,25 @@
     }
   ],
   "budget": {
-    "used": 0,
+    "used": 2,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Chancen",
+      "agent": "chancen-antrifttal",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler, per Smartphone steuerbarer Verleih von SUP-Boards und E-Bikes direkt am Naherholungsgebiet Antrifttalsperre. **WARUM HIER:** Der Stausee mit seinem Campingplatz ist der touristische Magnet der Gemeinde, bietet bislang aber keinerlei spontane, digitale Freizeit- und Wassersportangebote für Tagesgäste aus dem Raum Alsfeld/Vogelsberg. **ER",
+      "ts": "2026-12-28 11:22",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-wartenberg",
+      "via": "gemini",
+      "text": "**WAS:** Der „Wartenberger Begleit-Shuttle“ bietet älteren Menschen aus den Außenortsteilen regelmäßige, barrierefreie Fahrten für Einkäufe, Arztbesuche und den Wochenmarkt inklusive persönlicher Unterstützung beim Tragen. **WARUM HIER:** Da in den verstreuten Dörfern rund um Wartenberg die Wege zum Ortskern lang und Busverbindungen selten sind, bewahrt dies",
+      "ts": "2026-12-28 11:22",
+      "age_min": 0
+    }
+  ]
 }
