@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-28T11:22Z",
+  "updated": "2026-12-28T21:37Z",
   "agents_total": 162,
-  "worked": 2,
+  "worked": 1,
   "departments": [
     {
       "id": "Kommando",
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Ein mobiler, per Smartphone steuerbarer Verleih von SUP-Boards und E-Bikes direkt am Naherholungsgebiet Antrifttalsperre. **WARUM HIER:** Der Stausee mit seinem Campingplatz ist der touristische Magnet der Gemeinde, bietet bislang aber keinerlei spontane, digitale Freizeit- und Wassersportangebote für Tagesgäste aus dem Raum Alsfeld/Vogelsberg. **ER",
+        "text": "**Betriebstyp:** Ein lokaler **Heizung- und Sanitär-Betrieb** (SHK) in Wartenberg. *(Grund: Hoher Auftragswert bei Badsanierungen oder Heizungstausch – hier suchen Kunden gezielt online nach regionalen Fachbetrieben, landen aber oft bei Konkurrenten aus den größeren Nachbarorten wie Erding oder Moosburg).* **Ansprache-Idee (1 Satz):** „Servus [Name], wenn Ei",
         "age_min": 0
       }
     },
@@ -30,11 +30,7 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS:** Der „Wartenberger Begleit-Shuttle“ bietet älteren Menschen aus den Außenortsteilen regelmäßige, barrierefreie Fahrten für Einkäufe, Arztbesuche und den Wochenmarkt inklusive persönlicher Unterstützung beim Tragen. **WARUM HIER:** Da in den verstreuten Dörfern rund um Wartenberg die Wege zum Ortskern lang und Busverbindungen selten sind, bewahrt dies",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Finanzen",
@@ -804,9 +800,9 @@
       "name": "Handwerk-Sichtbarkeit — Wartenberg",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein lokaler **Heizung- und Sanitär-Betrieb** (SHK) in Wartenberg. *(Grund: Hoher Auftragswert bei Badsanierungen oder Heizungstausch – hier suchen Kunden gezielt online nach regionalen Fachbetrieben, lan",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-wartenberg",
@@ -831,18 +827,18 @@
       "name": "Senioren-Alltagsdienste — Wartenberg",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Der „Wartenberger Begleit-Shuttle“ bietet älteren Menschen aus den Außenortsteilen regelmäßige, barrierefreie Fahrten für Einkäufe, Arztbesuche und den Wochenmarkt inklusive persönlicher Unterstützung beim Trage",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-antrifttal",
       "name": "Chancen-Scout — Antrifttal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler, per Smartphone steuerbarer Verleih von SUP-Boards und E-Bikes direkt am Naherholungsgebiet Antrifttalsperre. **WARUM HIER:** Der Stausee mit seinem Campingplatz ist der touristische Magnet der Gemei",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-antrifttal",
@@ -1503,24 +1499,16 @@
     }
   ],
   "budget": {
-    "used": 2,
+    "used": 3,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "chancen-antrifttal",
+      "agent": "handwerk-wartenberg",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler, per Smartphone steuerbarer Verleih von SUP-Boards und E-Bikes direkt am Naherholungsgebiet Antrifttalsperre. **WARUM HIER:** Der Stausee mit seinem Campingplatz ist der touristische Magnet der Gemeinde, bietet bislang aber keinerlei spontane, digitale Freizeit- und Wassersportangebote für Tagesgäste aus dem Raum Alsfeld/Vogelsberg. **ER",
-      "ts": "2026-12-28 11:22",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-wartenberg",
-      "via": "gemini",
-      "text": "**WAS:** Der „Wartenberger Begleit-Shuttle“ bietet älteren Menschen aus den Außenortsteilen regelmäßige, barrierefreie Fahrten für Einkäufe, Arztbesuche und den Wochenmarkt inklusive persönlicher Unterstützung beim Tragen. **WARUM HIER:** Da in den verstreuten Dörfern rund um Wartenberg die Wege zum Ortskern lang und Busverbindungen selten sind, bewahrt dies",
-      "ts": "2026-12-28 11:22",
+      "text": "**Betriebstyp:** Ein lokaler **Heizung- und Sanitär-Betrieb** (SHK) in Wartenberg. *(Grund: Hoher Auftragswert bei Badsanierungen oder Heizungstausch – hier suchen Kunden gezielt online nach regionalen Fachbetrieben, landen aber oft bei Konkurrenten aus den größeren Nachbarorten wie Erding oder Moosburg).* **Ansprache-Idee (1 Satz):** „Servus [Name], wenn Ei",
+      "ts": "2026-12-28 21:37",
       "age_min": 0
     }
   ]
