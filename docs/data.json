@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-27T23:27Z",
+  "updated": "2026-12-28T03:04Z",
   "agents_total": 162,
-  "worked": 2,
+  "worked": 0,
   "departments": [
     {
       "id": "Kommando",
@@ -11,11 +11,7 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS:** „Burgen-Picknick & E-Bike-Genuss“ ist eine selbstgeführte E-Bike-Tour durch das malerische Landenhausener Tal mit Stopp an der historischen Burgruine Wartenberg, inklusive eines prall gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten. **fuer WEN:** Dieses Erlebnis eignet sich perfekt für Paare, Genussradler und kleine Freundesgruppen",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Recherche",
@@ -773,9 +769,9 @@
       "name": "Vulkanregion-Tourismus — Schwalmtal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Bei der Tour „Schwalmtaler Fachwerkschätze & Vulkan-Genuss“ erkunden Sie per E-Bike idyllische Dörfer entlang der Schwalm und genießen ein regionales Picknick mit Vogelsberger Spezialitäten an einem Aussichtspun",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-schwalmtal",
@@ -818,9 +814,9 @@
       "name": "Vulkanregion-Tourismus — Wartenberg",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** „Burgen-Picknick & E-Bike-Genuss“ ist eine selbstgeführte E-Bike-Tour durch das malerische Landenhausener Tal mit Stopp an der historischen Burgruine Wartenberg, inklusive eines prall gefüllten Picknickkorbs mit",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-wartenberg",
@@ -1499,25 +1495,8 @@
     }
   ],
   "budget": {
-    "used": 16,
+    "used": 0,
     "cap": 600
   },
-  "recent": [
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-wartenberg",
-      "via": "gemini",
-      "text": "**WAS:** „Burgen-Picknick & E-Bike-Genuss“ ist eine selbstgeführte E-Bike-Tour durch das malerische Landenhausener Tal mit Stopp an der historischen Burgruine Wartenberg, inklusive eines prall gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten. **fuer WEN:** Dieses Erlebnis eignet sich perfekt für Paare, Genussradler und kleine Freundesgruppen",
-      "ts": "2026-12-27 23:27",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-schwalmtal",
-      "via": "gemini",
-      "text": "**WAS:** Bei der Tour „Schwalmtaler Fachwerkschätze & Vulkan-Genuss“ erkunden Sie per E-Bike idyllische Dörfer entlang der Schwalm und genießen ein regionales Picknick mit Vogelsberger Spezialitäten an einem Aussichtspunkt auf magmatischem Basalt. **fuer WEN:** Das Paket richtet sich an Genussradler, Paare und kleine Gruppen, die aktive Entschleunigung in de",
-      "ts": "2026-12-27 23:26",
-      "age_min": 0
-    }
-  ]
+  "recent": []
 }
