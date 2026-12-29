@@ -1,7 +1,87 @@
 {
-  "updated": "2026-12-29 12:15 UTC",
-  "total_results": 0,
-  "total_depts": 0,
-  "active": [],
-  "departments": []
+  "updated": "2026-12-29 20:18 UTC",
+  "total_results": 4,
+  "total_depts": 1,
+  "active": [
+    {
+      "dept": "Chancen",
+      "agent": "direkt-antrifttal",
+      "title": "Direktvermarktung — Antrifttal  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** \nDie „Antrifttaler Feierabend-Kiste“ ist ein regionales Wochen-Abo vollgepackt mit ehrlichem Holzofenbrot, Hausmacher Wurst, Hofkäse und Saison-Gemüse direkt von Erzeugern aus dem Antrifttal und dem Vogelsberg.\n\n**FÜR WEN:** \nFür berufstätige Familien und Pendler aus der Region, die unter der Woche wenig Zeit für Hofladen-Touren haben, aber Wert auf bodenständige Qualität aus der Heimat legen.\n\n**ERSTER SCHRITT:** \nDrei bis vier örtliche Landwirte aus den Ortsteilen an einen Tisch holen, ein einfaches Start-Sortiment festlegen und einen festen Abholpunkt (z. B. an einer zentralen Scheune oder Tankstelle) vereinbaren.",
+      "ts": "2026-12-29 20:18",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-grebenau",
+      "title": "Chancen-Scout — Grebenau  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** \nEin mobiler „Haus- & Hof-Service“ auf Kleingewerbe-Basis für handwerkliche Kleinreparaturen, Gartenpflege und Winterdienst für Privathaushalte.\n\n**WARUM HIER:** \nIn den sechs Ortsteilen von Grebenau leben viele ältere Menschen und Pendler, während etablierte Handwerksbetriebe aus Alsfeld oder Lauterbach für solche Mini-Aufträge weder Kapazitäten noch rentable Anfahrten haben.\n\n**ERSTER SCHRITT:** \nVerteile einen Flyer mit drei konkreten Festpreis-Leistungen (z. B. „Dachrinnenreinigung & Heckenschnitt“) direkt in den Briefkästen von Bieben, Schwarz und Udenhausen, um die Resonanz ohne Startkapital zu testen.",
+      "ts": "2026-12-29 20:17",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-antrifttal",
+      "title": "Handwerk-Sichtbarkeit — Antrifttal  ·  Chancen",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Sanitär- und Heizungsinstallateur (SHK-Betrieb)\n\n**Ansprache-Idee:** \n„Damit Hausbesitzer aus Antrifttal und Umgebung bei einer kaputten Heizung oder dem Wunsch nach einer neuen Wärmepumpe direkt Ihre Nummer auf dem Smartphone finden – statt die der größeren Konkurrenz aus Alsfeld.“",
+      "ts": "2026-12-29 20:16",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-wartenberg",
+      "title": "Direktvermarktung — Wartenberg  ·  Chancen",
+      "via": "gemini",
+      "text": "**WAS:** Die „Wartenberger Feierabend-Kiste“ ist ein wöchentliches Abo-Paket mit frischem Hof-Gemüse, Eiern und einer handgemachten Brotzeit- oder Suppenkomponente für ein schnelles, ehrliches Abendessen nach der Arbeit.\n\n**für WEN:** Für Pendler, Familien und Berufstätige aus Wartenberg und den Nachbardörfern, die unter der Woche wenig Zeit zum Einkaufen haben, aber Wert auf Qualität direkt vom Bauern legen.\n\n**ERSTER SCHRITT:** Zwei bis drei Erzeuger aus der Nachbarschaft für eine Kooperation gewinnen und die Kiste mit 20 Test-Abonnenten unkompliziert über eine WhatsApp-Gruppe starten.",
+      "ts": "2026-12-29 20:15",
+      "age_min": 2
+    }
+  ],
+  "departments": [
+    {
+      "id": "Chancen",
+      "count": 4,
+      "items": [
+        {
+          "dept": "Chancen",
+          "agent": "direkt-antrifttal",
+          "title": "Direktvermarktung — Antrifttal  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** \nDie „Antrifttaler Feierabend-Kiste“ ist ein regionales Wochen-Abo vollgepackt mit ehrlichem Holzofenbrot, Hausmacher Wurst, Hofkäse und Saison-Gemüse direkt von Erzeugern aus dem Antrifttal und dem Vogelsberg.\n\n**FÜR WEN:** \nFür berufstätige Familien und Pendler aus der Region, die unter der Woche wenig Zeit für Hofladen-Touren haben, aber Wert auf bodenständige Qualität aus der Heimat legen.\n\n**ERSTER SCHRITT:** \nDrei bis vier örtliche Landwirte aus den Ortsteilen an einen Tisch holen, ein einfaches Start-Sortiment festlegen und einen festen Abholpunkt (z. B. an einer zentralen Scheune oder Tankstelle) vereinbaren.",
+          "ts": "2026-12-29 20:18",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "chancen-grebenau",
+          "title": "Chancen-Scout — Grebenau  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** \nEin mobiler „Haus- & Hof-Service“ auf Kleingewerbe-Basis für handwerkliche Kleinreparaturen, Gartenpflege und Winterdienst für Privathaushalte.\n\n**WARUM HIER:** \nIn den sechs Ortsteilen von Grebenau leben viele ältere Menschen und Pendler, während etablierte Handwerksbetriebe aus Alsfeld oder Lauterbach für solche Mini-Aufträge weder Kapazitäten noch rentable Anfahrten haben.\n\n**ERSTER SCHRITT:** \nVerteile einen Flyer mit drei konkreten Festpreis-Leistungen (z. B. „Dachrinnenreinigung & Heckenschnitt“) direkt in den Briefkästen von Bieben, Schwarz und Udenhausen, um die Resonanz ohne Startkapital zu testen.",
+          "ts": "2026-12-29 20:17",
+          "age_min": 0
+        },
+        {
+          "dept": "Chancen",
+          "agent": "handwerk-antrifttal",
+          "title": "Handwerk-Sichtbarkeit — Antrifttal  ·  Chancen",
+          "via": "gemini",
+          "text": "**Betriebstyp:** Sanitär- und Heizungsinstallateur (SHK-Betrieb)\n\n**Ansprache-Idee:** \n„Damit Hausbesitzer aus Antrifttal und Umgebung bei einer kaputten Heizung oder dem Wunsch nach einer neuen Wärmepumpe direkt Ihre Nummer auf dem Smartphone finden – statt die der größeren Konkurrenz aus Alsfeld.“",
+          "ts": "2026-12-29 20:16",
+          "age_min": 1
+        },
+        {
+          "dept": "Chancen",
+          "agent": "direkt-wartenberg",
+          "title": "Direktvermarktung — Wartenberg  ·  Chancen",
+          "via": "gemini",
+          "text": "**WAS:** Die „Wartenberger Feierabend-Kiste“ ist ein wöchentliches Abo-Paket mit frischem Hof-Gemüse, Eiern und einer handgemachten Brotzeit- oder Suppenkomponente für ein schnelles, ehrliches Abendessen nach der Arbeit.\n\n**für WEN:** Für Pendler, Familien und Berufstätige aus Wartenberg und den Nachbardörfern, die unter der Woche wenig Zeit zum Einkaufen haben, aber Wert auf Qualität direkt vom Bauern legen.\n\n**ERSTER SCHRITT:** Zwei bis drei Erzeuger aus der Nachbarschaft für eine Kooperation gewinnen und die Kiste mit 20 Test-Abonnenten unkompliziert über eine WhatsApp-Gruppe starten.",
+          "ts": "2026-12-29 20:15",
+          "age_min": 2
+        }
+      ]
+    }
+  ]
 }
