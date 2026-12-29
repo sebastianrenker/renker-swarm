@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-28T21:37Z",
+  "updated": "2026-12-29T03:59Z",
   "agents_total": 162,
-  "worked": 1,
+  "worked": 0,
   "departments": [
     {
       "id": "Kommando",
@@ -11,11 +11,7 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": {
-        "via": "gemini",
-        "text": "**Betriebstyp:** Ein lokaler **Heizung- und Sanitär-Betrieb** (SHK) in Wartenberg. *(Grund: Hoher Auftragswert bei Badsanierungen oder Heizungstausch – hier suchen Kunden gezielt online nach regionalen Fachbetrieben, landen aber oft bei Konkurrenten aus den größeren Nachbarorten wie Erding oder Moosburg).* **Ansprache-Idee (1 Satz):** „Servus [Name], wenn Ei",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Recherche",
@@ -800,9 +796,9 @@
       "name": "Handwerk-Sichtbarkeit — Wartenberg",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Ein lokaler **Heizung- und Sanitär-Betrieb** (SHK) in Wartenberg. *(Grund: Hoher Auftragswert bei Badsanierungen oder Heizungstausch – hier suchen Kunden gezielt online nach regionalen Fachbetrieben, lan",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-wartenberg",
@@ -1499,17 +1495,8 @@
     }
   ],
   "budget": {
-    "used": 3,
+    "used": 0,
     "cap": 600
   },
-  "recent": [
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-wartenberg",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Ein lokaler **Heizung- und Sanitär-Betrieb** (SHK) in Wartenberg. *(Grund: Hoher Auftragswert bei Badsanierungen oder Heizungstausch – hier suchen Kunden gezielt online nach regionalen Fachbetrieben, landen aber oft bei Konkurrenten aus den größeren Nachbarorten wie Erding oder Moosburg).* **Ansprache-Idee (1 Satz):** „Servus [Name], wenn Ei",
-      "ts": "2026-12-28 21:37",
-      "age_min": 0
-    }
-  ]
+  "recent": []
 }

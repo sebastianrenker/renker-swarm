@@ -1,33 +1,7 @@
 {
-  "updated": "2026-12-28 21:37 UTC",
-  "total_results": 1,
-  "total_depts": 1,
-  "active": [
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-wartenberg",
-      "title": "Handwerk-Sichtbarkeit — Wartenberg  ·  Chancen",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Ein lokaler **Heizung- und Sanitär-Betrieb** (SHK) in Wartenberg. \n\n*(Grund: Hoher Auftragswert bei Badsanierungen oder Heizungstausch – hier suchen Kunden gezielt online nach regionalen Fachbetrieben, landen aber oft bei Konkurrenten aus den größeren Nachbarorten wie Erding oder Moosburg).*\n\n**Ansprache-Idee (1 Satz):**\n„Servus [Name], wenn Eigenheimbesitzer in Wartenberg nach 'Wärmepumpe' oder 'Badrenovierung' googeln, landen sie aktuell meist bei Betrieben aus Erding – wollen wir dafür sorgen, dass diese lukrativen Aufträge direkt bei Ihnen im Ort bleiben?“",
-      "ts": "2026-12-28 21:37",
-      "age_min": 0
-    }
-  ],
-  "departments": [
-    {
-      "id": "Chancen",
-      "count": 1,
-      "items": [
-        {
-          "dept": "Chancen",
-          "agent": "handwerk-wartenberg",
-          "title": "Handwerk-Sichtbarkeit — Wartenberg  ·  Chancen",
-          "via": "gemini",
-          "text": "**Betriebstyp:** Ein lokaler **Heizung- und Sanitär-Betrieb** (SHK) in Wartenberg. \n\n*(Grund: Hoher Auftragswert bei Badsanierungen oder Heizungstausch – hier suchen Kunden gezielt online nach regionalen Fachbetrieben, landen aber oft bei Konkurrenten aus den größeren Nachbarorten wie Erding oder Moosburg).*\n\n**Ansprache-Idee (1 Satz):**\n„Servus [Name], wenn Eigenheimbesitzer in Wartenberg nach 'Wärmepumpe' oder 'Badrenovierung' googeln, landen sie aktuell meist bei Betrieben aus Erding – wollen wir dafür sorgen, dass diese lukrativen Aufträge direkt bei Ihnen im Ort bleiben?“",
-          "ts": "2026-12-28 21:37",
-          "age_min": 0
-        }
-      ]
-    }
-  ]
+  "updated": "2026-12-29 03:59 UTC",
+  "total_results": 0,
+  "total_depts": 0,
+  "active": [],
+  "departments": []
 }
