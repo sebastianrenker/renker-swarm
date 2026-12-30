@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30T01:26Z",
+  "updated": "2026-12-30T08:16Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 2,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (Grebenau und Umgebung). **Ansprache-Idee:** „Hallo [Name], wenn im Vogelsberg die Heizung ausfällt oder jemand ein neues Bad plant, sucht er zuerst auf dem Smartphone – wollen wir dafür sorgen, dass Ihre Telefonnummer dort direkt ganz oben steht, ohne dass Sie selbst wertvolle Arbeitszeit am PC verbringen müssen",
+        "age_min": 0
+      }
     },
     {
       "id": "Recherche",
@@ -859,9 +863,9 @@
       "name": "Vulkanregion-Tourismus — Antrifttal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Erlebe eine entspannte E-Bike-Runde um den malerischen Antriftstausee inklusive eines reich gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten für eine Pause direkt am Wasser. **FÜR WEN:** Dieses ",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-antrifttal",
@@ -886,9 +890,9 @@
       "name": "Handwerk-Sichtbarkeit — Grebenau",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (Grebenau und Umgebung). **Ansprache-Idee:** „Hallo [Name], wenn im Vogelsberg die Heizung ausfällt oder jemand ein neues Bad plant, sucht er zuerst auf dem Smartphone – woll",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-grebenau",
@@ -1495,8 +1499,25 @@
     }
   ],
   "budget": {
-    "used": 0,
+    "used": 2,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-grebenau",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (Grebenau und Umgebung). **Ansprache-Idee:** „Hallo [Name], wenn im Vogelsberg die Heizung ausfällt oder jemand ein neues Bad plant, sucht er zuerst auf dem Smartphone – wollen wir dafür sorgen, dass Ihre Telefonnummer dort direkt ganz oben steht, ohne dass Sie selbst wertvolle Arbeitszeit am PC verbringen müssen",
+      "ts": "2026-12-30 08:16",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-antrifttal",
+      "via": "gemini",
+      "text": "**WAS:** Erlebe eine entspannte E-Bike-Runde um den malerischen Antriftstausee inklusive eines reich gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten für eine Pause direkt am Wasser. **FÜR WEN:** Dieses Angebot richtet sich an Paare und Erholungssuchende, die eine kleine Auszeit in der Natur mit regionalem Genuss verbinden möchten. **ERSTER ",
+      "ts": "2026-12-30 08:16",
+      "age_min": 0
+    }
+  ]
 }
