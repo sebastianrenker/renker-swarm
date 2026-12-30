@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-30 08:16 UTC",
-  "total_results": 2,
-  "total_depts": 1,
-  "active": [
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-grebenau",
-      "title": "Handwerk-Sichtbarkeit — Grebenau  ·  Chancen",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (Grebenau und Umgebung).\n\n**Ansprache-Idee:** \n„Hallo [Name], wenn im Vogelsberg die Heizung ausfällt oder jemand ein neues Bad plant, sucht er zuerst auf dem Smartphone – wollen wir dafür sorgen, dass Ihre Telefonnummer dort direkt ganz oben steht, ohne dass Sie selbst wertvolle Arbeitszeit am PC verbringen müssen?“",
-      "ts": "2026-12-30 08:16",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-antrifttal",
-      "title": "Vulkanregion-Tourismus — Antrifttal  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Erlebe eine entspannte E-Bike-Runde um den malerischen Antriftstausee inklusive eines reich gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten für eine Pause direkt am Wasser.\n\n**FÜR WEN:** Dieses Angebot richtet sich an Paare und Erholungssuchende, die eine kleine Auszeit in der Natur mit regionalem Genuss verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle auf unserer Buchungsplattform deinen Wunschtermin aus, um das Equipment und deinen frischen Picknickkorb direkt online zu reservieren.",
-      "ts": "2026-12-30 08:16",
-      "age_min": 0
-    }
-  ],
-  "departments": [
-    {
-      "id": "Chancen",
-      "count": 2,
-      "items": [
-        {
-          "dept": "Chancen",
-          "agent": "handwerk-grebenau",
-          "title": "Handwerk-Sichtbarkeit — Grebenau  ·  Chancen",
-          "via": "gemini",
-          "text": "**Betriebstyp:** Sanitär- und Heizungsbetrieb (Grebenau und Umgebung).\n\n**Ansprache-Idee:** \n„Hallo [Name], wenn im Vogelsberg die Heizung ausfällt oder jemand ein neues Bad plant, sucht er zuerst auf dem Smartphone – wollen wir dafür sorgen, dass Ihre Telefonnummer dort direkt ganz oben steht, ohne dass Sie selbst wertvolle Arbeitszeit am PC verbringen müssen?“",
-          "ts": "2026-12-30 08:16",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "tourismus-antrifttal",
-          "title": "Vulkanregion-Tourismus — Antrifttal  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Erlebe eine entspannte E-Bike-Runde um den malerischen Antriftstausee inklusive eines reich gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten für eine Pause direkt am Wasser.\n\n**FÜR WEN:** Dieses Angebot richtet sich an Paare und Erholungssuchende, die eine kleine Auszeit in der Natur mit regionalem Genuss verbinden möchten.\n\n**ERSTER SCHRITT:** Wähle auf unserer Buchungsplattform deinen Wunschtermin aus, um das Equipment und deinen frischen Picknickkorb direkt online zu reservieren.",
-          "ts": "2026-12-30 08:16",
-          "age_min": 0
-        }
-      ]
-    }
-  ]
+  "updated": "2026-12-30 16:21 UTC",
+  "total_results": 0,
+  "total_depts": 0,
+  "active": [],
+  "departments": []
 }
