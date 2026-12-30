@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-29T20:18Z",
+  "updated": "2026-12-30T01:26Z",
   "agents_total": 162,
-  "worked": 4,
+  "worked": 0,
   "departments": [
     {
       "id": "Kommando",
@@ -11,11 +11,7 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS:** Die „Antrifttaler Feierabend-Kiste“ ist ein regionales Wochen-Abo vollgepackt mit ehrlichem Holzofenbrot, Hausmacher Wurst, Hofkäse und Saison-Gemüse direkt von Erzeugern aus dem Antrifttal und dem Vogelsberg. **FÜR WEN:** Für berufstätige Familien und Pendler aus der Region, die unter der Woche wenig Zeit für Hofladen-Touren haben, aber Wert auf bo",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Recherche",
@@ -809,9 +805,9 @@
       "name": "Direktvermarktung — Wartenberg",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Wartenberger Feierabend-Kiste“ ist ein wöchentliches Abo-Paket mit frischem Hof-Gemüse, Eiern und einer handgemachten Brotzeit- oder Suppenkomponente für ein schnelles, ehrliches Abendessen nach der Arbeit.",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-wartenberg",
@@ -845,18 +841,18 @@
       "name": "Handwerk-Sichtbarkeit — Antrifttal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Sanitär- und Heizungsinstallateur (SHK-Betrieb) **Ansprache-Idee:** „Damit Hausbesitzer aus Antrifttal und Umgebung bei einer kaputten Heizung oder dem Wunsch nach einer neuen Wärmepumpe direkt Ihre Numm",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-antrifttal",
       "name": "Direktvermarktung — Antrifttal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Antrifttaler Feierabend-Kiste“ ist ein regionales Wochen-Abo vollgepackt mit ehrlichem Holzofenbrot, Hausmacher Wurst, Hofkäse und Saison-Gemüse direkt von Erzeugern aus dem Antrifttal und dem Vogelsberg. *",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-antrifttal",
@@ -881,9 +877,9 @@
       "name": "Chancen-Scout — Grebenau",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler „Haus- & Hof-Service“ auf Kleingewerbe-Basis für handwerkliche Kleinreparaturen, Gartenpflege und Winterdienst für Privathaushalte. **WARUM HIER:** In den sechs Ortsteilen von Grebenau leben viele äl",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-grebenau",
@@ -1499,41 +1495,8 @@
     }
   ],
   "budget": {
-    "used": 4,
+    "used": 0,
     "cap": 600
   },
-  "recent": [
-    {
-      "dept": "Chancen",
-      "agent": "direkt-antrifttal",
-      "via": "gemini",
-      "text": "**WAS:** Die „Antrifttaler Feierabend-Kiste“ ist ein regionales Wochen-Abo vollgepackt mit ehrlichem Holzofenbrot, Hausmacher Wurst, Hofkäse und Saison-Gemüse direkt von Erzeugern aus dem Antrifttal und dem Vogelsberg. **FÜR WEN:** Für berufstätige Familien und Pendler aus der Region, die unter der Woche wenig Zeit für Hofladen-Touren haben, aber Wert auf bo",
-      "ts": "2026-12-29 20:18",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-grebenau",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler „Haus- & Hof-Service“ auf Kleingewerbe-Basis für handwerkliche Kleinreparaturen, Gartenpflege und Winterdienst für Privathaushalte. **WARUM HIER:** In den sechs Ortsteilen von Grebenau leben viele ältere Menschen und Pendler, während etablierte Handwerksbetriebe aus Alsfeld oder Lauterbach für solche Mini-Aufträge weder Kapazitäten noch ",
-      "ts": "2026-12-29 20:17",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-antrifttal",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Sanitär- und Heizungsinstallateur (SHK-Betrieb) **Ansprache-Idee:** „Damit Hausbesitzer aus Antrifttal und Umgebung bei einer kaputten Heizung oder dem Wunsch nach einer neuen Wärmepumpe direkt Ihre Nummer auf dem Smartphone finden – statt die der größeren Konkurrenz aus Alsfeld.“",
-      "ts": "2026-12-29 20:16",
-      "age_min": 1
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-wartenberg",
-      "via": "gemini",
-      "text": "**WAS:** Die „Wartenberger Feierabend-Kiste“ ist ein wöchentliches Abo-Paket mit frischem Hof-Gemüse, Eiern und einer handgemachten Brotzeit- oder Suppenkomponente für ein schnelles, ehrliches Abendessen nach der Arbeit. **für WEN:** Für Pendler, Familien und Berufstätige aus Wartenberg und den Nachbardörfern, die unter der Woche wenig Zeit zum Einkaufen hab",
-      "ts": "2026-12-29 20:15",
-      "age_min": 2
-    }
-  ]
+  "recent": []
 }
