@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T02:54Z",
+  "updated": "2026-12-31T10:07Z",
   "agents_total": 162,
-  "worked": 1,
+  "worked": 6,
   "departments": [
     {
       "id": "Kommando",
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Bei dieser dreistündigen geführten Lama-Trekkingtour wandern Sie durch das idyllische Lautertal und genießen im Anschluss ein Vulkan-Picknick mit regionalen Spezialitäten direkt am Flussufer. **fuer WEN:** Das Paket richtet sich an Paare, Familien und Naturgenießer, die eine entschleunigende Auszeit und tierische Begegnungen im Herzen des Vogelsberg",
+        "text": "**Betriebstyp in Fulda:** Ein **SHK-Betrieb (Sanitär, Heizung, Klima)** mit Fokus auf Badmodernisierung und erneuerbare Energien (z. B. Wärmepumpen) im Raum Fulda/Rhön. **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Eigenheimbesitzer in Fulda und Umgebung online nach einem neuen Bad oder einer Wärmepumpe suchen, landen sie aktuell bei Ihren Mitbewerbern – ",
         "age_min": 0
       }
     },
@@ -30,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Ein mobiler Besorgungs- und Gesellschaftsdienst („Lautertaler Dorf-Courier“), der Senioren wöchentlich mit regionalen Lebensmitteln sowie Medikamenten versorgt und diesen praktischen Dienst stets mit Zeit für ein persönliches Gespräch auf Augenhöhe verbindet. **WARUM HIER:** Die weit verstreuten Ortsteile im hügeligen Lautertal und der schwindende l",
+        "age_min": 0
+      }
     },
     {
       "id": "Finanzen",
@@ -926,9 +930,9 @@
       "name": "Chancen-Scout — Lautertal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler E-Bike-Reparatur- und Notabholdienst auf Transporter-Basis, der defekte Räder direkt auf den Radwegen oder vor der Haustür im Lautertal instand setzt. **WARUM HIER:** Lautertal profitiert stark vom E",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "handwerk-lautertal",
@@ -953,54 +957,54 @@
       "name": "Vulkanregion-Tourismus — Lautertal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Bei dieser dreistündigen geführten Lama-Trekkingtour wandern Sie durch das idyllische Lautertal und genießen im Anschluss ein Vulkan-Picknick mit regionalen Spezialitäten direkt am Flussufer. **fuer WEN:** Das P",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-lautertal",
       "name": "Senioren-Alltagsdienste — Lautertal",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Besorgungs- und Gesellschaftsdienst („Lautertaler Dorf-Courier“), der Senioren wöchentlich mit regionalen Lebensmitteln sowie Medikamenten versorgt und diesen praktischen Dienst stets mit Zeit für ei",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-fulda",
       "name": "Handwerk-Sichtbarkeit — Fulda",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp in Fulda:** Ein **SHK-Betrieb (Sanitär, Heizung, Klima)** mit Fokus auf Badmodernisierung und erneuerbare Energien (z. B. Wärmepumpen) im Raum Fulda/Rhön. **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Ei",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "direkt-fulda",
       "name": "Direktvermarktung — Fulda",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Idee: Die „Rhön-Pendler-Kiste“** * **WAS:** Eine wöchentliche Abokiste voll mit frischem Rhöner Bauernbrot, Ahler Wurst, Hof-Käse und Saison-Gemüse, die griffbereit in gekühlten Schließfächern direkt am Fuldaer Bahnhof",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "tourismus-fulda",
       "name": "Vulkanregion-Tourismus — Fulda",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** „Sternen-Picknick für Zwei“ – Ein exklusives Abend-Erlebnis auf den Höhen der nahegelegenen Rhön mit gefülltem Picknickkorb voller regionaler Spezialitäten, Wärmedecken und einer geführten Einführung in die Ster",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-fulda",
       "name": "Senioren-Alltagsdienste — Fulda",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler „Dorf-Begleit- und Besorgungsdienst“, der ältere Menschen aus den kleineren Ortsteilen im Landkreis Fulda direkt an der Haustür abholt, individuell zu Einkäufen oder Arztterminen begleitet und wieder",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-petersberg",
@@ -1499,17 +1503,57 @@
     }
   ],
   "budget": {
-    "used": 1,
+    "used": 7,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "tourismus-lautertal",
+      "agent": "handwerk-fulda",
       "via": "gemini",
-      "text": "**WAS:** Bei dieser dreistündigen geführten Lama-Trekkingtour wandern Sie durch das idyllische Lautertal und genießen im Anschluss ein Vulkan-Picknick mit regionalen Spezialitäten direkt am Flussufer. **fuer WEN:** Das Paket richtet sich an Paare, Familien und Naturgenießer, die eine entschleunigende Auszeit und tierische Begegnungen im Herzen des Vogelsberg",
-      "ts": "2026-12-31 02:53",
+      "text": "**Betriebstyp in Fulda:** Ein **SHK-Betrieb (Sanitär, Heizung, Klima)** mit Fokus auf Badmodernisierung und erneuerbare Energien (z. B. Wärmepumpen) im Raum Fulda/Rhön. **Ansprache-Idee (1 Satz):** „Hallo [Name], wenn Eigenheimbesitzer in Fulda und Umgebung online nach einem neuen Bad oder einer Wärmepumpe suchen, landen sie aktuell bei Ihren Mitbewerbern – ",
+      "ts": "2026-12-31 10:07",
       "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-lautertal",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler Besorgungs- und Gesellschaftsdienst („Lautertaler Dorf-Courier“), der Senioren wöchentlich mit regionalen Lebensmitteln sowie Medikamenten versorgt und diesen praktischen Dienst stets mit Zeit für ein persönliches Gespräch auf Augenhöhe verbindet. **WARUM HIER:** Die weit verstreuten Ortsteile im hügeligen Lautertal und der schwindende l",
+      "ts": "2026-12-31 10:06",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-fulda",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler „Dorf-Begleit- und Besorgungsdienst“, der ältere Menschen aus den kleineren Ortsteilen im Landkreis Fulda direkt an der Haustür abholt, individuell zu Einkäufen oder Arztterminen begleitet und wieder sicher nach Hause bringt. **WARUM HIER:** In den weit verstreuten Dörfern rund um das Oberzentrum Fulda schwinden Nahversorgung und ÖPNV-An",
+      "ts": "2026-12-31 10:06",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-fulda",
+      "via": "gemini",
+      "text": "**WAS:** „Sternen-Picknick für Zwei“ – Ein exklusives Abend-Erlebnis auf den Höhen der nahegelegenen Rhön mit gefülltem Picknickkorb voller regionaler Spezialitäten, Wärmedecken und einer geführten Einführung in die Sternbilder des UNESCO-Biosphärenreservats. **FÜR WEN:** Perfekt für Paare, Romantiker und Genießer, die einen besonderen Abend abseits des Stad",
+      "ts": "2026-12-31 10:06",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-lautertal",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler E-Bike-Reparatur- und Notabholdienst auf Transporter-Basis, der defekte Räder direkt auf den Radwegen oder vor der Haustür im Lautertal instand setzt. **WARUM HIER:** Lautertal profitiert stark vom E-Bike-Tourismus rund um den Hoherodskopf und den Vulkanradweg, verfügt in seinen Ortsteilen aber über keine eigene Fahrrad-Werkstattinfrastr",
+      "ts": "2026-12-31 10:06",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-fulda",
+      "via": "gemini",
+      "text": "**Idee: Die „Rhön-Pendler-Kiste“** * **WAS:** Eine wöchentliche Abokiste voll mit frischem Rhöner Bauernbrot, Ahler Wurst, Hof-Käse und Saison-Gemüse, die griffbereit in gekühlten Schließfächern direkt am Fuldaer Bahnhof zur Abholung bereitsteht. * **FÜR WEN:** Für Berufstätige und ICE-Pendler, die nach Feierabend ohne Supermarkt-Stress ehrliche, regionale L",
+      "ts": "2026-12-31 10:05",
+      "age_min": 1
     }
   ]
 }
