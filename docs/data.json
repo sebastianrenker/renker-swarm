@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-31T17:52Z",
+  "updated": "2026-12-31T23:06Z",
   "agents_total": 162,
-  "worked": 1,
+  "worked": 2,
   "departments": [
     {
       "id": "Kommando",
@@ -13,8 +13,8 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Wartungsservice, der Inspektionen und Kleinreparaturen mit einem ausgestatteten Anhänger direkt in den Einfahrten der Kunden vor Ort erledigt. **WARUM HIER:** Petersberg hat durch die Hanglage und die Nähe zur Rhön eine extrem hohe E-Bike-Dichte bei Pendlern und Familien, während die etablierten Fahrradgeschäfte im be",
-        "age_min": 0
+        "text": "**WAS:** Eine wöchentliche „Petersberger Feierabend-Kiste“ im Abo mit frischem Saison-Gemüse, Eiern, Wurst und Brot von Höfen aus der Rhön, direkt an die Haustür geliefert oder an einer zentralen Abholstation bereitgestellt. **fuer WEN:** Für berufstätige Familien und Pendler im Petersberger Einzugsgebiet, die Wert auf ehrliche, regionale Lebensmittel legen,",
+        "age_min": 1
       }
     },
     {
@@ -1007,27 +1007,27 @@
       "name": "Chancen-Scout — Petersberg",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Wartungsservice, der Inspektionen und Kleinreparaturen mit einem ausgestatteten Anhänger direkt in den Einfahrten der Kunden vor Ort erledigt. **WARUM HIER:** Petersberg hat durch",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-petersberg",
       "name": "Handwerk-Sichtbarkeit — Petersberg",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Betriebstyp:** Ein **Dachdeckerfachbetrieb** in Petersberg (mit Fokus auf Energetische Dachsanierung & Photovoltaik-Vorbereitung). **Ansprache-Idee (1 Satz):** „Viele Eigenheimbesitzer in Petersberg suchen online nach ",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "direkt-petersberg",
       "name": "Direktvermarktung — Petersberg",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Eine wöchentliche „Petersberger Feierabend-Kiste“ im Abo mit frischem Saison-Gemüse, Eiern, Wurst und Brot von Höfen aus der Rhön, direkt an die Haustür geliefert oder an einer zentralen Abholstation bereitgeste",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "tourismus-petersberg",
@@ -1499,17 +1499,25 @@
     }
   ],
   "budget": {
-    "used": 8,
+    "used": 10,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "chancen-petersberg",
+      "agent": "direkt-petersberg",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike- und Fahrrad-Wartungsservice, der Inspektionen und Kleinreparaturen mit einem ausgestatteten Anhänger direkt in den Einfahrten der Kunden vor Ort erledigt. **WARUM HIER:** Petersberg hat durch die Hanglage und die Nähe zur Rhön eine extrem hohe E-Bike-Dichte bei Pendlern und Familien, während die etablierten Fahrradgeschäfte im be",
-      "ts": "2026-12-31 17:52",
-      "age_min": 0
+      "text": "**WAS:** Eine wöchentliche „Petersberger Feierabend-Kiste“ im Abo mit frischem Saison-Gemüse, Eiern, Wurst und Brot von Höfen aus der Rhön, direkt an die Haustür geliefert oder an einer zentralen Abholstation bereitgestellt. **fuer WEN:** Für berufstätige Familien und Pendler im Petersberger Einzugsgebiet, die Wert auf ehrliche, regionale Lebensmittel legen,",
+      "ts": "2026-12-31 23:05",
+      "age_min": 1
+    },
+    {
+      "dept": "Chancen",
+      "agent": "handwerk-petersberg",
+      "via": "gemini",
+      "text": "**Betriebstyp:** Ein **Dachdeckerfachbetrieb** in Petersberg (mit Fokus auf Energetische Dachsanierung & Photovoltaik-Vorbereitung). **Ansprache-Idee (1 Satz):** „Viele Eigenheimbesitzer in Petersberg suchen online nach Dachsanierungen, landen aktuell aber bei der Konkurrenz aus Fulda – wollen wir dafür sorgen, dass die Aufträge aus Ihrer direkten Nachbarsch",
+      "ts": "2026-12-31 23:04",
+      "age_min": 1
     }
   ]
 }
