@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-30T22:20Z",
+  "updated": "2026-12-31T02:54Z",
   "agents_total": 162,
-  "worked": 6,
+  "worked": 1,
   "departments": [
     {
       "id": "Kommando",
@@ -13,7 +13,7 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Die „Lautertaler Feierabend-Kiste“ – ein flexibles Wochen-Abo vollgepackt mit frischem Saison-Gemüse, ehrlicher Hof-Wurst oder Käse und frisch gebackenem Landbrot direkt aus dem Tal. **fuer WEN:** Für beschäftigte Familien und Pendler aus der Region, die nach der Arbeit ohne Supermarkt-Stress bodenständige Lebensmittel von heimischen Höfen genießen ",
+        "text": "**WAS:** Bei dieser dreistündigen geführten Lama-Trekkingtour wandern Sie durch das idyllische Lautertal und genießen im Anschluss ein Vulkan-Picknick mit regionalen Spezialitäten direkt am Flussufer. **fuer WEN:** Das Paket richtet sich an Paare, Familien und Naturgenießer, die eine entschleunigende Auszeit und tierische Begegnungen im Herzen des Vogelsberg",
         "age_min": 0
       }
     },
@@ -30,11 +30,7 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS:** Ein nachbarschaftlicher Einkaufs- und Begleitdienst, der ältere Menschen auf Wunsch zu Erledigungen mitnimmt, schwere Taschen direkt in die Küche trägt und Zeit für einen kurzen, freundlichen Austausch mitbringt. **WARUM HIER:** In den weit verstreuten Ortsteilen der Gründchen-Gemeinde Grebenau sind die Wege zum nächsten Lebensmittelgeschäft lang un",
-        "age_min": 1
-      }
+      "latest": null
     },
     {
       "id": "Finanzen",
@@ -876,9 +872,9 @@
       "name": "Senioren-Alltagsdienste — Antrifttal",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Das „Antrifttaler Dorf-Mobil“ ist ein verlässlicher, von Ehrenamtlichen getragener Fahr- und Begleitdienst für alltägliche Besorgungen, Arztbesuche und das Miteinander über die Ortsteilgrenzen hinweg. **WARUM HI",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-grebenau",
@@ -903,27 +899,27 @@
       "name": "Direktvermarktung — Grebenau",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Gründchen-Feierabendkiste“ ist ein flexibles Wochen-Abo mit regionalen Grundnahrungsmitteln (Brot, Eier, Hausmacher Wurst, Saison-Gemüse), das kontaktlos in einer 24/7-Abholstation in Grebenau bereitsteht. ",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-grebenau",
       "name": "Vulkanregion-Tourismus — Grebenau",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Erlebe das Paket „Geheimnisvolles Gründchen“, eine GPS-geführte Rätsel-Wanderung durch die Wälder um Grebenau inklusive eines gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten. **FÜR WEN:** Diese",
-      "via": "gemini",
-      "age_min": 2
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-grebenau",
       "name": "Senioren-Alltagsdienste — Grebenau",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein nachbarschaftlicher Einkaufs- und Begleitdienst, der ältere Menschen auf Wunsch zu Erledigungen mitnimmt, schwere Taschen direkt in die Küche trägt und Zeit für einen kurzen, freundlichen Austausch mitbringt",
-      "via": "gemini",
-      "age_min": 1
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-lautertal",
@@ -939,27 +935,27 @@
       "name": "Handwerk-Sichtbarkeit — Lautertal",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**Betriebstyp:** Sanitär- und Heizungsbauer in Lautertal. **Ansprache-Idee:** „Wenn Hausbesitzer in Lautertal nach einer neuen Heizung oder Badsanierung googeln, landen sie aktuell noch bei Betrieben aus der Nachbarstadt",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "direkt-lautertal",
       "name": "Direktvermarktung — Lautertal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Die „Lautertaler Feierabend-Kiste“ – ein flexibles Wochen-Abo vollgepackt mit frischem Saison-Gemüse, ehrlicher Hof-Wurst oder Käse und frisch gebackenem Landbrot direkt aus dem Tal. **fuer WEN:** Für beschäftig",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-lautertal",
       "name": "Vulkanregion-Tourismus — Lautertal",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Bei dieser dreistündigen geführten Lama-Trekkingtour wandern Sie durch das idyllische Lautertal und genießen im Anschluss ein Vulkan-Picknick mit regionalen Spezialitäten direkt am Flussufer. **fuer WEN:** Das P",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-lautertal",
@@ -1503,57 +1499,17 @@
     }
   ],
   "budget": {
-    "used": 8,
+    "used": 1,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "direkt-lautertal",
+      "agent": "tourismus-lautertal",
       "via": "gemini",
-      "text": "**WAS:** Die „Lautertaler Feierabend-Kiste“ – ein flexibles Wochen-Abo vollgepackt mit frischem Saison-Gemüse, ehrlicher Hof-Wurst oder Käse und frisch gebackenem Landbrot direkt aus dem Tal. **fuer WEN:** Für beschäftigte Familien und Pendler aus der Region, die nach der Arbeit ohne Supermarkt-Stress bodenständige Lebensmittel von heimischen Höfen genießen ",
-      "ts": "2026-12-30 22:20",
+      "text": "**WAS:** Bei dieser dreistündigen geführten Lama-Trekkingtour wandern Sie durch das idyllische Lautertal und genießen im Anschluss ein Vulkan-Picknick mit regionalen Spezialitäten direkt am Flussufer. **fuer WEN:** Das Paket richtet sich an Paare, Familien und Naturgenießer, die eine entschleunigende Auszeit und tierische Begegnungen im Herzen des Vogelsberg",
+      "ts": "2026-12-31 02:53",
       "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-lautertal",
-      "via": "gemini",
-      "text": "**Betriebstyp:** Sanitär- und Heizungsbauer in Lautertal. **Ansprache-Idee:** „Wenn Hausbesitzer in Lautertal nach einer neuen Heizung oder Badsanierung googeln, landen sie aktuell noch bei Betrieben aus der Nachbarstadt – lassen Sie uns dafür sorgen, dass diese lukrativen Aufträge bei Ihnen im Ort bleiben.“",
-      "ts": "2026-12-30 22:19",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-grebenau",
-      "via": "gemini",
-      "text": "**WAS:** Ein nachbarschaftlicher Einkaufs- und Begleitdienst, der ältere Menschen auf Wunsch zu Erledigungen mitnimmt, schwere Taschen direkt in die Küche trägt und Zeit für einen kurzen, freundlichen Austausch mitbringt. **WARUM HIER:** In den weit verstreuten Ortsteilen der Gründchen-Gemeinde Grebenau sind die Wege zum nächsten Lebensmittelgeschäft lang un",
-      "ts": "2026-12-30 22:18",
-      "age_min": 1
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-grebenau",
-      "via": "gemini",
-      "text": "**WAS:** Erlebe das Paket „Geheimnisvolles Gründchen“, eine GPS-geführte Rätsel-Wanderung durch die Wälder um Grebenau inklusive eines gefüllten Picknickkorbs mit regionalen Vogelsberger Spezialitäten. **FÜR WEN:** Dieses Angebot richtet sich an Paare, Familien und Naturgenießer, die kleine Outdoor-Abenteuer schätzen und dabei lokal schlemmen möchten. **ERST",
-      "ts": "2026-12-30 22:18",
-      "age_min": 2
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-antrifttal",
-      "via": "gemini",
-      "text": "**WAS:** Das „Antrifttaler Dorf-Mobil“ ist ein verlässlicher, von Ehrenamtlichen getragener Fahr- und Begleitdienst für alltägliche Besorgungen, Arztbesuche und das Miteinander über die Ortsteilgrenzen hinweg. **WARUM HIER:** In einer Gemeinde mit fünf kleinräumig verstreuten Ortsteilen und eingeschränkter Nahversorgung sichert diese individuelle Mobilität d",
-      "ts": "2026-12-30 22:17",
-      "age_min": 2
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-grebenau",
-      "via": "gemini",
-      "text": "**WAS:** Die „Gründchen-Feierabendkiste“ ist ein flexibles Wochen-Abo mit regionalen Grundnahrungsmitteln (Brot, Eier, Hausmacher Wurst, Saison-Gemüse), das kontaktlos in einer 24/7-Abholstation in Grebenau bereitsteht. **FÜR WEN:** Für Pendler und beschäftigte Familien aus dem Gründchen, die ehrliche Vogelsberger Hofprodukte wollen, aber zu den regulären Öf",
-      "ts": "2026-12-30 22:17",
-      "age_min": 2
     }
   ]
 }
