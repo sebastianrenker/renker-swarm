@@ -1,126 +1,30 @@
 {
-  "updated": "2026-12-31 10:07 UTC",
-  "total_results": 6,
-  "total_depts": 2,
+  "updated": "2026-12-31 17:52 UTC",
+  "total_results": 1,
+  "total_depts": 1,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "handwerk-fulda",
-      "title": "Handwerk-Sichtbarkeit — Fulda  ·  Chancen",
+      "agent": "chancen-petersberg",
+      "title": "Chancen-Scout — Petersberg  ·  Chancen",
       "via": "gemini",
-      "text": "**Betriebstyp in Fulda:**  \nEin **SHK-Betrieb (Sanitär, Heizung, Klima)** mit Fokus auf Badmodernisierung und erneuerbare Energien (z. B. Wärmepumpen) im Raum Fulda/Rhön.\n\n**Ansprache-Idee (1 Satz):**  \n„Hallo [Name], wenn Eigenheimbesitzer in Fulda und Umgebung online nach einem neuen Bad oder einer Wärmepumpe suchen, landen sie aktuell bei Ihren Mitbewerbern – wollen wir dafür sorgen, dass die lukrativen Anfragen aus der Region direkt auf Ihrem Tisch landen?“",
-      "ts": "2026-12-31 10:07",
+      "text": "**WAS:** \nEin mobiler E-Bike- und Fahrrad-Wartungsservice, der Inspektionen und Kleinreparaturen mit einem ausgestatteten Anhänger direkt in den Einfahrten der Kunden vor Ort erledigt.\n\n**WARUM HIER:** \nPetersberg hat durch die Hanglage und die Nähe zur Rhön eine extrem hohe E-Bike-Dichte bei Pendlern und Familien, während die etablierten Fahrradgeschäfte im benachbarten Fulda meist wochenlange Vorlaufzeiten für Service-Termine haben.\n\n**ERSTER SCHRITT:** \nFlyer mit einem Festpreis-Angebot für eine „Frühjahrs-Inspektion vor der Haustür“ in den Wohngebieten am Rauschenberg verteilen und die ersten 10 Termine über WhatsApp Business koordinieren.",
+      "ts": "2026-12-31 17:52",
       "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-lautertal",
-      "title": "Senioren-Alltagsdienste — Lautertal  ·  Kunden",
-      "via": "gemini",
-      "text": "**WAS:** \nEin mobiler Besorgungs- und Gesellschaftsdienst („Lautertaler Dorf-Courier“), der Senioren wöchentlich mit regionalen Lebensmitteln sowie Medikamenten versorgt und diesen praktischen Dienst stets mit Zeit für ein persönliches Gespräch auf Augenhöhe verbindet.\n\n**WARUM HIER:** \nDie weit verstreuten Ortsteile im hügeligen Lautertal und der schwindende lokale Einzelhandel machen es für mobilitätseingeschränkte Menschen zunehmend schwer, die tägliche Versorgung eigenständig und ohne das Gefühl der Last für Angehörige zu gestalten.\n\n**ERSTER SCHRITT:** \nGemeinsam mit der Gemeinde und örtlichen Händlern wird eine einfache Postkarten-Bedarfsabfrage an alle Haushalte ab 75 Jahren verschickt, um konkrete Routen zu planen und engagierte Nachbarschaftsfahrer zu gewinnen.",
-      "ts": "2026-12-31 10:06",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-fulda",
-      "title": "Senioren-Alltagsdienste — Fulda  ·  Kunden",
-      "via": "gemini",
-      "text": "**WAS:** \nEin mobiler „Dorf-Begleit- und Besorgungsdienst“, der ältere Menschen aus den kleineren Ortsteilen im Landkreis Fulda direkt an der Haustür abholt, individuell zu Einkäufen oder Arztterminen begleitet und wieder sicher nach Hause bringt.\n\n**WARUM HIER:** \nIn den weit verstreuten Dörfern rund um das Oberzentrum Fulda schwinden Nahversorgung und ÖPNV-Anbindungen zusehends, was das selbstbestimmte Leben im gewohnten Zuhause ohne eigenes Auto stark gefährdet.\n\n**ERSTER SCHRITT:** \nGespräche mit Ortsvorstehern und Kirchengemeinden vor Ort führen, um verlässliche, ehrenamtliche Fahrer zu gewinnen und eine einfache, vertraute Telefonnummer für die Buchung einzurichten.",
-      "ts": "2026-12-31 10:06",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-fulda",
-      "title": "Vulkanregion-Tourismus — Fulda  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** „Sternen-Picknick für Zwei“ – Ein exklusives Abend-Erlebnis auf den Höhen der nahegelegenen Rhön mit gefülltem Picknickkorb voller regionaler Spezialitäten, Wärmedecken und einer geführten Einführung in die Sternbilder des UNESCO-Biosphärenreservats.\n\n**FÜR WEN:** Perfekt für Paare, Romantiker und Genießer, die einen besonderen Abend abseits des Stadtlebens von Fulda in einer der dunkelsten und faszinierendsten Regionen Deutschlands verbringen möchten.\n\n**ERSTER SCHRITT:** Besuche unsere Buchungsseite, wähle deinen Wunschtermin aus und sichere dir dein digitales Ticket mit nur wenigen Klicks online.",
-      "ts": "2026-12-31 10:06",
-      "age_min": 0
-    },
-    {
-      "dept": "Chancen",
-      "agent": "chancen-lautertal",
-      "title": "Chancen-Scout — Lautertal  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler E-Bike-Reparatur- und Notabholdienst auf Transporter-Basis, der defekte Räder direkt auf den Radwegen oder vor der Haustür im Lautertal instand setzt.\n\n**WARUM HIER:** Lautertal profitiert stark vom E-Bike-Tourismus rund um den Hoherodskopf und den Vulkanradweg, verfügt in seinen Ortsteilen aber über keine eigene Fahrrad-Werkstattinfrastruktur für schnelle Pannenhilfe.\n\n**ERSTER SCHRITT:** Einen gebauchten Kastenwagen mit Basis-Werkzeug ausstatten, eine Notfall-Hotline schalten und Flyer bei den örtlichen Gaststätten, Pensionen und Tourist-Infos auslegen.",
-      "ts": "2026-12-31 10:06",
-      "age_min": 1
-    },
-    {
-      "dept": "Chancen",
-      "agent": "direkt-fulda",
-      "title": "Direktvermarktung — Fulda  ·  Chancen",
-      "via": "gemini",
-      "text": "**Idee: Die „Rhön-Pendler-Kiste“**\n\n* **WAS:** Eine wöchentliche Abokiste voll mit frischem Rhöner Bauernbrot, Ahler Wurst, Hof-Käse und Saison-Gemüse, die griffbereit in gekühlten Schließfächern direkt am Fuldaer Bahnhof zur Abholung bereitsteht.\n* **FÜR WEN:** Für Berufstätige und ICE-Pendler, die nach Feierabend ohne Supermarkt-Stress ehrliche, regionale Lebensmittel aus der Heimat genießen wollen.\n* **ERSTER SCHRITT:** Drei lokale Erzeuger (Bäcker, Metzgerei, Gemüsehof) für ein festes Probepaket gewinnen und über Flyer am Bahnhof 30 Test-Abonnenten für einen vierwöchigen Probelauf gewinnen.",
-      "ts": "2026-12-31 10:05",
-      "age_min": 1
     }
   ],
   "departments": [
     {
       "id": "Chancen",
-      "count": 4,
+      "count": 1,
       "items": [
         {
           "dept": "Chancen",
-          "agent": "handwerk-fulda",
-          "title": "Handwerk-Sichtbarkeit — Fulda  ·  Chancen",
+          "agent": "chancen-petersberg",
+          "title": "Chancen-Scout — Petersberg  ·  Chancen",
           "via": "gemini",
-          "text": "**Betriebstyp in Fulda:**  \nEin **SHK-Betrieb (Sanitär, Heizung, Klima)** mit Fokus auf Badmodernisierung und erneuerbare Energien (z. B. Wärmepumpen) im Raum Fulda/Rhön.\n\n**Ansprache-Idee (1 Satz):**  \n„Hallo [Name], wenn Eigenheimbesitzer in Fulda und Umgebung online nach einem neuen Bad oder einer Wärmepumpe suchen, landen sie aktuell bei Ihren Mitbewerbern – wollen wir dafür sorgen, dass die lukrativen Anfragen aus der Region direkt auf Ihrem Tisch landen?“",
-          "ts": "2026-12-31 10:07",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "tourismus-fulda",
-          "title": "Vulkanregion-Tourismus — Fulda  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** „Sternen-Picknick für Zwei“ – Ein exklusives Abend-Erlebnis auf den Höhen der nahegelegenen Rhön mit gefülltem Picknickkorb voller regionaler Spezialitäten, Wärmedecken und einer geführten Einführung in die Sternbilder des UNESCO-Biosphärenreservats.\n\n**FÜR WEN:** Perfekt für Paare, Romantiker und Genießer, die einen besonderen Abend abseits des Stadtlebens von Fulda in einer der dunkelsten und faszinierendsten Regionen Deutschlands verbringen möchten.\n\n**ERSTER SCHRITT:** Besuche unsere Buchungsseite, wähle deinen Wunschtermin aus und sichere dir dein digitales Ticket mit nur wenigen Klicks online.",
-          "ts": "2026-12-31 10:06",
-          "age_min": 0
-        },
-        {
-          "dept": "Chancen",
-          "agent": "chancen-lautertal",
-          "title": "Chancen-Scout — Lautertal  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Ein mobiler E-Bike-Reparatur- und Notabholdienst auf Transporter-Basis, der defekte Räder direkt auf den Radwegen oder vor der Haustür im Lautertal instand setzt.\n\n**WARUM HIER:** Lautertal profitiert stark vom E-Bike-Tourismus rund um den Hoherodskopf und den Vulkanradweg, verfügt in seinen Ortsteilen aber über keine eigene Fahrrad-Werkstattinfrastruktur für schnelle Pannenhilfe.\n\n**ERSTER SCHRITT:** Einen gebauchten Kastenwagen mit Basis-Werkzeug ausstatten, eine Notfall-Hotline schalten und Flyer bei den örtlichen Gaststätten, Pensionen und Tourist-Infos auslegen.",
-          "ts": "2026-12-31 10:06",
-          "age_min": 1
-        },
-        {
-          "dept": "Chancen",
-          "agent": "direkt-fulda",
-          "title": "Direktvermarktung — Fulda  ·  Chancen",
-          "via": "gemini",
-          "text": "**Idee: Die „Rhön-Pendler-Kiste“**\n\n* **WAS:** Eine wöchentliche Abokiste voll mit frischem Rhöner Bauernbrot, Ahler Wurst, Hof-Käse und Saison-Gemüse, die griffbereit in gekühlten Schließfächern direkt am Fuldaer Bahnhof zur Abholung bereitsteht.\n* **FÜR WEN:** Für Berufstätige und ICE-Pendler, die nach Feierabend ohne Supermarkt-Stress ehrliche, regionale Lebensmittel aus der Heimat genießen wollen.\n* **ERSTER SCHRITT:** Drei lokale Erzeuger (Bäcker, Metzgerei, Gemüsehof) für ein festes Probepaket gewinnen und über Flyer am Bahnhof 30 Test-Abonnenten für einen vierwöchigen Probelauf gewinnen.",
-          "ts": "2026-12-31 10:05",
-          "age_min": 1
-        }
-      ]
-    },
-    {
-      "id": "Kunden",
-      "count": 2,
-      "items": [
-        {
-          "dept": "Kunden",
-          "agent": "senioren-lautertal",
-          "title": "Senioren-Alltagsdienste — Lautertal  ·  Kunden",
-          "via": "gemini",
-          "text": "**WAS:** \nEin mobiler Besorgungs- und Gesellschaftsdienst („Lautertaler Dorf-Courier“), der Senioren wöchentlich mit regionalen Lebensmitteln sowie Medikamenten versorgt und diesen praktischen Dienst stets mit Zeit für ein persönliches Gespräch auf Augenhöhe verbindet.\n\n**WARUM HIER:** \nDie weit verstreuten Ortsteile im hügeligen Lautertal und der schwindende lokale Einzelhandel machen es für mobilitätseingeschränkte Menschen zunehmend schwer, die tägliche Versorgung eigenständig und ohne das Gefühl der Last für Angehörige zu gestalten.\n\n**ERSTER SCHRITT:** \nGemeinsam mit der Gemeinde und örtlichen Händlern wird eine einfache Postkarten-Bedarfsabfrage an alle Haushalte ab 75 Jahren verschickt, um konkrete Routen zu planen und engagierte Nachbarschaftsfahrer zu gewinnen.",
-          "ts": "2026-12-31 10:06",
-          "age_min": 0
-        },
-        {
-          "dept": "Kunden",
-          "agent": "senioren-fulda",
-          "title": "Senioren-Alltagsdienste — Fulda  ·  Kunden",
-          "via": "gemini",
-          "text": "**WAS:** \nEin mobiler „Dorf-Begleit- und Besorgungsdienst“, der ältere Menschen aus den kleineren Ortsteilen im Landkreis Fulda direkt an der Haustür abholt, individuell zu Einkäufen oder Arztterminen begleitet und wieder sicher nach Hause bringt.\n\n**WARUM HIER:** \nIn den weit verstreuten Dörfern rund um das Oberzentrum Fulda schwinden Nahversorgung und ÖPNV-Anbindungen zusehends, was das selbstbestimmte Leben im gewohnten Zuhause ohne eigenes Auto stark gefährdet.\n\n**ERSTER SCHRITT:** \nGespräche mit Ortsvorstehern und Kirchengemeinden vor Ort führen, um verlässliche, ehrenamtliche Fahrer zu gewinnen und eine einfache, vertraute Telefonnummer für die Buchung einzurichten.",
-          "ts": "2026-12-31 10:06",
+          "text": "**WAS:** \nEin mobiler E-Bike- und Fahrrad-Wartungsservice, der Inspektionen und Kleinreparaturen mit einem ausgestatteten Anhänger direkt in den Einfahrten der Kunden vor Ort erledigt.\n\n**WARUM HIER:** \nPetersberg hat durch die Hanglage und die Nähe zur Rhön eine extrem hohe E-Bike-Dichte bei Pendlern und Familien, während die etablierten Fahrradgeschäfte im benachbarten Fulda meist wochenlange Vorlaufzeiten für Service-Termine haben.\n\n**ERSTER SCHRITT:** \nFlyer mit einem Festpreis-Angebot für eine „Frühjahrs-Inspektion vor der Haustür“ in den Wohngebieten am Rauschenberg verteilen und die ersten 10 Termine über WhatsApp Business koordinieren.",
+          "ts": "2026-12-31 17:52",
           "age_min": 0
         }
       ]
