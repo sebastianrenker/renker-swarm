@@ -1,51 +1,7 @@
 {
-  "updated": "2026-12-31 23:06 UTC",
-  "total_results": 2,
-  "total_depts": 1,
-  "active": [
-    {
-      "dept": "Chancen",
-      "agent": "direkt-petersberg",
-      "title": "Direktvermarktung — Petersberg  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Eine wöchentliche „Petersberger Feierabend-Kiste“ im Abo mit frischem Saison-Gemüse, Eiern, Wurst und Brot von Höfen aus der Rhön, direkt an die Haustür geliefert oder an einer zentralen Abholstation bereitgestellt.\n\n**fuer WEN:** Für berufstätige Familien und Pendler im Petersberger Einzugsgebiet, die Wert auf ehrliche, regionale Lebensmittel legen, aber unter der Woche keine Zeit für Klappern verschiedener Hofläden haben.\n\n**ERSTER SCHRITT:** Zwei bis drei benachbarte Erzeuger für ein festes Grundsortiment gewinnen und die Kiste über die lokale Dorfgruppe oder Vereinskanäle an zunächst 20 Test-Haushalte ausrollen.",
-      "ts": "2026-12-31 23:05",
-      "age_min": 1
-    },
-    {
-      "dept": "Chancen",
-      "agent": "handwerk-petersberg",
-      "title": "Handwerk-Sichtbarkeit — Petersberg  ·  Chancen",
-      "via": "gemini",
-      "text": "**Betriebstyp:**  \nEin **Dachdeckerfachbetrieb** in Petersberg (mit Fokus auf Energetische Dachsanierung & Photovoltaik-Vorbereitung).\n\n**Ansprache-Idee (1 Satz):**  \n„Viele Eigenheimbesitzer in Petersberg suchen online nach Dachsanierungen, landen aktuell aber bei der Konkurrenz aus Fulda – wollen wir dafür sorgen, dass die Aufträge aus Ihrer direkten Nachbarschaft wieder bei Ihnen landen?“",
-      "ts": "2026-12-31 23:04",
-      "age_min": 1
-    }
-  ],
-  "departments": [
-    {
-      "id": "Chancen",
-      "count": 2,
-      "items": [
-        {
-          "dept": "Chancen",
-          "agent": "direkt-petersberg",
-          "title": "Direktvermarktung — Petersberg  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Eine wöchentliche „Petersberger Feierabend-Kiste“ im Abo mit frischem Saison-Gemüse, Eiern, Wurst und Brot von Höfen aus der Rhön, direkt an die Haustür geliefert oder an einer zentralen Abholstation bereitgestellt.\n\n**fuer WEN:** Für berufstätige Familien und Pendler im Petersberger Einzugsgebiet, die Wert auf ehrliche, regionale Lebensmittel legen, aber unter der Woche keine Zeit für Klappern verschiedener Hofläden haben.\n\n**ERSTER SCHRITT:** Zwei bis drei benachbarte Erzeuger für ein festes Grundsortiment gewinnen und die Kiste über die lokale Dorfgruppe oder Vereinskanäle an zunächst 20 Test-Haushalte ausrollen.",
-          "ts": "2026-12-31 23:05",
-          "age_min": 1
-        },
-        {
-          "dept": "Chancen",
-          "agent": "handwerk-petersberg",
-          "title": "Handwerk-Sichtbarkeit — Petersberg  ·  Chancen",
-          "via": "gemini",
-          "text": "**Betriebstyp:**  \nEin **Dachdeckerfachbetrieb** in Petersberg (mit Fokus auf Energetische Dachsanierung & Photovoltaik-Vorbereitung).\n\n**Ansprache-Idee (1 Satz):**  \n„Viele Eigenheimbesitzer in Petersberg suchen online nach Dachsanierungen, landen aktuell aber bei der Konkurrenz aus Fulda – wollen wir dafür sorgen, dass die Aufträge aus Ihrer direkten Nachbarschaft wieder bei Ihnen landen?“",
-          "ts": "2026-12-31 23:04",
-          "age_min": 1
-        }
-      ]
-    }
-  ]
+  "updated": "2027-01-01 03:48 UTC",
+  "total_results": 0,
+  "total_depts": 0,
+  "active": [],
+  "departments": []
 }
