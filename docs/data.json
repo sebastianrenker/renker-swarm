@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01T12:05Z",
+  "updated": "2027-01-01T19:48Z",
   "agents_total": 162,
-  "worked": 1,
+  "worked": 0,
   "departments": [
     {
       "id": "Kommando",
@@ -11,11 +11,7 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS:** Das Erlebnis-Paket „Rauschenberg-Dämmerung“ beinhaltet einen prall gefüllten Picknickkorb mit regionalen Rhöner Bio-Spezialitäten und reservierten Liegestühlen für einen unvergesslichen Sonnenuntergang mit Blick auf Fulda und die Vulkaneifel-Ausläufer. **FÜR WEN:** Dieses Angebot richtet sich an Paare und Genießer, die eine romantische Auszeit in de",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Recherche",
@@ -1034,9 +1030,9 @@
       "name": "Vulkanregion-Tourismus — Petersberg",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Das Erlebnis-Paket „Rauschenberg-Dämmerung“ beinhaltet einen prall gefüllten Picknickkorb mit regionalen Rhöner Bio-Spezialitäten und reservierten Liegestühlen für einen unvergesslichen Sonnenuntergang mit Blick",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-petersberg",
@@ -1502,14 +1498,5 @@
     "used": 1,
     "cap": 600
   },
-  "recent": [
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-petersberg",
-      "via": "gemini",
-      "text": "**WAS:** Das Erlebnis-Paket „Rauschenberg-Dämmerung“ beinhaltet einen prall gefüllten Picknickkorb mit regionalen Rhöner Bio-Spezialitäten und reservierten Liegestühlen für einen unvergesslichen Sonnenuntergang mit Blick auf Fulda und die Vulkaneifel-Ausläufer. **FÜR WEN:** Dieses Angebot richtet sich an Paare und Genießer, die eine romantische Auszeit in de",
-      "ts": "2027-01-01 12:05",
-      "age_min": 0
-    }
-  ]
+  "recent": []
 }

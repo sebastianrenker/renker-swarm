@@ -1,33 +1,7 @@
 {
-  "updated": "2027-01-01 12:05 UTC",
-  "total_results": 1,
-  "total_depts": 1,
-  "active": [
-    {
-      "dept": "Chancen",
-      "agent": "tourismus-petersberg",
-      "title": "Vulkanregion-Tourismus — Petersberg  ·  Chancen",
-      "via": "gemini",
-      "text": "**WAS:** Das Erlebnis-Paket „Rauschenberg-Dämmerung“ beinhaltet einen prall gefüllten Picknickkorb mit regionalen Rhöner Bio-Spezialitäten und reservierten Liegestühlen für einen unvergesslichen Sonnenuntergang mit Blick auf Fulda und die Vulkaneifel-Ausläufer.\n\n**FÜR WEN:** Dieses Angebot richtet sich an Paare und Genießer, die eine romantische Auszeit in der Natur suchen und den Tag stilvoll bei regionaler Kulinarik ausklingen lassen möchten.\n\n**ERSTER SCHRITT:** Buchen Sie Ihren Wunschtermin einfach online und sichern Sie sich Ihren frischen Picknickkorb zur kontaktlosen Abholung am Fuße des Rauschenbergs.",
-      "ts": "2027-01-01 12:05",
-      "age_min": 0
-    }
-  ],
-  "departments": [
-    {
-      "id": "Chancen",
-      "count": 1,
-      "items": [
-        {
-          "dept": "Chancen",
-          "agent": "tourismus-petersberg",
-          "title": "Vulkanregion-Tourismus — Petersberg  ·  Chancen",
-          "via": "gemini",
-          "text": "**WAS:** Das Erlebnis-Paket „Rauschenberg-Dämmerung“ beinhaltet einen prall gefüllten Picknickkorb mit regionalen Rhöner Bio-Spezialitäten und reservierten Liegestühlen für einen unvergesslichen Sonnenuntergang mit Blick auf Fulda und die Vulkaneifel-Ausläufer.\n\n**FÜR WEN:** Dieses Angebot richtet sich an Paare und Genießer, die eine romantische Auszeit in der Natur suchen und den Tag stilvoll bei regionaler Kulinarik ausklingen lassen möchten.\n\n**ERSTER SCHRITT:** Buchen Sie Ihren Wunschtermin einfach online und sichern Sie sich Ihren frischen Picknickkorb zur kontaktlosen Abholung am Fuße des Rauschenbergs.",
-          "ts": "2027-01-01 12:05",
-          "age_min": 0
-        }
-      ]
-    }
-  ]
+  "updated": "2027-01-01 19:48 UTC",
+  "total_results": 0,
+  "total_depts": 0,
+  "active": [],
+  "departments": []
 }
