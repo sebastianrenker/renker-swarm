@@ -1,6 +1,6 @@
 {
   "day": "2027-01-02",
-  "calls_today": 5,
+  "calls_today": 8,
   "last_run": {
     "kommando-digest": 1797414723.0460477,
     "chancen-vogelsberg": 1797450339.24807,
@@ -119,10 +119,10 @@
     "direkt-kuenzell": 1798851814.0377185,
     "tourismus-kuenzell": 1798851821.1529784,
     "senioren-kuenzell": 1798851786.2955036,
-    "chancen-neuhof": 1796897781.9361982,
+    "chancen-neuhof": 1798875831.1062114,
     "handwerk-neuhof": 1796897790.1302288,
-    "direkt-neuhof": 1796897807.981007,
-    "tourismus-neuhof": 1796960058.8669376,
+    "direkt-neuhof": 1798875917.6370645,
+    "tourismus-neuhof": 1798875965.8987827,
     "senioren-neuhof": 1796960066.5143275,
     "chancen-huenfeld": 1797071485.4699333,
     "handwerk-huenfeld": 1796960152.292807,

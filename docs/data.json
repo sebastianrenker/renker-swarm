@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-02T01:03Z",
+  "updated": "2027-01-02T07:47Z",
   "agents_total": 162,
-  "worked": 5,
+  "worked": 3,
   "departments": [
     {
       "id": "Kommando",
@@ -13,8 +13,8 @@
       "count": 125,
       "latest": {
         "via": "gemini",
-        "text": "**WAS:** Das Paket „Alpaka-Wanderung & Rhöner Genuss-Picknick“ bietet eine geführte Tour mit Alpakas durch die Künzeller Natur inklusive einem reich gefüllten Picknickkorb voller regionaler Spezialitäten. **fuer WEN:** Es ist ideal für Paare, Familien und kleine Gruppen, die eine entschleunigende Auszeit an der frischen Luft suchen. **ERSTER SCHRITT:** Wähle",
-        "age_min": 0
+        "text": "**WAS:** Bei der geführten E-Bike-Genusstour „Kaliblick & Vulkanzauber“ erkunden Sie die hügelige Landschaft rund um Neuhof und genießen ein regionales Picknick mit Blick auf den imposanten Monte Kali. **FÜR WEN:** Dieses Erlebnis ist ideal für Paare, Naturbegeisterte und kleine Gruppen, die Kulinarik, Radfahren und die lokale Bergbaugeschichte entspannt mit",
+        "age_min": 1
       }
     },
     {
@@ -30,11 +30,7 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": {
-        "via": "gemini",
-        "text": "**WAS:** Ein mobiler Dorf-Begleitdienst, der ältere Menschen aus den Außenortsteilen verlässlich zu Besorgungen, Arztterminen oder Gemeinschaftstreffen fährt und sie dabei auf Augenhöhe persönlich unterstützt. **WARUM HIER:** In den weitläufigen Ortsteilen von Petersberg fehlen meist fußläufig erreichbare Geschäfte, weshalb der Erhalt der eigenen Mobilität d",
-        "age_min": 0
-      }
+      "latest": null
     },
     {
       "id": "Finanzen",
@@ -1047,18 +1043,18 @@
       "name": "Senioren-Alltagsdienste — Petersberg",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Ein mobiler Dorf-Begleitdienst, der ältere Menschen aus den Außenortsteilen verlässlich zu Besorgungen, Arztterminen oder Gemeinschaftstreffen fährt und sie dabei auf Augenhöhe persönlich unterstützt. **WARUM HI",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-kuenzell",
       "name": "Chancen-Scout — Kuenzell",
       "dept": "Chancen",
       "iv": 1440,
-      "out": "**WAS:** Ein mobiler, ökologischer Spezial-Reinigungsservice für Photovoltaik-Dachanlagen und Wintergärten bei privaten Eigenheimen. **WARUM HIER:** Künzell hat eine außergewöhnlich hohe Dichte an kaufkräftigen Eigenheim",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "handwerk-kuenzell",
@@ -1074,36 +1070,36 @@
       "name": "Direktvermarktung — Kuenzell",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**Idee: Die Künzeller „Rhön-Feierabend-Kiste“** * **WAS:** Eine wöchentliche Abo-Box vollgepackt mit ehrlichen Grundnahrungsmitteln für das Abendbrot (Brot vom Dorfbäcker, Rohmilchkäse, Wurst/Aufstrich im Glas und Saison",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "tourismus-kuenzell",
       "name": "Vulkanregion-Tourismus — Kuenzell",
       "dept": "Chancen",
       "iv": 2880,
-      "out": "**WAS:** Das Paket „Alpaka-Wanderung & Rhöner Genuss-Picknick“ bietet eine geführte Tour mit Alpakas durch die Künzeller Natur inklusive einem reich gefüllten Picknickkorb voller regionaler Spezialitäten. **fuer WEN:** E",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "senioren-kuenzell",
       "name": "Senioren-Alltagsdienste — Kuenzell",
       "dept": "Kunden",
       "iv": 2880,
-      "out": "**WAS:** Der „Künzeller Dorfbegleiter“ ist ein verlässlicher, persönlicher Fahr- und Begleitdienst, der ältere Menschen in Würde aus den Außenorten zu Terminen, Einkäufen oder Gemeinschaftstreffen im Kernort bringt und w",
-      "via": "gemini",
-      "age_min": 0
+      "out": null,
+      "via": null,
+      "age_min": null
     },
     {
       "id": "chancen-neuhof",
       "name": "Chancen-Scout — Neuhof",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Vorbestell-Mittagstisch mit deftigen, regionalen Gerichten speziell für die Mitarbeiter in den Gewerbegebieten Neuhof-Nord und Dorfborn. **WARUM HIER:** Durch K+S, die Logistik-Parks und starke Handw",
+      "via": "gemini",
+      "age_min": 3
     },
     {
       "id": "handwerk-neuhof",
@@ -1119,18 +1115,18 @@
       "name": "Direktvermarktung — Neuhof",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Die „Neuhöfer Feierabend-Kiste“ ist ein knackiges Wochen-Abo mit allem für ein ehrliches Abendbrot – von frischem Landbrot und Hofkäse bis zu Knackigem der Saison –, das griffbereit in einer SB-Abholstation bere",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "tourismus-neuhof",
       "name": "Vulkanregion-Tourismus — Neuhof",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Bei der geführten E-Bike-Genusstour „Kaliblick & Vulkanzauber“ erkunden Sie die hügelige Landschaft rund um Neuhof und genießen ein regionales Picknick mit Blick auf den imposanten Monte Kali. **FÜR WEN:** Diese",
+      "via": "gemini",
+      "age_min": 1
     },
     {
       "id": "senioren-neuhof",
@@ -1503,49 +1499,33 @@
     }
   ],
   "budget": {
-    "used": 5,
+    "used": 8,
     "cap": 600
   },
   "recent": [
     {
       "dept": "Chancen",
-      "agent": "tourismus-kuenzell",
+      "agent": "tourismus-neuhof",
       "via": "gemini",
-      "text": "**WAS:** Das Paket „Alpaka-Wanderung & Rhöner Genuss-Picknick“ bietet eine geführte Tour mit Alpakas durch die Künzeller Natur inklusive einem reich gefüllten Picknickkorb voller regionaler Spezialitäten. **fuer WEN:** Es ist ideal für Paare, Familien und kleine Gruppen, die eine entschleunigende Auszeit an der frischen Luft suchen. **ERSTER SCHRITT:** Wähle",
-      "ts": "2027-01-02 01:03",
-      "age_min": 0
+      "text": "**WAS:** Bei der geführten E-Bike-Genusstour „Kaliblick & Vulkanzauber“ erkunden Sie die hügelige Landschaft rund um Neuhof und genießen ein regionales Picknick mit Blick auf den imposanten Monte Kali. **FÜR WEN:** Dieses Erlebnis ist ideal für Paare, Naturbegeisterte und kleine Gruppen, die Kulinarik, Radfahren und die lokale Bergbaugeschichte entspannt mit",
+      "ts": "2027-01-02 07:46",
+      "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-kuenzell",
+      "agent": "direkt-neuhof",
       "via": "gemini",
-      "text": "**Idee: Die Künzeller „Rhön-Feierabend-Kiste“** * **WAS:** Eine wöchentliche Abo-Box vollgepackt mit ehrlichen Grundnahrungsmitteln für das Abendbrot (Brot vom Dorfbäcker, Rohmilchkäse, Wurst/Aufstrich im Glas und Saison-Gemüse), die kontaktlos und gekühlt an einem zentralen Hof-Automaten in Künzell abgeholt werden kann. * **für WEN:** Für berufstätige Pendl",
-      "ts": "2027-01-02 01:03",
-      "age_min": 0
+      "text": "**WAS:** Die „Neuhöfer Feierabend-Kiste“ ist ein knackiges Wochen-Abo mit allem für ein ehrliches Abendbrot – von frischem Landbrot und Hofkäse bis zu Knackigem der Saison –, das griffbereit in einer SB-Abholstation bereitsteht. **FÜR WEN:** Für Pendler nach Fulda oder Frankfurt und vielbeschäftigte Familien aus Neuhof, die nach Feierabend ohne Zeitverlust r",
+      "ts": "2027-01-02 07:45",
+      "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-kuenzell",
+      "agent": "chancen-neuhof",
       "via": "gemini",
-      "text": "**WAS:** Ein mobiler, ökologischer Spezial-Reinigungsservice für Photovoltaik-Dachanlagen und Wintergärten bei privaten Eigenheimen. **WARUM HIER:** Künzell hat eine außergewöhnlich hohe Dichte an kaufkräftigen Eigenheimbesitzern mit alternden PV-Anlagen, die Ertragsverluste vermeiden wollen, die gefährliche Dacharbeit aber lieber abgeben. **ERSTER SCHRITT:*",
-      "ts": "2027-01-02 01:03",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-petersberg",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler Dorf-Begleitdienst, der ältere Menschen aus den Außenortsteilen verlässlich zu Besorgungen, Arztterminen oder Gemeinschaftstreffen fährt und sie dabei auf Augenhöhe persönlich unterstützt. **WARUM HIER:** In den weitläufigen Ortsteilen von Petersberg fehlen meist fußläufig erreichbare Geschäfte, weshalb der Erhalt der eigenen Mobilität d",
-      "ts": "2027-01-02 01:03",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-kuenzell",
-      "via": "gemini",
-      "text": "**WAS:** Der „Künzeller Dorfbegleiter“ ist ein verlässlicher, persönlicher Fahr- und Begleitdienst, der ältere Menschen in Würde aus den Außenorten zu Terminen, Einkäufen oder Gemeinschaftstreffen im Kernort bringt und wieder nach Hause begleitet. **WARUM HIER:** Künzell ist stark in weitläufige Ortsteile wie Dirlos, Keulos oder Engelhelms gegliedert, in den",
-      "ts": "2027-01-02 01:03",
-      "age_min": 0
+      "text": "**WAS:** Ein mobiler Vorbestell-Mittagstisch mit deftigen, regionalen Gerichten speziell für die Mitarbeiter in den Gewerbegebieten Neuhof-Nord und Dorfborn. **WARUM HIER:** Durch K+S, die Logistik-Parks und starke Handwerksbetriebe arbeiten in Neuhof hunderte Schicht- und Facharbeiter, während das fußläufige, schnelle Gastronomie-Angebot vor Ort extrem dünn",
+      "ts": "2027-01-02 07:43",
+      "age_min": 3
     }
   ]
 }

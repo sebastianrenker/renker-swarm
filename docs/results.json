@@ -1,52 +1,34 @@
 {
-  "updated": "2027-01-02 01:03 UTC",
-  "total_results": 5,
-  "total_depts": 2,
+  "updated": "2027-01-02 07:47 UTC",
+  "total_results": 3,
+  "total_depts": 1,
   "active": [
     {
       "dept": "Chancen",
-      "agent": "tourismus-kuenzell",
-      "title": "Vulkanregion-Tourismus — Kuenzell  ·  Chancen",
+      "agent": "tourismus-neuhof",
+      "title": "Vulkanregion-Tourismus — Neuhof  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nDas Paket „Alpaka-Wanderung & Rhöner Genuss-Picknick“ bietet eine geführte Tour mit Alpakas durch die Künzeller Natur inklusive einem reich gefüllten Picknickkorb voller regionaler Spezialitäten.\n\n**fuer WEN:** \nEs ist ideal für Paare, Familien und kleine Gruppen, die eine entschleunigende Auszeit an der frischen Luft suchen.\n\n**ERSTER SCHRITT:** \nWähle deinen Wunschtermin im Online-Kalender aus und buche dein Erlebnis direkt mit sofortiger Bestätigung.",
-      "ts": "2027-01-02 01:03",
-      "age_min": 0
+      "text": "**WAS:** Bei der geführten E-Bike-Genusstour „Kaliblick & Vulkanzauber“ erkunden Sie die hügelige Landschaft rund um Neuhof und genießen ein regionales Picknick mit Blick auf den imposanten Monte Kali.\n\n**FÜR WEN:** Dieses Erlebnis ist ideal für Paare, Naturbegeisterte und kleine Gruppen, die Kulinarik, Radfahren und die lokale Bergbaugeschichte entspannt miteinander verbinden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Website Ihren Wunschtermin aus und buchen Sie Ihr Komplettpaket inklusive Miet-E-Bike und befülltem Picknickkorb direkt online.",
+      "ts": "2027-01-02 07:46",
+      "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "direkt-kuenzell",
-      "title": "Direktvermarktung — Kuenzell  ·  Chancen",
+      "agent": "direkt-neuhof",
+      "title": "Direktvermarktung — Neuhof  ·  Chancen",
       "via": "gemini",
-      "text": "**Idee: Die Künzeller „Rhön-Feierabend-Kiste“**\n\n* **WAS:** Eine wöchentliche Abo-Box vollgepackt mit ehrlichen Grundnahrungsmitteln für das Abendbrot (Brot vom Dorfbäcker, Rohmilchkäse, Wurst/Aufstrich im Glas und Saison-Gemüse), die kontaktlos und gekühlt an einem zentralen Hof-Automaten in Künzell abgeholt werden kann.\n* **für WEN:** Für berufstätige Pendler und Familien aus Künzell und den Ortsteilen, die regional einkaufen wollen, es aber zu den regulären Öffnungszeiten der Hofläden nicht schaffen.\n* **ERSTER SCHRITT:** Drei feste Partner-Höfe aus dem Kreis Fulda für die Produkte gewinnen und über die lokalen Facebook-Gruppen 20 Test-Abonnenten für einen vierwöchigen Probelauf suchen.",
-      "ts": "2027-01-02 01:03",
-      "age_min": 0
+      "text": "**WAS:** Die „Neuhöfer Feierabend-Kiste“ ist ein knackiges Wochen-Abo mit allem für ein ehrliches Abendbrot – von frischem Landbrot und Hofkäse bis zu Knackigem der Saison –, das griffbereit in einer SB-Abholstation bereitsteht.\n\n**FÜR WEN:** Für Pendler nach Fulda oder Frankfurt und vielbeschäftigte Familien aus Neuhof, die nach Feierabend ohne Zeitverlust richtig gut und regional essen wollen.\n\n**ERSTER SCHRITT:** Zwei passende Höfe aus dem Umland für Brot und Käse ins Boot holen und die ersten zehn Test-Kisten über Mundpropaganda im Ort anbieten.",
+      "ts": "2027-01-02 07:45",
+      "age_min": 1
     },
     {
       "dept": "Chancen",
-      "agent": "chancen-kuenzell",
-      "title": "Chancen-Scout — Kuenzell  ·  Chancen",
+      "agent": "chancen-neuhof",
+      "title": "Chancen-Scout — Neuhof  ·  Chancen",
       "via": "gemini",
-      "text": "**WAS:** \nEin mobiler, ökologischer Spezial-Reinigungsservice für Photovoltaik-Dachanlagen und Wintergärten bei privaten Eigenheimen.\n\n**WARUM HIER:** \nKünzell hat eine außergewöhnlich hohe Dichte an kaufkräftigen Eigenheimbesitzern mit alternden PV-Anlagen, die Ertragsverluste vermeiden wollen, die gefährliche Dacharbeit aber lieber abgeben.\n\n**ERSTER SCHRITT:** \nEin professionelles Reinstwasser-Teleskopset anschaffen und in den Wohngebieten von Dirlos und Keulos über gezielte Haustür-Flyer die ersten fünf Test-Reinigungstermine akquirieren.",
-      "ts": "2027-01-02 01:03",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-petersberg",
-      "title": "Senioren-Alltagsdienste — Petersberg  ·  Kunden",
-      "via": "gemini",
-      "text": "**WAS:** Ein mobiler Dorf-Begleitdienst, der ältere Menschen aus den Außenortsteilen verlässlich zu Besorgungen, Arztterminen oder Gemeinschaftstreffen fährt und sie dabei auf Augenhöhe persönlich unterstützt.\n\n**WARUM HIER:** In den weitläufigen Ortsteilen von Petersberg fehlen meist fußläufig erreichbare Geschäfte, weshalb der Erhalt der eigenen Mobilität der entscheidende Schlüssel für ein würdevolles, selbstbestimmtes Leben im vertrauten Zuhause ist.\n\n**ERSTER SCHRITT:** Gemeinsam mit dem lokalen Seniorenbeirat und den Ortsvorstehern den genauen Bedarf in einem Pilotorsteil ermitteln, um erste ehrenamtliche Tandems aus Fahrern und Senioren zusammenzubringen.",
-      "ts": "2027-01-02 01:03",
-      "age_min": 0
-    },
-    {
-      "dept": "Kunden",
-      "agent": "senioren-kuenzell",
-      "title": "Senioren-Alltagsdienste — Kuenzell  ·  Kunden",
-      "via": "gemini",
-      "text": "**WAS:** \nDer „Künzeller Dorfbegleiter“ ist ein verlässlicher, persönlicher Fahr- und Begleitdienst, der ältere Menschen in Würde aus den Außenorten zu Terminen, Einkäufen oder Gemeinschaftstreffen im Kernort bringt und wieder nach Hause begleitet.\n\n**WARUM HIER:** \nKünzell ist stark in weitläufige Ortsteile wie Dirlos, Keulos oder Engelhelms gegliedert, in denen die Nahversorgung schwindet, sodass Wege zu Ärztinnen oder Zentren ohne eigenes Auto beschwerlich sind.\n\n**ERSTER SCHRITT:** \nWir nehmen Kontakt mit dem Seniorenbeirat Künzell und den örtlichen Vereinen auf, um im Gemeindeblatt vertrauensvoll nach den Bedarfen der Seniorinnen und ersten ehrenamtlichen Begleitpersonen zu suchen.",
-      "ts": "2027-01-02 01:03",
-      "age_min": 0
+      "text": "**WAS:** Ein mobiler Vorbestell-Mittagstisch mit deftigen, regionalen Gerichten speziell für die Mitarbeiter in den Gewerbegebieten Neuhof-Nord und Dorfborn.\n\n**WARUM HIER:** Durch K+S, die Logistik-Parks und starke Handwerksbetriebe arbeiten in Neuhof hunderte Schicht- und Facharbeiter, während das fußläufige, schnelle Gastronomie-Angebot vor Ort extrem dünn ist.\n\n**ERSTER SCHRITT:** Fünf Betriebsleiter im Gewerbegebiet direkt ansprechen, den Bedarf abfragen und eine zweiwöchige Test-Belieferung von vorgekochten Lunchboxen anbieten.",
+      "ts": "2027-01-02 07:43",
+      "age_min": 3
     }
   ],
   "departments": [
@@ -56,54 +38,30 @@
       "items": [
         {
           "dept": "Chancen",
-          "agent": "tourismus-kuenzell",
-          "title": "Vulkanregion-Tourismus — Kuenzell  ·  Chancen",
+          "agent": "tourismus-neuhof",
+          "title": "Vulkanregion-Tourismus — Neuhof  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nDas Paket „Alpaka-Wanderung & Rhöner Genuss-Picknick“ bietet eine geführte Tour mit Alpakas durch die Künzeller Natur inklusive einem reich gefüllten Picknickkorb voller regionaler Spezialitäten.\n\n**fuer WEN:** \nEs ist ideal für Paare, Familien und kleine Gruppen, die eine entschleunigende Auszeit an der frischen Luft suchen.\n\n**ERSTER SCHRITT:** \nWähle deinen Wunschtermin im Online-Kalender aus und buche dein Erlebnis direkt mit sofortiger Bestätigung.",
-          "ts": "2027-01-02 01:03",
-          "age_min": 0
+          "text": "**WAS:** Bei der geführten E-Bike-Genusstour „Kaliblick & Vulkanzauber“ erkunden Sie die hügelige Landschaft rund um Neuhof und genießen ein regionales Picknick mit Blick auf den imposanten Monte Kali.\n\n**FÜR WEN:** Dieses Erlebnis ist ideal für Paare, Naturbegeisterte und kleine Gruppen, die Kulinarik, Radfahren und die lokale Bergbaugeschichte entspannt miteinander verbinden möchten.\n\n**ERSTER SCHRITT:** Wählen Sie auf unserer Website Ihren Wunschtermin aus und buchen Sie Ihr Komplettpaket inklusive Miet-E-Bike und befülltem Picknickkorb direkt online.",
+          "ts": "2027-01-02 07:46",
+          "age_min": 1
         },
         {
           "dept": "Chancen",
-          "agent": "direkt-kuenzell",
-          "title": "Direktvermarktung — Kuenzell  ·  Chancen",
+          "agent": "direkt-neuhof",
+          "title": "Direktvermarktung — Neuhof  ·  Chancen",
           "via": "gemini",
-          "text": "**Idee: Die Künzeller „Rhön-Feierabend-Kiste“**\n\n* **WAS:** Eine wöchentliche Abo-Box vollgepackt mit ehrlichen Grundnahrungsmitteln für das Abendbrot (Brot vom Dorfbäcker, Rohmilchkäse, Wurst/Aufstrich im Glas und Saison-Gemüse), die kontaktlos und gekühlt an einem zentralen Hof-Automaten in Künzell abgeholt werden kann.\n* **für WEN:** Für berufstätige Pendler und Familien aus Künzell und den Ortsteilen, die regional einkaufen wollen, es aber zu den regulären Öffnungszeiten der Hofläden nicht schaffen.\n* **ERSTER SCHRITT:** Drei feste Partner-Höfe aus dem Kreis Fulda für die Produkte gewinnen und über die lokalen Facebook-Gruppen 20 Test-Abonnenten für einen vierwöchigen Probelauf suchen.",
-          "ts": "2027-01-02 01:03",
-          "age_min": 0
+          "text": "**WAS:** Die „Neuhöfer Feierabend-Kiste“ ist ein knackiges Wochen-Abo mit allem für ein ehrliches Abendbrot – von frischem Landbrot und Hofkäse bis zu Knackigem der Saison –, das griffbereit in einer SB-Abholstation bereitsteht.\n\n**FÜR WEN:** Für Pendler nach Fulda oder Frankfurt und vielbeschäftigte Familien aus Neuhof, die nach Feierabend ohne Zeitverlust richtig gut und regional essen wollen.\n\n**ERSTER SCHRITT:** Zwei passende Höfe aus dem Umland für Brot und Käse ins Boot holen und die ersten zehn Test-Kisten über Mundpropaganda im Ort anbieten.",
+          "ts": "2027-01-02 07:45",
+          "age_min": 1
         },
         {
           "dept": "Chancen",
-          "agent": "chancen-kuenzell",
-          "title": "Chancen-Scout — Kuenzell  ·  Chancen",
+          "agent": "chancen-neuhof",
+          "title": "Chancen-Scout — Neuhof  ·  Chancen",
           "via": "gemini",
-          "text": "**WAS:** \nEin mobiler, ökologischer Spezial-Reinigungsservice für Photovoltaik-Dachanlagen und Wintergärten bei privaten Eigenheimen.\n\n**WARUM HIER:** \nKünzell hat eine außergewöhnlich hohe Dichte an kaufkräftigen Eigenheimbesitzern mit alternden PV-Anlagen, die Ertragsverluste vermeiden wollen, die gefährliche Dacharbeit aber lieber abgeben.\n\n**ERSTER SCHRITT:** \nEin professionelles Reinstwasser-Teleskopset anschaffen und in den Wohngebieten von Dirlos und Keulos über gezielte Haustür-Flyer die ersten fünf Test-Reinigungstermine akquirieren.",
-          "ts": "2027-01-02 01:03",
-          "age_min": 0
-        }
-      ]
-    },
-    {
-      "id": "Kunden",
-      "count": 2,
-      "items": [
-        {
-          "dept": "Kunden",
-          "agent": "senioren-petersberg",
-          "title": "Senioren-Alltagsdienste — Petersberg  ·  Kunden",
-          "via": "gemini",
-          "text": "**WAS:** Ein mobiler Dorf-Begleitdienst, der ältere Menschen aus den Außenortsteilen verlässlich zu Besorgungen, Arztterminen oder Gemeinschaftstreffen fährt und sie dabei auf Augenhöhe persönlich unterstützt.\n\n**WARUM HIER:** In den weitläufigen Ortsteilen von Petersberg fehlen meist fußläufig erreichbare Geschäfte, weshalb der Erhalt der eigenen Mobilität der entscheidende Schlüssel für ein würdevolles, selbstbestimmtes Leben im vertrauten Zuhause ist.\n\n**ERSTER SCHRITT:** Gemeinsam mit dem lokalen Seniorenbeirat und den Ortsvorstehern den genauen Bedarf in einem Pilotorsteil ermitteln, um erste ehrenamtliche Tandems aus Fahrern und Senioren zusammenzubringen.",
-          "ts": "2027-01-02 01:03",
-          "age_min": 0
-        },
-        {
-          "dept": "Kunden",
-          "agent": "senioren-kuenzell",
-          "title": "Senioren-Alltagsdienste — Kuenzell  ·  Kunden",
-          "via": "gemini",
-          "text": "**WAS:** \nDer „Künzeller Dorfbegleiter“ ist ein verlässlicher, persönlicher Fahr- und Begleitdienst, der ältere Menschen in Würde aus den Außenorten zu Terminen, Einkäufen oder Gemeinschaftstreffen im Kernort bringt und wieder nach Hause begleitet.\n\n**WARUM HIER:** \nKünzell ist stark in weitläufige Ortsteile wie Dirlos, Keulos oder Engelhelms gegliedert, in denen die Nahversorgung schwindet, sodass Wege zu Ärztinnen oder Zentren ohne eigenes Auto beschwerlich sind.\n\n**ERSTER SCHRITT:** \nWir nehmen Kontakt mit dem Seniorenbeirat Künzell und den örtlichen Vereinen auf, um im Gemeindeblatt vertrauensvoll nach den Bedarfen der Seniorinnen und ersten ehrenamtlichen Begleitpersonen zu suchen.",
-          "ts": "2027-01-02 01:03",
-          "age_min": 0
+          "text": "**WAS:** Ein mobiler Vorbestell-Mittagstisch mit deftigen, regionalen Gerichten speziell für die Mitarbeiter in den Gewerbegebieten Neuhof-Nord und Dorfborn.\n\n**WARUM HIER:** Durch K+S, die Logistik-Parks und starke Handwerksbetriebe arbeiten in Neuhof hunderte Schicht- und Facharbeiter, während das fußläufige, schnelle Gastronomie-Angebot vor Ort extrem dünn ist.\n\n**ERSTER SCHRITT:** Fünf Betriebsleiter im Gewerbegebiet direkt ansprechen, den Bedarf abfragen und eine zweiwöchige Test-Belieferung von vorgekochten Lunchboxen anbieten.",
+          "ts": "2027-01-02 07:43",
+          "age_min": 3
         }
       ]
     }
