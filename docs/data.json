@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01T19:48Z",
+  "updated": "2027-01-02T01:03Z",
   "agents_total": 162,
-  "worked": 0,
+  "worked": 5,
   "departments": [
     {
       "id": "Kommando",
@@ -11,7 +11,11 @@
     {
       "id": "Chancen",
       "count": 125,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Das Paket „Alpaka-Wanderung & Rhöner Genuss-Picknick“ bietet eine geführte Tour mit Alpakas durch die Künzeller Natur inklusive einem reich gefüllten Picknickkorb voller regionaler Spezialitäten. **fuer WEN:** Es ist ideal für Paare, Familien und kleine Gruppen, die eine entschleunigende Auszeit an der frischen Luft suchen. **ERSTER SCHRITT:** Wähle",
+        "age_min": 0
+      }
     },
     {
       "id": "Recherche",
@@ -26,7 +30,11 @@
     {
       "id": "Kunden",
       "count": 32,
-      "latest": null
+      "latest": {
+        "via": "gemini",
+        "text": "**WAS:** Ein mobiler Dorf-Begleitdienst, der ältere Menschen aus den Außenortsteilen verlässlich zu Besorgungen, Arztterminen oder Gemeinschaftstreffen fährt und sie dabei auf Augenhöhe persönlich unterstützt. **WARUM HIER:** In den weitläufigen Ortsteilen von Petersberg fehlen meist fußläufig erreichbare Geschäfte, weshalb der Erhalt der eigenen Mobilität d",
+        "age_min": 0
+      }
     },
     {
       "id": "Finanzen",
@@ -1039,18 +1047,18 @@
       "name": "Senioren-Alltagsdienste — Petersberg",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler Dorf-Begleitdienst, der ältere Menschen aus den Außenortsteilen verlässlich zu Besorgungen, Arztterminen oder Gemeinschaftstreffen fährt und sie dabei auf Augenhöhe persönlich unterstützt. **WARUM HI",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-kuenzell",
       "name": "Chancen-Scout — Kuenzell",
       "dept": "Chancen",
       "iv": 1440,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Ein mobiler, ökologischer Spezial-Reinigungsservice für Photovoltaik-Dachanlagen und Wintergärten bei privaten Eigenheimen. **WARUM HIER:** Künzell hat eine außergewöhnlich hohe Dichte an kaufkräftigen Eigenheim",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "handwerk-kuenzell",
@@ -1066,27 +1074,27 @@
       "name": "Direktvermarktung — Kuenzell",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**Idee: Die Künzeller „Rhön-Feierabend-Kiste“** * **WAS:** Eine wöchentliche Abo-Box vollgepackt mit ehrlichen Grundnahrungsmitteln für das Abendbrot (Brot vom Dorfbäcker, Rohmilchkäse, Wurst/Aufstrich im Glas und Saison",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "tourismus-kuenzell",
       "name": "Vulkanregion-Tourismus — Kuenzell",
       "dept": "Chancen",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Das Paket „Alpaka-Wanderung & Rhöner Genuss-Picknick“ bietet eine geführte Tour mit Alpakas durch die Künzeller Natur inklusive einem reich gefüllten Picknickkorb voller regionaler Spezialitäten. **fuer WEN:** E",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "senioren-kuenzell",
       "name": "Senioren-Alltagsdienste — Kuenzell",
       "dept": "Kunden",
       "iv": 2880,
-      "out": null,
-      "via": null,
-      "age_min": null
+      "out": "**WAS:** Der „Künzeller Dorfbegleiter“ ist ein verlässlicher, persönlicher Fahr- und Begleitdienst, der ältere Menschen in Würde aus den Außenorten zu Terminen, Einkäufen oder Gemeinschaftstreffen im Kernort bringt und w",
+      "via": "gemini",
+      "age_min": 0
     },
     {
       "id": "chancen-neuhof",
@@ -1495,8 +1503,49 @@
     }
   ],
   "budget": {
-    "used": 1,
+    "used": 5,
     "cap": 600
   },
-  "recent": []
+  "recent": [
+    {
+      "dept": "Chancen",
+      "agent": "tourismus-kuenzell",
+      "via": "gemini",
+      "text": "**WAS:** Das Paket „Alpaka-Wanderung & Rhöner Genuss-Picknick“ bietet eine geführte Tour mit Alpakas durch die Künzeller Natur inklusive einem reich gefüllten Picknickkorb voller regionaler Spezialitäten. **fuer WEN:** Es ist ideal für Paare, Familien und kleine Gruppen, die eine entschleunigende Auszeit an der frischen Luft suchen. **ERSTER SCHRITT:** Wähle",
+      "ts": "2027-01-02 01:03",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "direkt-kuenzell",
+      "via": "gemini",
+      "text": "**Idee: Die Künzeller „Rhön-Feierabend-Kiste“** * **WAS:** Eine wöchentliche Abo-Box vollgepackt mit ehrlichen Grundnahrungsmitteln für das Abendbrot (Brot vom Dorfbäcker, Rohmilchkäse, Wurst/Aufstrich im Glas und Saison-Gemüse), die kontaktlos und gekühlt an einem zentralen Hof-Automaten in Künzell abgeholt werden kann. * **für WEN:** Für berufstätige Pendl",
+      "ts": "2027-01-02 01:03",
+      "age_min": 0
+    },
+    {
+      "dept": "Chancen",
+      "agent": "chancen-kuenzell",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler, ökologischer Spezial-Reinigungsservice für Photovoltaik-Dachanlagen und Wintergärten bei privaten Eigenheimen. **WARUM HIER:** Künzell hat eine außergewöhnlich hohe Dichte an kaufkräftigen Eigenheimbesitzern mit alternden PV-Anlagen, die Ertragsverluste vermeiden wollen, die gefährliche Dacharbeit aber lieber abgeben. **ERSTER SCHRITT:*",
+      "ts": "2027-01-02 01:03",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-petersberg",
+      "via": "gemini",
+      "text": "**WAS:** Ein mobiler Dorf-Begleitdienst, der ältere Menschen aus den Außenortsteilen verlässlich zu Besorgungen, Arztterminen oder Gemeinschaftstreffen fährt und sie dabei auf Augenhöhe persönlich unterstützt. **WARUM HIER:** In den weitläufigen Ortsteilen von Petersberg fehlen meist fußläufig erreichbare Geschäfte, weshalb der Erhalt der eigenen Mobilität d",
+      "ts": "2027-01-02 01:03",
+      "age_min": 0
+    },
+    {
+      "dept": "Kunden",
+      "agent": "senioren-kuenzell",
+      "via": "gemini",
+      "text": "**WAS:** Der „Künzeller Dorfbegleiter“ ist ein verlässlicher, persönlicher Fahr- und Begleitdienst, der ältere Menschen in Würde aus den Außenorten zu Terminen, Einkäufen oder Gemeinschaftstreffen im Kernort bringt und wieder nach Hause begleitet. **WARUM HIER:** Künzell ist stark in weitläufige Ortsteile wie Dirlos, Keulos oder Engelhelms gegliedert, in den",
+      "ts": "2027-01-02 01:03",
+      "age_min": 0
+    }
+  ]
 }
